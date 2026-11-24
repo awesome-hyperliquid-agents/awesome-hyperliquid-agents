@@ -24,7 +24,7 @@ This list is maintained by Senpi ([senpi.ai](https://senpi.ai)) and is open to e
 An entry is accepted when all of these are true:
 
 - **Live.** The link works today and the product or code does what the entry says.
-- **Maintained.** It had a commit, release or product update in the last 6 months, or it is clearly stable reference material, such as a protocol document.
+- **Maintained.** It had a commit, release or product update in the last 12 months, or it is clearly stable reference material, such as a protocol document.
 - **Real.** It is open source under a recognized license, or it is a product people can use today. Waitlists and "coming soon" pages are not accepted.
 - **Hyperliquid support is stated.** The project's own site, docs or README says it supports Hyperliquid.
 - **No referral or affiliate links.** No invite codes, referral paths or tracking parameters in any link.

@@ -114,9 +114,9 @@ The official Python SDK is listed under [Official](#official).
 - [Keel](https://github.com/keel-trade/keel-trade) - CLI and stdio MCP server for composing and backtesting Hyperliquid perp strategies on historical data; live trading runs in Keel's web app (MIT).
 - [NOFX](https://github.com/NoFxAiOS/nofx) - Self-hosted AI trading system for Hyperliquid, Binance, OKX and Bitget that drafts trade plans for you to approve, or runs a strategy continuously in Autopilot mode (AGPL-3.0).
 - [perp-cli](https://github.com/hypurrquant/perp-cli) - Command line, MCP server and agent skill for perps on Hyperliquid (including HIP-3 markets) and other DEXs, with market data, funding comparisons and execution with dry runs (MIT).
-- [Senpi](https://senpi.ai) - AI trading agent for Hyperliquid that codes your strategy and runs it 24/7 with a ratcheting stop; non-custodial.
+- [Senpi](https://senpi.ai) - Non-custodial AI trading agent for Hyperliquid that codes your strategy and runs it 24/7, each strategy on its own wallet with a ratcheting stop; needs a Senpi account (free trial, then a paid plan).
 - [senpi-plugin](https://github.com/Senpi-ai/senpi-plugin) - Connects Claude Code, Claude, ChatGPT, Codex, Cursor, Grok and Hermes Agent to Senpi's Hyperliquid research tools through the hosted, read-only MCP server at `mcp.senpi.ai`, documented in [senpi-mcp](https://github.com/Senpi-ai/senpi-mcp); sign-in to Senpi required (Apache-2.0).
-- [senpi-skills](https://github.com/Senpi-ai/senpi-skills) - Open-source agent skills and 140+ strategy templates for Hyperliquid (MIT).
+- [senpi-skills](https://github.com/Senpi-ai/senpi-skills) - Open-source agent skills and 140+ strategy templates for Hyperliquid; live trading runs on Senpi's hosted runtime and needs a Senpi account (MIT).
 - [Superior Trade Terminal](https://github.com/Superior-Trade/trading-terminal) - Self-hosted AI trading terminal for Hyperliquid: sketch a path on the chart and get a setup with entry, stop and target plus a generated Freqtrade strategy (Apache-2.0); agent skills for Superior Trade's API are in [superior-skills](https://github.com/Superior-Trade/superior-skills) (MIT).
 
 ## Copy trading and trader research
