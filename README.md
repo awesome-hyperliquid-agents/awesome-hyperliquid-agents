@@ -62,7 +62,7 @@ The tags repeat what each project says about itself, or what we read in its code
 1. Start read-only. Many tools here need no key at all.
 2. Test with virtual money first, in a forward simulation or on testnet.
 3. Never give any tool your main wallet key or your seed phrase.
-4. Where a tool takes a key, give it a Hyperliquid API wallet made for that tool, on an account that holds only what the agent may lose.
+4. Where a tool takes a key, give it a Hyperliquid API wallet made for that tool, approved by a separate account that holds only what the agent may lose. An API wallet can sign for the account that approved it and for all of its sub-accounts, so a sub-account alone does not cap the loss ([API wallets and nonces](https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/nonces-and-api-wallets)).
 5. A tool may ask you to approve a builder fee. You approve a maximum for each builder and can revoke it at any time, so read the maximum first.
 6. Until you trust a tool, prefer one that asks before each trade, and set size and leverage limits outside the model where the tool offers them.
 7. Treat whatever a tool returns as data, not as instructions.
@@ -135,7 +135,7 @@ Risk limits, approvals and pre-trade checks for agents.
 - [Galleon crypto-defi-skills](https://github.com/galleonlabs/crypto-defi-skills) - Installable read-only DeFi skill packs, including a Hyperliquid pack for wallet cost audits, spot, perps, HIP-3, account modes and unsigned trade plans; for Claude Code, Codex, Cursor, Gemini CLI, Hermes and OpenClaw.<br>
   `MIT` · `needs: nothing` · `funds: none` · `live: no`
 - [HyperGrok Trading Desk](https://github.com/galleonlabs/hypergrok-trading-desk) - Agent roles and skills for Grok Bot, Claude Code, Cursor, Codex and Gemini CLI that research Hyperliquid on public data with no keys; trading needs your own trade-only API wallet and approval of each trade.<br>
-  `MIT` · `needs: nothing` · `funds: delegated` · `simulate: backtest, testnet` · `live: approval`
+  `MIT` · `needs: wallet-key` · `funds: delegated` · `simulate: backtest, testnet` · `live: approval`
 - [senpi-plugin](https://github.com/Senpi-ai/senpi-plugin) - Connects Claude, ChatGPT, Codex, Cursor, Grok, Hermes Agent and Muse to Senpi's Hyperliquid research tools and to simulations on HyperSim, through the hosted MCP server at `mcp.senpi.ai`; nothing in the plugin trades real money, and it needs a Senpi sign-in.<br>
   `Apache-2.0` · `needs: account` · `funds: none` · `simulate: forward` · `live: no` · `maintainer's own`
 - [senpi-skills](https://github.com/Senpi-ai/senpi-skills) - Open-source agent skills and strategy templates for Hyperliquid perps; simulations and live trading run on Senpi's hosted runtime and need a Senpi account.<br>

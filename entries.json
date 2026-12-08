@@ -631,7 +631,7 @@
         "skill"
       ],
       "license": "MIT",
-      "needs": "nothing",
+      "needs": "wallet-key",
       "funds": "delegated",
       "simulate": [
         "backtest",

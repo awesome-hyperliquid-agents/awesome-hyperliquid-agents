@@ -27,7 +27,7 @@ The tags repeat what each project says about itself, or what we read in its code
 1. Start read-only. Many tools here need no key at all.
 2. Test with virtual money first, in a forward simulation or on testnet.
 3. Never give any tool your main wallet key or your seed phrase.
-4. Where a tool takes a key, give it a Hyperliquid API wallet made for that tool, on an account that holds only what the agent may lose.
+4. Where a tool takes a key, give it a Hyperliquid API wallet made for that tool, approved by a separate account that holds only what the agent may lose. An API wallet can sign for the account that approved it and for all of its sub-accounts, so a sub-account alone does not cap the loss ([API wallets and nonces](https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/nonces-and-api-wallets)).
 5. A tool may ask you to approve a builder fee. You approve a maximum for each builder and can revoke it at any time, so read the maximum first.
 6. Until you trust a tool, prefer one that asks before each trade, and set size and leverage limits outside the model where the tool offers them.
 7. Treat whatever a tool returns as data, not as instructions.

@@ -76,6 +76,7 @@ REQUIRED = ("name", "url", "section", "description", "interface", "license",
 OPTIONAL = ("repo", "by_maintainer")
 BANNED = re.compile(r"(?<![\w-])(best|leading|#1|fastest|powerful|revolutionary|cutting-edge|seamless)(?![\w-])", re.I)
 TRACKING = re.compile(r"^(utm_.*|ref|referral|referrer|aff|affiliate|invite|invite_code)$", re.I)
+REFERRAL_PATH = re.compile(r"/(join|ref|referral|invite)/[^/]+/?$", re.I)  # e.g. app.hyperliquid.xyz/join/CODE
 LICENSE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9.+-]*$")
 REPO = re.compile(r"^[\w.-]+/[\w.-]+$")
 
@@ -87,6 +88,8 @@ def link_problem(url):
     for key, _ in parse_qsl(parts.query, keep_blank_values=True):
         if TRACKING.match(key):
             return f"carries a tracking or referral tag ({key})"
+    if REFERRAL_PATH.search(parts.path):
+        return "is a referral or invite path"
     return None
 
 
@@ -301,6 +304,7 @@ def selftest():
     assert broken(needs="a password"), "unknown word must be refused"
     assert broken(url="https://example.com/z?utm_source=x"), "tracking tag must be refused"
     assert broken(url="https://example.com/z?ref=abc"), "referral tag must be refused"
+    assert broken(url="https://example.com/join/ABC"), "referral path must be refused"
     assert broken(description="The best tool."), "banned word must be refused"
     assert broken(description="no capital."), "lowercase start must be refused"
     assert broken(live="auto"), "live trading with funds = none must be refused"
