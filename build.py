@@ -21,7 +21,7 @@ from pathlib import Path
 from urllib.parse import parse_qsl, urlsplit
 
 ROOT = Path(__file__).parent
-RAW_JSON = "https://raw.githubusercontent.com/Senpi-ai/awesome-hyperliquid-agents/main/entries.json"
+RAW_JSON = "https://raw.githubusercontent.com/awesome-hyperliquid-agents/awesome-hyperliquid-agents/main/entries.json"
 
 # The allowed words for each fact, with their meaning. Printed in the README and the JSON.
 FIELDS = {

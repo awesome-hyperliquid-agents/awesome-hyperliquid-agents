@@ -5,7 +5,7 @@ A curated list of what an AI agent can use to research, simulate and trade on Hy
 
 **Disclosure:** Senpi builds an AI trading agent for Hyperliquid and maintains this list. Senpi's own tools are listed under the same rules as every other entry and are marked `maintainer's own`. Entries are sorted alphabetically, nothing is ranked, and no placement is paid for. A listing is not an endorsement. Additions and fixes from anyone are welcome: see [Contributing](#contributing).
 
-**For agents:** the same list is available as JSON, with every tag explained in the file: [entries.json](https://raw.githubusercontent.com/Senpi-ai/awesome-hyperliquid-agents/main/entries.json).
+**For agents:** the same list is available as JSON, with every tag explained in the file: [entries.json](https://raw.githubusercontent.com/awesome-hyperliquid-agents/awesome-hyperliquid-agents/main/entries.json).
 
 Last reviewed: 2026-12-08. 90 entries. The list is reviewed weekly.
 
