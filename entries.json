@@ -29,8 +29,8 @@
       "values": {
         "none": "It never touches a trading account.",
         "you": "The key stays on your own machine.",
-        "delegated": "A hosted service can trade for you and cannot withdraw.",
-        "custodial": "The service holds funds or can withdraw."
+        "delegated": "It trades for you and can send funds only to wallets you own, never to anyone else.",
+        "custodial": "The service holds your funds, or can send them to an address that is not yours."
       }
     },
     "simulate": {

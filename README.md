@@ -51,7 +51,7 @@ An entry is here because an agent can call it (an MCP server, a skill, an API, a
 | --- | --- | --- |
 | `license` | Is it open source? | `<SPDX id>`: open source under that license, for example MIT; `closed`: a product or service without open source; `none`: public code with no license file; `n/a`: a documentation page |
 | `needs` | What do you need before it works? | `nothing`: no key and no account; `api-key`: a key from the provider; `account`: a sign-in with the provider; `wallet-key`: a wallet or API wallet private key that the tool reads |
-| `funds` | Who can trade or move your funds through it? | `none`: it never touches a trading account; `you`: the key stays on your own machine; `delegated`: a hosted service can trade for you and cannot withdraw; `custodial`: the service holds funds or can withdraw |
+| `funds` | Who can trade or move your funds through it? | `none`: it never touches a trading account; `you`: the key stays on your own machine; `delegated`: it trades for you and can send funds only to wallets you own, never to anyone else; `custodial`: the service holds your funds, or can send them to an address that is not yours |
 | `simulate` | Can you test without real money? | `forward`: trades virtual money at live prices; `backtest`: replays past data; `testnet`: runs on Hyperliquid's testnet |
 | `live` | Can it place real trades? | `no`: it cannot place real trades; `approval`: it asks you before each trade or strategy; `auto`: it trades without asking each time once set up. This includes SDKs, command lines and frameworks that your own code drives |
 
