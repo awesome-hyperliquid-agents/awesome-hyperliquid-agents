@@ -1,0 +1,2014 @@
+{
+  "list": "awesome-hyperliquid-agents",
+  "about": "A curated list of what an AI agent can use to research, simulate and trade on Hyperliquid.",
+  "maintainer": "Senpi (https://senpi.ai)",
+  "license": "CC0-1.0",
+  "reviewed": "2026-12-08",
+  "notice": "Tags repeat what each project says or what was read in its code. They are not an audit.",
+  "fields": {
+    "license": {
+      "question": "Is it open source?",
+      "values": {
+        "<SPDX id>": "Open source under that license, for example MIT.",
+        "closed": "A product or service without open source.",
+        "none": "Public code with no license file.",
+        "n/a": "A documentation page."
+      }
+    },
+    "needs": {
+      "question": "What do you need before it works?",
+      "values": {
+        "nothing": "No key and no account.",
+        "api-key": "A key from the provider.",
+        "account": "A sign-in with the provider.",
+        "wallet-key": "A wallet or API wallet private key that the tool reads."
+      }
+    },
+    "funds": {
+      "question": "Who can trade or move your funds through it?",
+      "values": {
+        "none": "It never touches a trading account.",
+        "you": "The key stays on your own machine.",
+        "delegated": "A hosted service can trade for you and cannot withdraw.",
+        "custodial": "The service holds funds or can withdraw."
+      }
+    },
+    "simulate": {
+      "question": "Can you test without real money?",
+      "values": {
+        "forward": "Trades virtual money at live prices.",
+        "backtest": "Replays past data.",
+        "testnet": "Runs on Hyperliquid's testnet."
+      }
+    },
+    "live": {
+      "question": "Can it place real trades?",
+      "values": {
+        "no": "It cannot place real trades.",
+        "approval": "It asks you before each trade or strategy.",
+        "auto": "It trades without asking each time once set up. This includes SDKs, command lines and frameworks that your own code drives."
+      }
+    }
+  },
+  "interfaces": [
+    "api",
+    "app",
+    "cli",
+    "docs",
+    "file",
+    "mcp-local",
+    "mcp-remote",
+    "sdk",
+    "skill"
+  ],
+  "sections": [
+    {
+      "id": "official",
+      "title": "Official sources"
+    },
+    {
+      "id": "agents",
+      "title": "Agents"
+    },
+    {
+      "id": "mcp-data",
+      "title": "Market data",
+      "group": "MCP servers"
+    },
+    {
+      "id": "mcp-trading",
+      "title": "Trading",
+      "group": "MCP servers"
+    },
+    {
+      "id": "mcp-guardrails",
+      "title": "Guardrails",
+      "group": "MCP servers"
+    },
+    {
+      "id": "skills",
+      "title": "Agent skills and plugins"
+    },
+    {
+      "id": "sim-forward",
+      "title": "Forward simulation",
+      "group": "Simulation and testing"
+    },
+    {
+      "id": "sim-backtest",
+      "title": "Backtest",
+      "group": "Simulation and testing"
+    },
+    {
+      "id": "sim-testnet",
+      "title": "Testnet",
+      "group": "Simulation and testing"
+    },
+    {
+      "id": "data",
+      "title": "Data an agent can read"
+    },
+    {
+      "id": "sdk-multi",
+      "title": "Multi-language",
+      "group": "SDKs and command lines"
+    },
+    {
+      "id": "sdk-python",
+      "title": "Python",
+      "group": "SDKs and command lines"
+    },
+    {
+      "id": "sdk-typescript",
+      "title": "TypeScript",
+      "group": "SDKs and command lines"
+    },
+    {
+      "id": "sdk-rust",
+      "title": "Rust",
+      "group": "SDKs and command lines"
+    },
+    {
+      "id": "sdk-go",
+      "title": "Go",
+      "group": "SDKs and command lines"
+    },
+    {
+      "id": "sdk-dotnet",
+      "title": "C# and .NET",
+      "group": "SDKs and command lines"
+    },
+    {
+      "id": "sdk-java",
+      "title": "Java",
+      "group": "SDKs and command lines"
+    },
+    {
+      "id": "sdk-solidity",
+      "title": "Solidity",
+      "group": "SDKs and command lines"
+    },
+    {
+      "id": "cli",
+      "title": "Command line",
+      "group": "SDKs and command lines"
+    },
+    {
+      "id": "frameworks",
+      "title": "Bot frameworks an agent can write for"
+    },
+    {
+      "id": "infra-nodes",
+      "title": "Nodes",
+      "group": "Infrastructure"
+    },
+    {
+      "id": "infra-rpc",
+      "title": "RPC and data endpoints",
+      "group": "Infrastructure"
+    },
+    {
+      "id": "infra-indexing",
+      "title": "Indexing",
+      "group": "Infrastructure"
+    },
+    {
+      "id": "infra-bridges",
+      "title": "Bridges",
+      "group": "Infrastructure"
+    },
+    {
+      "id": "rules",
+      "title": "Protocol rules an agent must know"
+    }
+  ],
+  "entries": [
+    {
+      "name": "API reference",
+      "url": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api",
+      "section": "official",
+      "description": "Info, exchange and WebSocket endpoints at `api.hyperliquid.xyz`, with signing, asset IDs, tick and lot size, API wallets and rate limits; testnet is `api.hyperliquid-testnet.xyz`.",
+      "interface": [
+        "docs"
+      ],
+      "license": "n/a",
+      "needs": "nothing",
+      "funds": "none",
+      "simulate": [],
+      "live": "no",
+      "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api",
+      "check": "read",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "Builder Tools",
+      "url": "https://hyperliquid.gitbook.io/hyperliquid-docs/builder-tools",
+      "section": "official",
+      "description": "The docs' own list of third-party HyperCore and HyperEVM tools for builders, such as analytics, APIs, explorers, indexers, RPC and oracles; listing is not an endorsement.",
+      "interface": [
+        "docs"
+      ],
+      "license": "n/a",
+      "needs": "nothing",
+      "funds": "none",
+      "simulate": [],
+      "live": "no",
+      "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/builder-tools",
+      "check": "read",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "Hyperliquid app",
+      "url": "https://app.hyperliquid.xyz",
+      "section": "official",
+      "description": "Official web app for trading Hyperliquid's perpetual and spot markets; its API page is where you create the API wallets that SDKs, bots and agents sign with.",
+      "interface": [
+        "app"
+      ],
+      "license": "closed",
+      "needs": "account",
+      "funds": "you",
+      "simulate": [],
+      "live": "approval",
+      "source": "https://app.hyperliquid.xyz",
+      "check": "read",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "Hyperliquid docs",
+      "url": "https://hyperliquid.gitbook.io/hyperliquid-docs",
+      "section": "official",
+      "description": "Official documentation for HyperCore, HyperEVM, trading rules, HIPs and nodes, with a Markdown copy of every page and an [llms.txt](https://hyperliquid.gitbook.io/hyperliquid-docs/llms.txt) index for agents.",
+      "interface": [
+        "docs"
+      ],
+      "license": "n/a",
+      "needs": "nothing",
+      "funds": "none",
+      "simulate": [],
+      "live": "no",
+      "source": "https://hyperliquid.gitbook.io/hyperliquid-docs",
+      "check": "read",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "Hyperliquid Docs MCP server",
+      "url": "https://hyperliquid.gitbook.io/hyperliquid-docs/~gitbook/mcp",
+      "section": "official",
+      "description": "Official MCP endpoint for searching and reading the Hyperliquid docs from an AI agent; add the URL to any MCP client, no key needed.",
+      "interface": [
+        "mcp-remote"
+      ],
+      "license": "closed",
+      "needs": "nothing",
+      "funds": "none",
+      "simulate": [],
+      "live": "no",
+      "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/onboarding/testnet-faucet",
+      "check": "ran",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "hyperliquid-dex",
+      "url": "https://github.com/hyperliquid-dex",
+      "section": "official",
+      "description": "Official GitHub organization with the Python SDK, node software and related tools.",
+      "interface": [
+        "docs"
+      ],
+      "license": "n/a",
+      "needs": "nothing",
+      "funds": "none",
+      "simulate": [],
+      "live": "no",
+      "source": "https://github.com/hyperliquid-dex",
+      "check": "read",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "NOFX",
+      "url": "https://github.com/NoFxAiOS/nofx",
+      "section": "agents",
+      "description": "Self-hosted AI trading system for Hyperliquid, Binance, OKX and Bitget that drafts trade plans for you to approve, or runs a strategy continuously in Autopilot mode; model calls are paid from a wallet you fund.",
+      "interface": [
+        "app"
+      ],
+      "license": "AGPL-3.0",
+      "needs": "wallet-key",
+      "funds": "you",
+      "simulate": [],
+      "live": "auto",
+      "source": "https://github.com/NoFxAiOS/nofx",
+      "check": "read",
+      "repo": "NoFxAiOS/nofx",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "Senpi",
+      "url": "https://senpi.ai",
+      "section": "agents",
+      "description": "Non-custodial AI quant for Hyperliquid that researches markets, codes your strategy, simulates it on HyperSim and runs it live around the clock, each strategy on its own wallet; needs a Senpi account.",
+      "interface": [
+        "app"
+      ],
+      "license": "closed",
+      "needs": "account",
+      "funds": "delegated",
+      "simulate": [
+        "forward"
+      ],
+      "live": "auto",
+      "source": "https://senpi.ai",
+      "check": "read",
+      "verified": "2026-12-08",
+      "by_maintainer": true
+    },
+    {
+      "name": "Superior Trade Terminal",
+      "url": "https://github.com/Superior-Trade/trading-terminal",
+      "section": "agents",
+      "description": "Self-hosted AI trading terminal for Hyperliquid: sketch a path on the chart and get a setup with entry, stop and target plus a generated Freqtrade strategy that runs on Superior Trade's service; needs a Superior Trade API key. Agent skills are in [superior-skills](https://github.com/Superior-Trade/superior-skills).",
+      "interface": [
+        "app",
+        "skill",
+        "api"
+      ],
+      "license": "Apache-2.0",
+      "needs": "api-key",
+      "funds": "delegated",
+      "simulate": [
+        "backtest",
+        "testnet"
+      ],
+      "live": "approval",
+      "source": "https://github.com/Superior-Trade/trading-terminal",
+      "check": "read",
+      "repo": "Superior-Trade/trading-terminal",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "ValueCell",
+      "url": "https://github.com/ValueCell-ai/valuecell",
+      "section": "agents",
+      "description": "Self-hosted multi-agent finance app with research, news and strategy agents; the strategy agent can trade Hyperliquid perps through your own API wallet. Desktop builds and a local web UI and API.",
+      "interface": [
+        "app",
+        "api"
+      ],
+      "license": "Apache-2.0",
+      "needs": "wallet-key",
+      "funds": "you",
+      "simulate": [],
+      "live": "auto",
+      "source": "https://github.com/ValueCell-ai/valuecell",
+      "check": "read",
+      "repo": "ValueCell-ai/valuecell",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "AlgoVault crypto-quant-signal-mcp",
+      "url": "https://github.com/AlgoVaultLabs/crypto-quant-signal-mcp",
+      "section": "mcp-data",
+      "description": "Hosted MCP server returning trade signals, market regime, support and resistance zones and cross-venue funding spreads for perps on Hyperliquid and other venues. Free tier without a key; more calls need a sign-in.",
+      "interface": [
+        "mcp-remote",
+        "mcp-local"
+      ],
+      "license": "MIT",
+      "needs": "nothing",
+      "funds": "none",
+      "simulate": [],
+      "live": "no",
+      "source": "https://github.com/AlgoVaultLabs/crypto-quant-signal-mcp#readme",
+      "check": "ran",
+      "repo": "AlgoVaultLabs/crypto-quant-signal-mcp",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "Buildix",
+      "url": "https://www.buildix.trade/integrations",
+      "section": "mcp-data",
+      "description": "Hosted MCP server with Hyperliquid order-flow analytics: CVD, book imbalance, flow toxicity, liquidation levels, whale positioning and funding. Free mode needs no key; an API key returns raw values on paid plans.",
+      "interface": [
+        "mcp-remote",
+        "api"
+      ],
+      "license": "closed",
+      "needs": "nothing",
+      "funds": "none",
+      "simulate": [],
+      "live": "no",
+      "source": "https://www.buildix.trade/integrations",
+      "check": "ran",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "Coinversa Pulse",
+      "url": "https://coinversa.ai/developers",
+      "section": "mcp-data",
+      "description": "Hosted and local MCP server with indexed Hyperliquid trade history, wallet PnL and cohorts, builder-fee analytics, liquidation risk and order book tools. Needs a Coinversa API key or sign-in; some tools are on paid plans.",
+      "interface": [
+        "mcp-remote",
+        "mcp-local",
+        "api"
+      ],
+      "license": "MIT",
+      "needs": "api-key",
+      "funds": "none",
+      "simulate": [],
+      "live": "no",
+      "source": "https://coinversa.ai/developers",
+      "check": "read",
+      "repo": "Coinversaa/mcp-server",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "Hyperdash",
+      "url": "https://hyperdash.com/products/data/api",
+      "section": "mcp-data",
+      "description": "Hosted MCP server, REST API and WebSocket streams for Hyperliquid trades, order books, liquidations, funding and wallet history; needs a Hyperdash account and API key or OAuth.",
+      "interface": [
+        "mcp-remote",
+        "api",
+        "skill",
+        "app"
+      ],
+      "license": "closed",
+      "needs": "api-key",
+      "funds": "none",
+      "simulate": [],
+      "live": "no",
+      "source": "https://docs.hyperdash.com/data-api/overview",
+      "check": "read",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "Ironflow MCP",
+      "url": "https://github.com/ironflowsh/mcp",
+      "section": "mcp-data",
+      "description": "Hosted MCP server at `mcp.ironflow.sh` for Hyperliquid market data from its own nodes, wallet analytics, read-only SQL and liquidation alerts; works keyless with lower limits, and a free key raises them.",
+      "interface": [
+        "mcp-remote",
+        "mcp-local"
+      ],
+      "license": "MIT",
+      "needs": "nothing",
+      "funds": "none",
+      "simulate": [],
+      "live": "no",
+      "source": "https://github.com/ironflowsh/mcp",
+      "check": "read",
+      "repo": "ironflowsh/mcp",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "Nansen",
+      "url": "https://docs.nansen.ai/api/hyperliquid",
+      "section": "mcp-data",
+      "description": "MCP server, REST API and CLI with Smart Money labels, wallet perp positions and trades, leaderboards and a perp screener for Hyperliquid; needs a Nansen account or API key.",
+      "interface": [
+        "mcp-remote",
+        "api",
+        "cli",
+        "app"
+      ],
+      "license": "closed",
+      "needs": "api-key",
+      "funds": "you",
+      "simulate": [],
+      "live": "auto",
+      "source": "https://docs.nansen.ai/api/hyperliquid",
+      "check": "read",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "Tessera Analytics",
+      "url": "https://tesseralytics.dev",
+      "section": "mcp-data",
+      "description": "Hosted MCP server and REST API over a Hyperliquid data lake: 1-minute OHLCV with order flow, hourly funding and positioning, cross-sectional screens. Parquet downloads need a free API key; older history is paid.",
+      "interface": [
+        "mcp-remote",
+        "api",
+        "file"
+      ],
+      "license": "closed",
+      "needs": "nothing",
+      "funds": "none",
+      "simulate": [],
+      "live": "no",
+      "source": "https://tesseralytics.dev",
+      "check": "ran",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "pathiel",
+      "url": "https://github.com/Julian-dev28/pathiel",
+      "section": "mcp-trading",
+      "description": "Local MCP server and Claude Code plugin that reads Hyperliquid markets and places bracket orders (entry, stop, target) sized from a risk profile. Research works with no key; trading needs your own API wallet.",
+      "interface": [
+        "mcp-local",
+        "skill"
+      ],
+      "license": "MIT",
+      "needs": "wallet-key",
+      "funds": "you",
+      "simulate": [
+        "testnet"
+      ],
+      "live": "auto",
+      "source": "https://github.com/Julian-dev28/pathiel",
+      "check": "read",
+      "repo": "Julian-dev28/pathiel",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "VOOI MCP",
+      "url": "https://github.com/vooi-app/mcp",
+      "section": "mcp-trading",
+      "description": "Hosted MCP server for the VOOI Perps API: read positions and funding, route perp orders and move margin across Hyperliquid and other perp DEXs. Needs a VOOI account and API token.",
+      "interface": [
+        "mcp-remote",
+        "api"
+      ],
+      "license": "MIT",
+      "needs": "account",
+      "funds": "delegated",
+      "simulate": [],
+      "live": "auto",
+      "source": "https://github.com/vooi-app/mcp",
+      "check": "read",
+      "repo": "vooi-app/mcp",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "hyperliquid-preflight",
+      "url": "https://github.com/PTone111/hyperliquid-preflight",
+      "section": "mcp-guardrails",
+      "description": "Hosted pre-trade check for Hyperliquid perps, including HIP-3 stock perps: returns a risk level with reasons (leverage, market session, book depth, funding, slippage, liquidation distance). Read-only, pay per call over x402, with one free tool.",
+      "interface": [
+        "mcp-remote",
+        "api",
+        "skill"
+      ],
+      "license": "MIT",
+      "needs": "nothing",
+      "funds": "none",
+      "simulate": [],
+      "live": "no",
+      "source": "https://github.com/PTone111/hyperliquid-preflight",
+      "check": "ran",
+      "repo": "PTone111/hyperliquid-preflight",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "OMX",
+      "url": "https://github.com/Lumen-Founder/omx-hyperliquid-mcp",
+      "section": "mcp-guardrails",
+      "description": "Local execution engine with CLI and MCP server that checks every Hyperliquid order against your limits (allowlist, notional, leverage, daily loss), asks a human above a set size, has a kill switch and a hash-chained audit log. Needs your own API wallet.",
+      "interface": [
+        "mcp-local",
+        "cli"
+      ],
+      "license": "MIT",
+      "needs": "wallet-key",
+      "funds": "you",
+      "simulate": [
+        "forward",
+        "testnet"
+      ],
+      "live": "auto",
+      "source": "https://github.com/Lumen-Founder/omx-hyperliquid-mcp",
+      "check": "read",
+      "repo": "Lumen-Founder/omx-hyperliquid-mcp",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "Galleon crypto-defi-skills",
+      "url": "https://github.com/galleonlabs/crypto-defi-skills",
+      "section": "skills",
+      "description": "Installable read-only DeFi skill packs, including a Hyperliquid pack for wallet cost audits, spot, perps, HIP-3, account modes and unsigned trade plans; for Claude Code, Codex, Cursor, Gemini CLI, Hermes and OpenClaw.",
+      "interface": [
+        "skill",
+        "cli"
+      ],
+      "license": "MIT",
+      "needs": "nothing",
+      "funds": "none",
+      "simulate": [],
+      "live": "no",
+      "source": "https://github.com/galleonlabs/crypto-defi-skills",
+      "check": "read",
+      "repo": "galleonlabs/crypto-defi-skills",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "HyperGrok Trading Desk",
+      "url": "https://github.com/galleonlabs/hypergrok-trading-desk",
+      "section": "skills",
+      "description": "Agent roles and skills for Grok Bot, Claude Code, Cursor, Codex and Gemini CLI that research Hyperliquid on public data with no keys; trading needs your own trade-only API wallet and approval of each trade.",
+      "interface": [
+        "skill"
+      ],
+      "license": "MIT",
+      "needs": "nothing",
+      "funds": "delegated",
+      "simulate": [
+        "backtest",
+        "testnet"
+      ],
+      "live": "approval",
+      "source": "https://github.com/galleonlabs/hypergrok-trading-desk",
+      "check": "read",
+      "repo": "galleonlabs/hypergrok-trading-desk",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "senpi-plugin",
+      "url": "https://github.com/Senpi-ai/senpi-plugin",
+      "section": "skills",
+      "description": "Connects Claude, ChatGPT, Codex, Cursor, Grok, Hermes Agent and Muse to Senpi's Hyperliquid research tools and to simulations on HyperSim, through the hosted MCP server at `mcp.senpi.ai`; nothing in the plugin trades real money, and it needs a Senpi sign-in.",
+      "interface": [
+        "skill",
+        "mcp-remote"
+      ],
+      "license": "Apache-2.0",
+      "needs": "account",
+      "funds": "none",
+      "simulate": [
+        "forward"
+      ],
+      "live": "no",
+      "source": "https://github.com/Senpi-ai/senpi-plugin#readme",
+      "check": "read",
+      "repo": "Senpi-ai/senpi-plugin",
+      "verified": "2026-12-08",
+      "by_maintainer": true
+    },
+    {
+      "name": "senpi-skills",
+      "url": "https://github.com/Senpi-ai/senpi-skills",
+      "section": "skills",
+      "description": "Open-source agent skills and strategy templates for Hyperliquid perps; simulations and live trading run on Senpi's hosted runtime and need a Senpi account.",
+      "interface": [
+        "skill"
+      ],
+      "license": "MIT",
+      "needs": "account",
+      "funds": "delegated",
+      "simulate": [
+        "forward"
+      ],
+      "live": "auto",
+      "source": "https://github.com/Senpi-ai/senpi-skills#readme",
+      "check": "read",
+      "repo": "Senpi-ai/senpi-skills",
+      "verified": "2026-12-08",
+      "by_maintainer": true
+    },
+    {
+      "name": "Superior Skills",
+      "url": "https://github.com/Superior-Trade/superior-skills",
+      "section": "skills",
+      "description": "Agent skills for Superior Trade's hosted API: author strategies, backtest, paper trade and deploy them on Hyperliquid from OpenClaw and other skill-capable agents. Needs a Superior Trade API key and a wallet managed by Superior Trade.",
+      "interface": [
+        "skill",
+        "api"
+      ],
+      "license": "MIT",
+      "needs": "api-key",
+      "funds": "delegated",
+      "simulate": [
+        "backtest",
+        "forward"
+      ],
+      "live": "approval",
+      "source": "https://github.com/Superior-Trade/superior-skills",
+      "check": "read",
+      "repo": "Superior-Trade/superior-skills",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "HyPaper",
+      "url": "https://github.com/GigabrainGG/HyPaper",
+      "section": "sim-forward",
+      "description": "Self-hosted paper trading backend that mirrors Hyperliquid's info, exchange and WebSocket APIs, so a bot can test against it by changing its base URL, with no signing.",
+      "interface": [
+        "api"
+      ],
+      "license": "MIT",
+      "needs": "nothing",
+      "funds": "none",
+      "simulate": [
+        "forward"
+      ],
+      "live": "no",
+      "source": "https://github.com/GigabrainGG/HyPaper",
+      "check": "read",
+      "repo": "GigabrainGG/HyPaper",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "HyperSim",
+      "url": "https://senpi.ai/resources/learn/how-hypersim-works",
+      "section": "sim-forward",
+      "description": "Senpi's simulated Hyperliquid exchange: a strategy runs as code and trades a virtual balance against Hyperliquid's live order book, with live funding; reached through the Senpi plugin or a Senpi agent, runs on Senpi credits and needs a Senpi sign-in.",
+      "interface": [
+        "mcp-remote",
+        "app"
+      ],
+      "license": "closed",
+      "needs": "account",
+      "funds": "none",
+      "simulate": [
+        "forward"
+      ],
+      "live": "no",
+      "source": "https://senpi.ai/resources/learn/how-hypersim-works",
+      "check": "read",
+      "verified": "2026-12-08",
+      "by_maintainer": true
+    },
+    {
+      "name": "slick-sim",
+      "url": "https://github.com/SlickQuant/slick-sim",
+      "section": "sim-forward",
+      "description": "C++ exchange simulator that mirrors live Hyperliquid (and Coinbase, CME, ICE) market data into a local matching engine and serves the venue's own order-entry API on local ports, so a bot can paper trade unchanged.",
+      "interface": [
+        "cli",
+        "api"
+      ],
+      "license": "MIT",
+      "needs": "nothing",
+      "funds": "none",
+      "simulate": [
+        "forward"
+      ],
+      "live": "no",
+      "source": "https://github.com/SlickQuant/slick-sim",
+      "check": "read",
+      "repo": "SlickQuant/slick-sim",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "0xArchive Quant",
+      "url": "https://github.com/0xArchiveIO/0xarchive-quant",
+      "section": "sim-backtest",
+      "description": "Claude Code and Codex skill plus deterministic Rust engine for backtesting Hyperliquid and Lighter strategies and profiling a wallet's fills, with a trial ledger and sealed holdout. Needs an 0xArchive API key; long histories need a paid plan.",
+      "interface": [
+        "skill",
+        "cli",
+        "sdk"
+      ],
+      "license": "MIT",
+      "needs": "api-key",
+      "funds": "none",
+      "simulate": [
+        "backtest"
+      ],
+      "live": "no",
+      "source": "https://github.com/0xArchiveIO/0xarchive-quant",
+      "check": "read",
+      "repo": "0xArchiveIO/0xarchive-quant",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "hftbacktest",
+      "url": "https://github.com/nkaz001/hftbacktest",
+      "section": "sim-backtest",
+      "description": "Tick-level backtester for HFT and market-making strategies that models queue position and latency, with a Hyperliquid data collector and converter.",
+      "interface": [
+        "sdk"
+      ],
+      "license": "MIT",
+      "needs": "nothing",
+      "funds": "none",
+      "simulate": [
+        "backtest"
+      ],
+      "live": "no",
+      "source": "https://github.com/nkaz001/hftbacktest",
+      "check": "read",
+      "repo": "nkaz001/hftbacktest",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "Keel",
+      "url": "https://github.com/keel-trade/keel-trade",
+      "section": "sim-backtest",
+      "description": "Hosted and local MCP server, CLI and API for composing and backtesting Hyperliquid perp strategies on historical data, with paper runs; live trading is started in Keel's web app. Needs a Keel account.",
+      "interface": [
+        "mcp-remote",
+        "mcp-local",
+        "cli",
+        "api",
+        "app"
+      ],
+      "license": "MIT",
+      "needs": "account",
+      "funds": "delegated",
+      "simulate": [
+        "backtest",
+        "forward"
+      ],
+      "live": "approval",
+      "source": "https://github.com/keel-trade/keel-trade",
+      "check": "read",
+      "repo": "keel-trade/keel-trade",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "market-maker-rs",
+      "url": "https://github.com/joaquinbejar/market-maker-rs",
+      "section": "sim-backtest",
+      "description": "Rust market-making library (Avellaneda-Stoikov, GLFT, risk controls) with an event-driven backtester, queue-position fill models and Hyperliquid stream decoders for replaying a rebuilt book.",
+      "interface": [
+        "sdk"
+      ],
+      "license": "MIT",
+      "needs": "nothing",
+      "funds": "none",
+      "simulate": [
+        "backtest"
+      ],
+      "live": "no",
+      "source": "https://github.com/joaquinbejar/market-maker-rs",
+      "check": "read",
+      "repo": "joaquinbejar/market-maker-rs",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "Hyperliquid testnet",
+      "url": "https://app.hyperliquid-testnet.xyz",
+      "section": "sim-testnet",
+      "description": "Testnet trading app and API at `api.hyperliquid-testnet.xyz`; the [faucet](https://hyperliquid.gitbook.io/hyperliquid-docs/onboarding/testnet-faucet) sends 1,000 mock USDC to addresses that have deposited on mainnet.",
+      "interface": [
+        "app",
+        "api"
+      ],
+      "license": "closed",
+      "needs": "wallet-key",
+      "funds": "you",
+      "simulate": [
+        "testnet"
+      ],
+      "live": "no",
+      "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/onboarding/testnet-faucet",
+      "check": "read",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "0xArchive",
+      "url": "https://0xarchive.io",
+      "section": "data",
+      "description": "Historical and live Hyperliquid and Lighter market data by REST, WebSocket replay, webhooks and Parquet export, plus a hosted MCP server and a CLI; needs an 0xArchive API key.",
+      "interface": [
+        "api",
+        "file",
+        "mcp-remote",
+        "cli",
+        "sdk",
+        "skill"
+      ],
+      "license": "closed",
+      "needs": "api-key",
+      "funds": "none",
+      "simulate": [],
+      "live": "no",
+      "source": "https://docs.0xarchive.io",
+      "check": "read",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "Bitquery",
+      "url": "https://docs.bitquery.io/docs/perpetuals/hyperliquid",
+      "section": "data",
+      "description": "GraphQL and WebSocket API for Hyperliquid trades, orders, liquidations and prices; needs a Bitquery API key.",
+      "interface": [
+        "api"
+      ],
+      "license": "closed",
+      "needs": "api-key",
+      "funds": "none",
+      "simulate": [],
+      "live": "no",
+      "source": "https://docs.bitquery.io/docs/perpetuals/hyperliquid",
+      "check": "read",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "CoinGlass API",
+      "url": "https://docs.coinglass.com/reference/hyperliquid-whale-alert",
+      "section": "data",
+      "description": "REST API with Hyperliquid whale alerts, whale positions, wallet positions, position and PnL distribution and long/short ratios, plus a beta MCP server; needs a CoinGlass API key.",
+      "interface": [
+        "api",
+        "mcp-remote",
+        "app"
+      ],
+      "license": "closed",
+      "needs": "api-key",
+      "funds": "none",
+      "simulate": [],
+      "live": "no",
+      "source": "https://docs.coinglass.com/reference/hyperliquid-whale-alert",
+      "check": "read",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "DefiLlama",
+      "url": "https://defillama.com/protocol/hyperliquid",
+      "section": "data",
+      "description": "Free API for Hyperliquid TVL, perp volume, open interest, fees and revenue, including builder code fees; the same data shows on its Hyperliquid page.",
+      "interface": [
+        "api",
+        "app"
+      ],
+      "license": "closed",
+      "needs": "nothing",
+      "funds": "none",
+      "simulate": [],
+      "live": "no",
+      "source": "https://defillama.com/protocol/hyperliquid",
+      "check": "read",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "Dune",
+      "url": "https://dune.com/blockchains/hyperevm",
+      "section": "data",
+      "description": "HyperEVM tables you can query with SQL, and through the Dune API with an API key.",
+      "interface": [
+        "api",
+        "app"
+      ],
+      "license": "closed",
+      "needs": "api-key",
+      "funds": "none",
+      "simulate": [],
+      "live": "no",
+      "source": "https://docs.dune.com/data-catalog/evm/hyperevm/overview",
+      "check": "read",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "Hydromancer",
+      "url": "https://hydromancer.xyz",
+      "section": "data",
+      "description": "REST and WebSocket data API with L2 and L4 order book feeds, historical data and an explorer, listed in the official Builder Tools; needs an API key.",
+      "interface": [
+        "api",
+        "file",
+        "app"
+      ],
+      "license": "closed",
+      "needs": "api-key",
+      "funds": "none",
+      "simulate": [],
+      "live": "no",
+      "source": "https://hydromancer.xyz/docs",
+      "check": "read",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "HypeDexer",
+      "url": "https://hypedexer.com",
+      "section": "data",
+      "description": "Data and node services from validator Enigma: indexed fills history, archive RPC, live streams, node peering and an MCP server with tools over the archive; needs a free API key.",
+      "interface": [
+        "api",
+        "mcp-local",
+        "app"
+      ],
+      "license": "closed",
+      "needs": "api-key",
+      "funds": "none",
+      "simulate": [],
+      "live": "no",
+      "source": "https://docs.hypedexer.com",
+      "check": "read",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "HyperEVMScan",
+      "url": "https://hyperevmscan.io",
+      "section": "data",
+      "description": "Etherscan explorer for HyperEVM (chain ID 999); the Etherscan API, MCP server and CLI read its transactions, addresses and tokens with an Etherscan API key.",
+      "interface": [
+        "api",
+        "mcp-remote",
+        "cli",
+        "app"
+      ],
+      "license": "closed",
+      "needs": "api-key",
+      "funds": "none",
+      "simulate": [],
+      "live": "no",
+      "source": "https://hyperevmscan.io",
+      "check": "read",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "Hyperliquid historical data",
+      "url": "https://hyperliquid.gitbook.io/hyperliquid-docs/historical-data",
+      "section": "data",
+      "description": "Official requester-pays S3 buckets with L2 book snapshots, asset contexts, node fills and explorer blocks; downloading needs an AWS account.",
+      "interface": [
+        "file"
+      ],
+      "license": "closed",
+      "needs": "account",
+      "funds": "none",
+      "simulate": [],
+      "live": "no",
+      "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/historical-data",
+      "check": "read",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "HyperTracker",
+      "url": "https://hypertracker.io",
+      "section": "data",
+      "description": "API for Hyperliquid wallet positions, PnL, cohorts, liquidations and BBO, L2 and L4 order book streams with the wallet behind each order, plus webhooks and an LLM skill; needs an API key.",
+      "interface": [
+        "api",
+        "skill",
+        "app"
+      ],
+      "license": "closed",
+      "needs": "api-key",
+      "funds": "none",
+      "simulate": [],
+      "live": "no",
+      "source": "https://docs.hypertracker.io",
+      "check": "read",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "Senpi open data",
+      "url": "https://senpi.ai/resources/learn/hyperliquid-market-data-json",
+      "section": "data",
+      "description": "JSON files with no key: every Hyperliquid asset at `senpi.ai/assets.json` and `senpi.ai/assets/<symbol>/data.json`, and where top traders are positioned at `senpi.ai/traders.json`.",
+      "interface": [
+        "file"
+      ],
+      "license": "closed",
+      "needs": "nothing",
+      "funds": "none",
+      "simulate": [],
+      "live": "no",
+      "source": "https://senpi.ai/resources/learn/hyperliquid-market-data-json",
+      "check": "ran",
+      "verified": "2026-12-08",
+      "by_maintainer": true
+    },
+    {
+      "name": "Tardis.dev",
+      "url": "https://docs.tardis.dev/historical-data-details/hyperliquid",
+      "section": "data",
+      "description": "Tick-level historical Hyperliquid market data in the WebSocket API format with an API key; first-of-month CSV files download without a key.",
+      "interface": [
+        "api",
+        "file"
+      ],
+      "license": "closed",
+      "needs": "api-key",
+      "funds": "none",
+      "simulate": [
+        "backtest"
+      ],
+      "live": "no",
+      "source": "https://docs.tardis.dev/historical-data-details/hyperliquid",
+      "check": "read",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "CCXT",
+      "url": "https://github.com/ccxt/ccxt",
+      "section": "sdk-multi",
+      "description": "Unified exchange library for JavaScript, TypeScript, Python, C#, PHP, Go, Java and Rust, with a [Hyperliquid integration](https://docs.ccxt.com/#/exchanges/hyperliquid) named in the official API docs.",
+      "interface": [
+        "sdk"
+      ],
+      "license": "MIT",
+      "needs": "wallet-key",
+      "funds": "you",
+      "simulate": [
+        "testnet"
+      ],
+      "live": "auto",
+      "source": "https://docs.ccxt.com/#/exchanges/hyperliquid",
+      "check": "read",
+      "repo": "ccxt/ccxt",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "QuickNode hyperliquid-sdk",
+      "url": "https://github.com/quiknode-labs/hyperliquid-sdk",
+      "section": "sdk-multi",
+      "description": "Community SDKs from QuickNode for Python, TypeScript, Rust and Go with one-call orders and HIP-3 and HIP-4 support; reads work on the public API, while order placement uses a QuickNode endpoint.",
+      "interface": [
+        "sdk"
+      ],
+      "license": "MIT",
+      "needs": "wallet-key",
+      "funds": "you",
+      "simulate": [],
+      "live": "auto",
+      "source": "https://github.com/quiknode-labs/hyperliquid-sdk",
+      "check": "read",
+      "repo": "quiknode-labs/hyperliquid-sdk",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "hyperliquid-python-sdk",
+      "url": "https://github.com/hyperliquid-dex/hyperliquid-python-sdk",
+      "section": "sdk-python",
+      "description": "Official Python SDK for the info, exchange and WebSocket APIs, with examples for orders, API wallets, sub-accounts, vaults, multi-sig and HyperEVM.",
+      "interface": [
+        "sdk"
+      ],
+      "license": "MIT",
+      "needs": "wallet-key",
+      "funds": "you",
+      "simulate": [
+        "testnet"
+      ],
+      "live": "auto",
+      "source": "https://github.com/hyperliquid-dex/hyperliquid-python-sdk",
+      "check": "read",
+      "repo": "hyperliquid-dex/hyperliquid-python-sdk",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "nktkas/hyperliquid",
+      "url": "https://github.com/nktkas/hyperliquid",
+      "section": "sdk-typescript",
+      "description": "Typed SDK for Node.js, Deno, Bun and React Native that works with viem or ethers signers; named in the official API docs.",
+      "interface": [
+        "sdk"
+      ],
+      "license": "MIT",
+      "needs": "wallet-key",
+      "funds": "you",
+      "simulate": [
+        "testnet"
+      ],
+      "live": "auto",
+      "source": "https://github.com/nktkas/hyperliquid",
+      "check": "read",
+      "repo": "nktkas/hyperliquid",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "nomeida/hyperliquid",
+      "url": "https://github.com/nomeida/hyperliquid",
+      "section": "sdk-typescript",
+      "description": "SDK for the REST and WebSocket APIs in browsers and Node.js, with rate limiting and price and size formatting; named in the official API docs.",
+      "interface": [
+        "sdk"
+      ],
+      "license": "MIT",
+      "needs": "wallet-key",
+      "funds": "you",
+      "simulate": [
+        "testnet"
+      ],
+      "live": "auto",
+      "source": "https://github.com/nomeida/hyperliquid",
+      "check": "read",
+      "repo": "nomeida/hyperliquid",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "ferrofluid",
+      "url": "https://github.com/ControlCplusControlV/ferrofluid",
+      "section": "sdk-rust",
+      "description": "Thin-wrapper Rust SDK with typed info, exchange and WebSocket providers, a built-in rate limiter and builder-fee support.",
+      "interface": [
+        "sdk"
+      ],
+      "license": "MIT",
+      "needs": "wallet-key",
+      "funds": "you",
+      "simulate": [
+        "testnet"
+      ],
+      "live": "auto",
+      "source": "https://github.com/ControlCplusControlV/ferrofluid",
+      "check": "read",
+      "repo": "ControlCplusControlV/ferrofluid",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "hypersdk",
+      "url": "https://github.com/infinitefield/hypersdk",
+      "section": "sdk-rust",
+      "description": "Rust SDK from Infinite Field for the HyperCore HTTP and WebSocket APIs, transfers, vaults, HIP-3 markets and HyperEVM contracts, plus the `hypecli` command line and agent skills; named in the official API docs.",
+      "interface": [
+        "sdk",
+        "cli",
+        "skill"
+      ],
+      "license": "MPL-2.0",
+      "needs": "wallet-key",
+      "funds": "you",
+      "simulate": [
+        "testnet"
+      ],
+      "live": "auto",
+      "source": "https://github.com/infinitefield/hypersdk",
+      "check": "read",
+      "repo": "infinitefield/hypersdk",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "go-hyperliquid",
+      "url": "https://github.com/sonirico/go-hyperliquid",
+      "section": "sdk-go",
+      "description": "Unofficial Go client for the REST and WebSocket APIs that covers every method of the official Python SDK plus extra actions.",
+      "interface": [
+        "sdk"
+      ],
+      "license": "MIT",
+      "needs": "wallet-key",
+      "funds": "you",
+      "simulate": [
+        "testnet"
+      ],
+      "live": "auto",
+      "source": "https://github.com/sonirico/go-hyperliquid",
+      "check": "read",
+      "repo": "sonirico/go-hyperliquid",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "HyperLiquid.Net",
+      "url": "https://github.com/JKorf/HyperLiquid.Net",
+      "section": "sdk-dotnet",
+      "description": ".NET client for the REST and WebSocket APIs with a client-side order book and rate limiting, published on NuGet; orders carry an optional library builder fee by default.",
+      "interface": [
+        "sdk",
+        "skill"
+      ],
+      "license": "MIT",
+      "needs": "wallet-key",
+      "funds": "you",
+      "simulate": [
+        "testnet"
+      ],
+      "live": "auto",
+      "source": "https://github.com/JKorf/HyperLiquid.Net",
+      "check": "read",
+      "repo": "JKorf/HyperLiquid.Net",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "hyperliquid-java-sdk",
+      "url": "https://github.com/heiye115/hyperliquid-java-sdk",
+      "section": "sdk-java",
+      "description": "Java 21 SDK on Maven Central with EIP-712 signing, API wallet support and auto-reconnecting WebSocket subscriptions.",
+      "interface": [
+        "sdk"
+      ],
+      "license": "Apache-2.0",
+      "needs": "wallet-key",
+      "funds": "you",
+      "simulate": [
+        "testnet"
+      ],
+      "live": "auto",
+      "source": "https://github.com/heiye115/hyperliquid-java-sdk",
+      "check": "read",
+      "repo": "heiye115/hyperliquid-java-sdk",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "hyper-evm-lib",
+      "url": "https://github.com/hyperliquid-dev/hyper-evm-lib",
+      "section": "sdk-solidity",
+      "description": "Library and Foundry test framework for HyperEVM contracts: CoreWriter actions, precompile reads and HyperEVM to HyperCore transfers, maintained by Obsidian Audits.",
+      "interface": [
+        "sdk"
+      ],
+      "license": "MIT",
+      "needs": "wallet-key",
+      "funds": "you",
+      "simulate": [],
+      "live": "auto",
+      "source": "https://github.com/hyperliquid-dev/hyper-evm-lib",
+      "check": "read",
+      "repo": "hyperliquid-dev/hyper-evm-lib",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "fintool",
+      "url": "https://github.com/second-state/fintool",
+      "section": "cli",
+      "description": "Rust command-line tools for agents with a dedicated hyperliquid binary for perps and spot orders, deposits and withdrawals, plus market data and a historical backtest command; all output JSON. Installs as an OpenClaw skill. Needs your own wallet key.",
+      "interface": [
+        "cli",
+        "skill"
+      ],
+      "license": "MIT",
+      "needs": "wallet-key",
+      "funds": "you",
+      "simulate": [
+        "backtest",
+        "testnet"
+      ],
+      "live": "auto",
+      "source": "https://github.com/second-state/fintool",
+      "check": "read",
+      "repo": "second-state/fintool",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "HyperData Terminal",
+      "url": "https://github.com/Co-Messi/HyperData-Terminal",
+      "section": "cli",
+      "description": "Terminal app and CLI for Hyperliquid whale positions, liquidation heatmaps, funding and order flow from public feeds, with a local REST/WebSocket API, a read-only MCP mode and a paper engine that runs your strategy on live prices.",
+      "interface": [
+        "cli",
+        "api",
+        "mcp-local"
+      ],
+      "license": "Apache-2.0",
+      "needs": "nothing",
+      "funds": "none",
+      "simulate": [
+        "forward"
+      ],
+      "live": "no",
+      "source": "https://github.com/Co-Messi/HyperData-Terminal",
+      "check": "read",
+      "repo": "Co-Messi/HyperData-Terminal",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "hyperliquid-cli",
+      "url": "https://github.com/chrisling-dev/hyperliquid-cli",
+      "section": "cli",
+      "description": "Terminal client built on nktkas/hyperliquid with orders, live position and price views, multiple accounts, testnet and JSON output.",
+      "interface": [
+        "cli"
+      ],
+      "license": "MIT",
+      "needs": "wallet-key",
+      "funds": "you",
+      "simulate": [
+        "testnet"
+      ],
+      "live": "auto",
+      "source": "https://github.com/chrisling-dev/hyperliquid-cli",
+      "check": "read",
+      "repo": "chrisling-dev/hyperliquid-cli",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "hyperliquid-whale-tracker",
+      "url": "https://github.com/Senpi-ai/hyperliquid-whale-tracker",
+      "section": "cli",
+      "description": "Python script that prints large Hyperliquid trades as they happen, on the main perp dex and HIP-3 dexes, and alerts when watched wallets open, close or flip, with Slack and Discord webhooks; no account and no key.",
+      "interface": [
+        "cli"
+      ],
+      "license": "MIT",
+      "needs": "nothing",
+      "funds": "none",
+      "simulate": [],
+      "live": "no",
+      "source": "https://github.com/Senpi-ai/hyperliquid-whale-tracker#readme",
+      "check": "read",
+      "repo": "Senpi-ai/hyperliquid-whale-tracker",
+      "verified": "2026-12-08",
+      "by_maintainer": true
+    },
+    {
+      "name": "perp-cli",
+      "url": "https://github.com/hypurrquant/perp-cli",
+      "section": "cli",
+      "description": "Command line, MCP server and agent skill for perps on Hyperliquid (including HIP-3 and HIP-4 markets) and other DEXs, with market data, funding comparisons, backtests and execution with dry runs.",
+      "interface": [
+        "cli",
+        "mcp-local",
+        "skill"
+      ],
+      "license": "MIT",
+      "needs": "wallet-key",
+      "funds": "you",
+      "simulate": [
+        "testnet",
+        "backtest"
+      ],
+      "live": "auto",
+      "source": "https://github.com/hypurrquant/perp-cli",
+      "check": "read",
+      "repo": "hypurrquant/perp-cli",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "BYTEX",
+      "url": "https://github.com/BYTEX-TRADE/bytex",
+      "section": "frameworks",
+      "description": "Event-driven .NET trading engine: one strategy runs unchanged in backtest, a paper venue matched against the live book, and live trading, with a Hyperliquid perps adapter and a bytex CLI. Needs your own API wallet key for live.",
+      "interface": [
+        "sdk",
+        "cli"
+      ],
+      "license": "Apache-2.0",
+      "needs": "wallet-key",
+      "funds": "you",
+      "simulate": [
+        "backtest",
+        "forward",
+        "testnet"
+      ],
+      "live": "auto",
+      "source": "https://github.com/BYTEX-TRADE/bytex",
+      "check": "read",
+      "repo": "BYTEX-TRADE/bytex",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "Chainstack hyperliquid-trading-bot",
+      "url": "https://github.com/chainstacklabs/hyperliquid-trading-bot",
+      "section": "frameworks",
+      "description": "Extensible Python grid bot configured in YAML and set up to run on testnet first, with standalone scripts for learning the API.",
+      "interface": [
+        "cli"
+      ],
+      "license": "Apache-2.0",
+      "needs": "wallet-key",
+      "funds": "you",
+      "simulate": [
+        "testnet"
+      ],
+      "live": "auto",
+      "source": "https://github.com/chainstacklabs/hyperliquid-trading-bot",
+      "check": "read",
+      "repo": "chainstacklabs/hyperliquid-trading-bot",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "freqtrade",
+      "url": "https://github.com/freqtrade/freqtrade",
+      "section": "frameworks",
+      "description": "Python bot framework with backtesting, hyperopt and Telegram or web UI control; trades Hyperliquid spot and futures through an API wallet, per its [exchange notes](https://www.freqtrade.io/en/stable/exchanges/#hyperliquid).",
+      "interface": [
+        "cli",
+        "app"
+      ],
+      "license": "GPL-3.0",
+      "needs": "wallet-key",
+      "funds": "you",
+      "simulate": [
+        "backtest",
+        "forward"
+      ],
+      "live": "auto",
+      "source": "https://www.freqtrade.io/en/stable/exchanges/#hyperliquid",
+      "check": "read",
+      "repo": "freqtrade/freqtrade",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "Hummingbot",
+      "url": "https://github.com/hummingbot/hummingbot",
+      "section": "frameworks",
+      "description": "Market-making and algo trading framework with Hyperliquid spot and perpetual [connectors](https://hummingbot.org/exchanges/hyperliquid/), including HIP-3 markets, vaults and paper trading.",
+      "interface": [
+        "cli"
+      ],
+      "license": "Apache-2.0",
+      "needs": "wallet-key",
+      "funds": "you",
+      "simulate": [
+        "forward"
+      ],
+      "live": "auto",
+      "source": "https://hummingbot.org/exchanges/hyperliquid/",
+      "check": "read",
+      "repo": "hummingbot/hummingbot",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "Jesse",
+      "url": "https://github.com/jesse-ai/jesse",
+      "section": "frameworks",
+      "description": "Python framework for researching, backtesting, paper and live trading strategies, with a local MCP server for AI assistants and Hyperliquid on its [live trading list](https://docs.jesse.trade/docs/supported-exchanges).",
+      "interface": [
+        "sdk",
+        "app",
+        "mcp-local"
+      ],
+      "license": "MIT",
+      "needs": "wallet-key",
+      "funds": "you",
+      "simulate": [
+        "backtest",
+        "forward"
+      ],
+      "live": "auto",
+      "source": "https://docs.jesse.trade/docs/supported-exchanges",
+      "check": "read",
+      "repo": "jesse-ai/jesse",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "NautilusTrader",
+      "url": "https://github.com/nautechsystems/nautilus_trader",
+      "section": "frameworks",
+      "description": "Event-driven trading engine in Rust with Python bindings, whose [Hyperliquid adapter](https://nautilustrader.io/docs/latest/integrations/hyperliquid/) covers live market data, order execution and testnet.",
+      "interface": [
+        "sdk"
+      ],
+      "license": "LGPL-3.0",
+      "needs": "wallet-key",
+      "funds": "you",
+      "simulate": [
+        "backtest",
+        "testnet"
+      ],
+      "live": "auto",
+      "source": "https://nautilustrader.io/docs/latest/integrations/hyperliquid/",
+      "check": "read",
+      "repo": "nautechsystems/nautilus_trader",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "OctoBot",
+      "url": "https://github.com/Drakkar-Software/OctoBot",
+      "section": "frameworks",
+      "description": "Bot for grid, DCA, AI and TradingView strategies with backtesting and paper trading; trades Hyperliquid spot through its REST and WebSocket APIs.",
+      "interface": [
+        "app"
+      ],
+      "license": "GPL-3.0",
+      "needs": "wallet-key",
+      "funds": "you",
+      "simulate": [
+        "backtest",
+        "forward"
+      ],
+      "live": "auto",
+      "source": "https://github.com/Drakkar-Software/OctoBot",
+      "check": "read",
+      "repo": "Drakkar-Software/OctoBot",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "Passivbot",
+      "url": "https://github.com/enarjord/passivbot",
+      "section": "frameworks",
+      "description": "Perpetual futures bot in Python and Rust that manages resting limit orders, with a backtester and optimizer; supports Hyperliquid.",
+      "interface": [
+        "cli"
+      ],
+      "license": "Unlicense",
+      "needs": "wallet-key",
+      "funds": "you",
+      "simulate": [
+        "backtest"
+      ],
+      "live": "auto",
+      "source": "https://github.com/enarjord/passivbot",
+      "check": "read",
+      "repo": "enarjord/passivbot",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "Hyperliquid node",
+      "url": "https://github.com/hyperliquid-dex/node",
+      "section": "infra-nodes",
+      "description": "Official software for running a non-validating node or a validator, with flags to write fills, order statuses and raw book diffs and to serve EVM RPC.",
+      "interface": [
+        "cli",
+        "docs"
+      ],
+      "license": "Apache-2.0",
+      "needs": "nothing",
+      "funds": "none",
+      "simulate": [],
+      "live": "no",
+      "source": "https://github.com/hyperliquid-dex/node",
+      "check": "read",
+      "repo": "hyperliquid-dex/node",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "nanoreth",
+      "url": "https://github.com/hl-archive-node/nanoreth",
+      "section": "infra-nodes",
+      "description": "HyperEVM archive node based on reth that serves EVM JSON-RPC from a hl-node feed, referenced in the official Builder Tools.",
+      "interface": [
+        "cli"
+      ],
+      "license": "none",
+      "needs": "nothing",
+      "funds": "none",
+      "simulate": [],
+      "live": "no",
+      "source": "https://github.com/hl-archive-node/nanoreth",
+      "check": "read",
+      "repo": "hl-archive-node/nanoreth",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "order_book_server",
+      "url": "https://github.com/hyperliquid-dex/order_book_server",
+      "section": "infra-nodes",
+      "description": "Local WebSocket server that serves l2Book, trades and a full l4Book from your own non-validating node, published under hyperliquid-dex as a standalone project.",
+      "interface": [
+        "api"
+      ],
+      "license": "none",
+      "needs": "nothing",
+      "funds": "none",
+      "simulate": [],
+      "live": "no",
+      "source": "https://github.com/hyperliquid-dex/order_book_server",
+      "check": "read",
+      "repo": "hyperliquid-dex/order_book_server",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "Alchemy",
+      "url": "https://www.alchemy.com/hyperevm",
+      "section": "infra-rpc",
+      "description": "HyperEVM RPC, APIs and account abstraction; needs an Alchemy account and API key.",
+      "interface": [
+        "api"
+      ],
+      "license": "closed",
+      "needs": "api-key",
+      "funds": "none",
+      "simulate": [],
+      "live": "no",
+      "source": "https://www.alchemy.com/hyperevm",
+      "check": "read",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "Chainstack",
+      "url": "https://chainstack.com/build-better-with-hyperliquid/",
+      "section": "infra-rpc",
+      "description": "HyperEVM and HyperCore RPC, archive data, dedicated nodes and a [testnet HYPE faucet](https://faucet.chainstack.com/hyperliquid-testnet-faucet); needs a Chainstack account.",
+      "interface": [
+        "api"
+      ],
+      "license": "closed",
+      "needs": "account",
+      "funds": "none",
+      "simulate": [],
+      "live": "no",
+      "source": "https://chainstack.com/build-better-with-hyperliquid/",
+      "check": "read",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "Dwellir",
+      "url": "https://www.dwellir.com/networks/hyperliquid",
+      "section": "infra-rpc",
+      "description": "HyperEVM JSON-RPC, the HyperCore Info API, an order book WebSocket and gRPC streams; needs a Dwellir API key.",
+      "interface": [
+        "api"
+      ],
+      "license": "closed",
+      "needs": "api-key",
+      "funds": "none",
+      "simulate": [],
+      "live": "no",
+      "source": "https://www.dwellir.com/networks/hyperliquid",
+      "check": "read",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "HyperEVM public RPC",
+      "url": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/hyperevm/json-rpc",
+      "section": "infra-rpc",
+      "description": "Official endpoint at `rpc.hyperliquid.xyz/evm` (chain ID 999) and the JSON-RPC methods it supports.",
+      "interface": [
+        "api"
+      ],
+      "license": "closed",
+      "needs": "nothing",
+      "funds": "none",
+      "simulate": [],
+      "live": "no",
+      "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/hyperevm/json-rpc",
+      "check": "read",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "HypeRPC",
+      "url": "https://hyperpc.app",
+      "section": "infra-rpc",
+      "description": "Dedicated Hyperliquid RPC nodes, data APIs and order book WebSockets, now part of Hyperdash; needs an account.",
+      "interface": [
+        "api"
+      ],
+      "license": "closed",
+      "needs": "account",
+      "funds": "none",
+      "simulate": [],
+      "live": "no",
+      "source": "https://hyperpc.app",
+      "check": "read",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "QuickNode",
+      "url": "https://www.quicknode.com/chains/hyperliquid",
+      "section": "infra-rpc",
+      "description": "HyperEVM RPC and HyperCore data over JSON-RPC, WebSockets, gRPC and Streams; needs a QuickNode account.",
+      "interface": [
+        "api"
+      ],
+      "license": "closed",
+      "needs": "account",
+      "funds": "none",
+      "simulate": [],
+      "live": "no",
+      "source": "https://www.quicknode.com/chains/hyperliquid",
+      "check": "read",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "Envio",
+      "url": "https://envio.dev/chains/hyperliquid",
+      "section": "infra-indexing",
+      "description": "HyperIndex turns HyperEVM contract events into a real-time API, and HyperSync and HyperRPC serve historical and live chain data with an API token.",
+      "interface": [
+        "api",
+        "cli"
+      ],
+      "license": "closed",
+      "needs": "api-key",
+      "funds": "none",
+      "simulate": [],
+      "live": "no",
+      "source": "https://envio.dev/chains/hyperliquid",
+      "check": "read",
+      "repo": "enviodev/hyperindex",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "Goldsky",
+      "url": "https://docs.goldsky.com/chains/hyperevm",
+      "section": "infra-indexing",
+      "description": "Subgraphs, Turbo pipelines and Edge RPC for HyperEVM mainnet and testnet; needs a Goldsky account and API key.",
+      "interface": [
+        "api",
+        "cli"
+      ],
+      "license": "closed",
+      "needs": "api-key",
+      "funds": "none",
+      "simulate": [],
+      "live": "no",
+      "source": "https://docs.goldsky.com/chains/hyperevm",
+      "check": "read",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "SQD",
+      "url": "https://docs.sqd.dev/en/portal/hyperliquid/overview",
+      "section": "infra-indexing",
+      "description": "Portal API that streams HyperCore fills, replica commands and HyperEVM data over HTTP, filtered by user or asset, plus a hosted Portal MCP server with Hyperliquid tools.",
+      "interface": [
+        "api",
+        "mcp-remote"
+      ],
+      "license": "closed",
+      "needs": "nothing",
+      "funds": "none",
+      "simulate": [],
+      "live": "no",
+      "source": "https://docs.sqd.dev/en/portal/hyperliquid/overview",
+      "check": "ran",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "Unit",
+      "url": "https://hyperunit.xyz",
+      "section": "infra-bridges",
+      "description": "Bridge that brings native BTC, ETH, SOL and other assets to Hyperliquid as spot assets, with a public API to generate deposit and withdrawal addresses, estimate fees and track operations.",
+      "interface": [
+        "api",
+        "app"
+      ],
+      "license": "closed",
+      "needs": "nothing",
+      "funds": "custodial",
+      "simulate": [],
+      "live": "no",
+      "source": "https://docs.hyperunit.xyz",
+      "check": "read",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "API wallets and nonces",
+      "url": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/nonces-and-api-wallets",
+      "section": "rules",
+      "description": "How API (agent) wallets sign for a master account or sub-account, how nonces work, and why account queries need the account's own address.",
+      "interface": [
+        "docs"
+      ],
+      "license": "n/a",
+      "needs": "nothing",
+      "funds": "none",
+      "simulate": [],
+      "live": "no",
+      "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/nonces-and-api-wallets",
+      "check": "read",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "Builder codes",
+      "url": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/builder-codes",
+      "section": "rules",
+      "description": "How apps charge a fee on orders they send for you, the maximum fee you approve, and the caps for perps and spot.",
+      "interface": [
+        "docs"
+      ],
+      "license": "n/a",
+      "needs": "nothing",
+      "funds": "none",
+      "simulate": [],
+      "live": "no",
+      "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/builder-codes",
+      "check": "read",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "Funding",
+      "url": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/funding",
+      "section": "rules",
+      "description": "How the hourly funding rate combines a fixed interest component with a premium, and which side pays.",
+      "interface": [
+        "docs"
+      ],
+      "license": "n/a",
+      "needs": "nothing",
+      "funds": "none",
+      "simulate": [],
+      "live": "no",
+      "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/funding",
+      "check": "read",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "HIP-3: builder-deployed perpetuals",
+      "url": "https://hyperliquid.gitbook.io/hyperliquid-docs/hyperliquid-improvement-proposals-hips/hip-3-builder-deployed-perpetuals",
+      "section": "rules",
+      "description": "How permissionless perp markets work, what the deployer runs, and how to trade them through the same API.",
+      "interface": [
+        "docs"
+      ],
+      "license": "n/a",
+      "needs": "nothing",
+      "funds": "none",
+      "simulate": [],
+      "live": "no",
+      "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/hyperliquid-improvement-proposals-hips/hip-3-builder-deployed-perpetuals",
+      "check": "read",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "HIP-4: outcome markets",
+      "url": "https://hyperliquid.gitbook.io/hyperliquid-docs/hyperliquid-improvement-proposals-hips/hip-4-outcome-markets",
+      "section": "rules",
+      "description": "Fully collateralized contracts that settle within a fixed range, used for prediction markets, with no leverage or liquidations.",
+      "interface": [
+        "docs"
+      ],
+      "license": "n/a",
+      "needs": "nothing",
+      "funds": "none",
+      "simulate": [],
+      "live": "no",
+      "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/hyperliquid-improvement-proposals-hips/hip-4-outcome-markets",
+      "check": "read",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "Rate limits and user limits",
+      "url": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/rate-limits-and-user-limits",
+      "section": "rules",
+      "description": "Per-IP request weights and per-address limits to plan a bot around.",
+      "interface": [
+        "docs"
+      ],
+      "license": "n/a",
+      "needs": "nothing",
+      "funds": "none",
+      "simulate": [],
+      "live": "no",
+      "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/rate-limits-and-user-limits",
+      "check": "read",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    },
+    {
+      "name": "Tick and lot size",
+      "url": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/tick-and-lot-size",
+      "section": "rules",
+      "description": "Price and size precision rules (significant figures and `szDecimals`) that every order must meet.",
+      "interface": [
+        "docs"
+      ],
+      "license": "n/a",
+      "needs": "nothing",
+      "funds": "none",
+      "simulate": [],
+      "live": "no",
+      "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/tick-and-lot-size",
+      "check": "read",
+      "verified": "2026-12-08",
+      "by_maintainer": false
+    }
+  ]
+}
