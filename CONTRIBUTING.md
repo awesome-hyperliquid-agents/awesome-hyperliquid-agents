@@ -24,6 +24,7 @@ An entry belongs if an agent can call it (an MCP server, an agent skill or plugi
    funds = "none"
    simulate = []
    live = "no"
+   pay = ["free"]
    source = "https://github.com/example/example-mcp#readme"
    repo = "example/example-mcp"
    verified = 2026-12-08
@@ -46,12 +47,17 @@ No time for that? Open a "Suggest an entry" issue and a maintainer will add it.
 - `section`: one of the ids in the `[[section]]` tables at the top of `entries.toml`.
 - `description`: one line that starts with a capital letter and ends with a period. Say what it does and what it needs when that applies, such as a sign-in, an API key, a paid plan or your own API wallet. Keep it plain and factual. Do not use words such as "best", "leading", "#1", "fastest", "powerful" or "revolutionary". No star counts, prices, performance figures or claims about returns. The license goes in `license`, not here.
 - `interface`: how an agent reaches it. A list from `mcp-remote`, `mcp-local`, `skill`, `cli`, `sdk`, `api`, `file`, `app`, `docs`.
-- `license`, `needs`, `funds`, `simulate`, `live`: the five tags. Their allowed words are listed in the README under "How to read an entry".
+- `license`, `needs`, `funds`, `simulate`, `live`, `pay`: the six tags. Their allowed words are listed in the README under "How to read an entry". For `pay`, read the project's own pricing page, and for open code check whether it adds a builder fee or a referral code by default.
+- `works_in`: the assistants it can be added to, such as ChatGPT, Claude, Grok, Hermes Agent or OpenClaw. Required under "In your AI assistant"; the allowed names are in `build.py`.
+- `listed_in`: where a directory that reviews its listings has approved it, as `{ directory = "chatgpt", url = "..." }`, linking the listing itself. Only directories in `build.py` count, because each reviews what it lists.
 - `source`: the page where the project itself says it supports Hyperliquid.
 - `repo`: `owner/name` on GitHub, when there is one. The weekly check reads it.
 - `verified`: the date you checked the entry.
 - `check`: `ran` if you connected to it or ran it, `read` if you read its docs or code.
 - `by_maintainer`: `true` only on Senpi's own entries.
+- `reviewed_commit`: for open-code tools that take a key or can trade, the full 40-character commit whose key handling a maintainer read. Maintainers fill it in; leave it out of a new submission.
+
+Descriptions are read by agents as well as people, so a description carries no link, no code, no host name and no instruction to its reader. Links go in `url` and `source`. The build refuses anything else.
 
 ## Inclusion rules
 
@@ -68,6 +74,24 @@ An entry is accepted when all of these are true:
 - **Trading tools have an owner.** A tool that can place trades is listed only if its code is open, or its operator is a named company that can be reached.
 - **No plain copies.** A wrapper over Hyperliquid's public info API is listed only if it adds something it states, such as a hosted endpoint, history, wallet analytics, alerts or limits.
 
+## Tools that take a key or can trade
+
+An entry takes a key or can trade when `needs` is `wallet-key`, `live` is not `no`, or `funds` is `delegated` or `custodial`. These entries can cost someone money, so they get a slower and harder review. All of these must hold:
+
+1. **Open code, or it never receives a key.** A closed tool that asks for any private key is not listed.
+2. **Two approvals.** Two maintainers, neither of them the submitter, and one of them has read the code path the key takes.
+3. **The version read is recorded.** That commit goes in `reviewed_commit`, and the README links to it.
+4. **The checklist in the pull request template is answered**, by the submitter and checked by the reviewer: where the key is loaded and every host the tool talks to; anything fetched and run at install, and any obfuscated code; whether the package name and publisher match the repository; any withdraw, send or approve call; the builder fee and its maximum.
+5. **90 days of public history** for the repository and its package, unless it comes from a known exchange or protocol team. Age is used and not stars, because stars can be bought.
+6. **Never run with a real key.** Reviewers and their agents test in a throwaway environment only.
+
+After listing:
+
+7. **The weekly check flags change.** For these entries it reports a new repository owner, a rename, or commits since `reviewed_commit`. The change is re-read. An entry not re-read within 90 days of changing comes off until it is.
+8. **Any one maintainer can remove an entry on a credible report.** Restoring it takes two approvals.
+
+There is no promised turnaround time for these reviews. Comparable lists decide in batches over weeks, and a written reason on every decision matters more than speed.
+
 This is a curated list, not a directory. Meeting the rules makes an entry eligible; maintainers may still decline one that adds little to what is already listed, and will say why.
 
 ## What "verified" means
@@ -77,7 +101,7 @@ Before an entry is listed, a maintainer checks that:
 - the link answers, the project's own page states Hyperliquid support, and the description matches that page;
 - a GitHub repository is not archived, had a push in the last 12 months, and has the license the entry says;
 - a remote MCP server returns its tool list without any key (`check = "ran"`), or its docs were read (`check = "read"`);
-- for anything where `funds` is not `none`: if the code is open, where the key is loaded and where it is sent; if it is closed, what the service's own docs say.
+- for anything that takes a key or can trade: the rules under "Tools that take a key or can trade", including a recorded read of the key path when the code is open; for a closed service, what the service's own docs say and that it never receives a private key.
 
 It does not mean an audit, a view on results, or a promise that the next release is safe.
 
@@ -91,11 +115,11 @@ It does not mean an audit, a view on results, or a promise that the next release
 
 ## Removal
 
-An entry is removed when its link breaks, its repository is archived, it stops being maintained, or its description is no longer true. On a credible report of stolen funds or keys, the entry is removed first and looked into after. If you spot a problem, open a "Report a problem" issue or a pull request.
+An entry is removed when its link breaks, its repository is archived, it stops being maintained, or its description is no longer true. On a credible report of stolen funds or keys, the entry is removed first and looked into after; restoring it takes two approvals. If you spot a problem, open a "Report a problem" issue or a pull request. A security problem, such as a listed tool that leaks keys, goes through the private route in [SECURITY.md](SECURITY.md) instead.
 
 ## Weekly review
 
-A script checks every link once a week, and checks GitHub entries for archived status and recent activity. It opens an issue with what it found. A maintainer fixes or removes entries by pull request, and the "Last reviewed" date in the README moves when that pull request merges.
+A script checks every link once a week, and checks GitHub entries for archived status and recent activity. For entries with a `reviewed_commit` it also reports a new owner or name and any commits since the read. It opens an issue with what it found. A maintainer fixes or removes entries by pull request, and the "Last reviewed" date in the README moves when that pull request merges.
 
 ## License
 

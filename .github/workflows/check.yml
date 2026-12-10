@@ -15,6 +15,14 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           fetch-depth: 0
+      - name: Use the build script from the base branch, so a pull request never runs its own code
+        if: github.event_name == 'pull_request'
+        env:
+          BASE_REF: ${{ github.base_ref }}
+        run: |
+          if git cat-file -e "origin/$BASE_REF:build.py" 2>/dev/null; then
+            git checkout "origin/$BASE_REF" -- build.py
+          fi
       - name: Check the build script itself
         run: python3 build.py --selftest
       - name: Check entries.toml and that README.md and entries.json are up to date
