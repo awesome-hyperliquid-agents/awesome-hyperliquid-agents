@@ -7,7 +7,7 @@ A curated list of what an AI agent can use to research, simulate and trade on Hy
 
 **For agents:** the same list is available as JSON, with every tag explained in the file: [entries.json](https://raw.githubusercontent.com/awesome-hyperliquid-agents/awesome-hyperliquid-agents/main/entries.json).
 
-Last reviewed: 2026-12-08. 107 entries. The list is reviewed weekly.
+Last reviewed: 2026-12-08. 105 entries. The list is reviewed weekly.
 
 ## Contents
 
@@ -16,9 +16,6 @@ Last reviewed: 2026-12-08. 107 entries. The list is reviewed weekly.
 - [Official sources](#official-sources)
 - [Agents](#agents)
 - [In your AI assistant](#in-your-ai-assistant)
-  - [Research](#research)
-  - [Trade](#trade)
-  - [Simulate](#simulate)
 - [MCP servers](#mcp-servers)
   - [Market data](#market-data)
   - [Trading](#trading)
@@ -96,7 +93,7 @@ Ready-made agents that research or trade Hyperliquid, hosted or self-hosted. Con
 
 - <a id="entry-nofx"></a>[NOFX](https://github.com/NoFxAiOS/nofx) - Self-hosted AI trading system for Hyperliquid, Binance, OKX and Bitget that drafts trade plans for you to approve, or runs a strategy continuously in Autopilot mode; model calls are paid from a wallet you fund.<br>
   `AGPL-3.0` · `needs: wallet-key` · `funds: you` · `live: auto` · `pay: free, trade-fee` · code read at [65e9037](https://github.com/NoFxAiOS/nofx/tree/65e9037b452707c216d9746ea2c942fd1843badc)
-- <a id="entry-senpi"></a>[Senpi](https://senpi.ai) - Non-custodial AI quant for Hyperliquid that researches markets, codes your strategy, simulates it on HyperSim and runs it live around the clock, each strategy on its own wallet; needs a Senpi account, and trades carry no Senpi fee on a paid plan.<br>
+- <a id="entry-senpi"></a>[Senpi](https://senpi.ai) - Non-custodial AI quant for Hyperliquid that researches markets, codes your strategy, simulates it on HyperSim and runs it live around the clock, each strategy on its own wallet; needs a Senpi account, and trades carry no Senpi trade fee on a paid plan or while the account has credits.<br>
   `closed` · `needs: account` · `funds: delegated` · `simulate: forward` · `live: auto` · `pay: free-tier, trade-fee` · `maintainer's own`
 - <a id="entry-superior-trade-terminal"></a>[Superior Trade Terminal](https://github.com/Superior-Trade/trading-terminal) - Self-hosted AI trading terminal for Hyperliquid: sketch a path on the chart and get a setup with entry, stop and target plus a generated Freqtrade strategy that runs on Superior Trade's service; needs a Superior Trade API key. Its agent skills are listed separately as Superior Skills.<br>
   `Apache-2.0` · `needs: api-key` · `funds: delegated` · `simulate: backtest, testnet` · `live: approval` · `pay: free-tier, trade-fee` · code read at [f0a2081](https://github.com/Superior-Trade/trading-terminal/tree/f0a2081c51f509e761e4176323ff2bf20c3f9961)
@@ -105,11 +102,9 @@ Ready-made agents that research or trade Hyperliquid, hosted or self-hosted. Con
 
 ## In your AI assistant
 
-Apps, connectors, plugins and skills you add to an AI assistant such as ChatGPT, Claude, Grok, Hermes Agent or OpenClaw, grouped by what they do. Each says which assistants it works in. "Approved in" links each listing that passed that directory's own review; a connector you add by its address works but is not marked approved.
+Apps, connectors, plugins and skills you add to an AI assistant such as ChatGPT, Claude, Grok, Hermes Agent or OpenClaw. Each says which assistants it works in. "Approved in" links each listing that passed that directory's own review; a connector you add by its address works but is not marked approved.
 
 **Start here** (free to try, no key, no account, never touches funds): [AlphaYou](#entry-alphayou), [Evidence Deflator](#entry-evidence-deflator), [Hermes Agent Hyperliquid skill](#entry-hermes-agent-hyperliquid-skill), [Hyperliquid Desk](#entry-hyperliquid-desk), [Hyperliquid PnL Auditor](#entry-hyperliquid-pnl-auditor), [LuxAlgo](#entry-luxalgo), [Market Search](#entry-market-search), [OpenAlgo Charts](#entry-openalgo-charts), [Sperax Trading Desk](#entry-sperax-trading-desk), [Syndicate](#entry-syndicate).
-
-### Research
 
 - <a id="entry-alphayou"></a>[AlphaYou](https://alphayou.net) - Research app that tracks Hyperliquid wallets: top traders by score or Sharpe, their positions, cohort position changes, funding and open interest, next to US Congress, insider and fund filings; read-only and needs no key.<br>
   `closed` · `needs: nothing` · `funds: none` · `live: no` · `pay: free-tier`<br>
@@ -147,6 +142,9 @@ Apps, connectors, plugins and skills you add to an AI assistant such as ChatGPT,
 - <a id="entry-openalgo-charts"></a>[OpenAlgo Charts](https://github.com/godaliens/hermes-plugin-openalgo-charts) - Hermes Desktop page that draws candle charts for Hyperliquid mainnet and testnet from the public API, alongside Binance and Aster; it places no trades.<br>
   `none` · `needs: nothing` · `funds: none` · `live: no` · `pay: free`<br>
   works in Hermes Agent · approved in [Hermes Agent](https://hermesagent.com/marketplace/openalgo-charts)
+- <a id="entry-senpi-agent-connector"></a>[Senpi agent connector](https://senpi.ai/connectors) - Connects an AI assistant to your own Senpi agent, which researches Hyperliquid, writes and simulates strategies and trades them, asking you to approve each trade or strategy first unless you turn asking off for that tool in the Senpi app; each strategy trades from its own wallet. It needs a Senpi account; chats with the agent and simulations use Senpi credits, and trades carry no Senpi trade fee on a paid plan or while the account has credits.<br>
+  `closed` · `needs: account` · `funds: delegated` · `simulate: forward` · `live: approval` · `pay: free-tier, trade-fee` · `maintainer's own`<br>
+  works in ChatGPT, Claude, Grok, Hermes Agent, Muse
 - <a id="entry-senpi-ai-quant"></a>[Senpi — AI Quant](https://github.com/Senpi-ai/senpi-plugin) - Senpi's plugin for AI assistants: what is moving on Hyperliquid and why, ranked signals, smart-money positioning and trader research, plus strategy simulations on HyperSim; nothing in it trades real money, and it needs a Senpi sign-in.<br>
   `Apache-2.0` · `needs: account` · `funds: none` · `simulate: forward` · `live: no` · `pay: free-tier` · `maintainer's own`<br>
   works in ChatGPT, Claude, Claude Code, Codex, Cursor, Grok, Hermes Agent, Muse · approved in [ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6abeaaaa2e6c8191bc8ec610c0e7a629), [Hermes Agent](https://hermesagent.com/marketplace/senpi)
@@ -164,18 +162,6 @@ Apps, connectors, plugins and skills you add to an AI assistant such as ChatGPT,
   works in ChatGPT, Claude, Cursor, Gemini, Grok · approved in [ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6a8175e3469081918210ab85e581d827)
 
 Also useful here: [Allium](#entry-allium), listed under Market data; [Coinversa Pulse](#entry-coinversa-pulse), listed under Market data; [Nansen](#entry-nansen), listed under Market data; [0xArchive](#entry-0xarchive), listed under Data an agent can read; [Aperiodic](#entry-aperiodic), listed under Data an agent can read; [Bitquery](#entry-bitquery), listed under Data an agent can read; [Vike Data API](#entry-vike-data-api), listed under Data an agent can read; [Dwellir](#entry-dwellir), listed under RPC and data endpoints.
-
-### Trade
-
-- <a id="entry-senpi-agent-connector"></a>[Senpi agent connector](https://senpi.ai/connectors) - Connects an AI assistant to your own Senpi agent, which researches Hyperliquid, writes and simulates strategies and trades them, asking you to approve each trade or strategy first; each strategy trades from its own wallet; it needs a Senpi account, and trades carry no Senpi fee on a paid plan.<br>
-  `closed` · `needs: account` · `funds: delegated` · `simulate: forward` · `live: approval` · `pay: free-tier, trade-fee` · `maintainer's own`<br>
-  works in ChatGPT, Claude, Grok, Hermes Agent, Muse
-
-### Simulate
-
-- <a id="entry-hypersim"></a>[HyperSim](https://senpi.ai/resources/learn/how-hypersim-works) - Senpi's simulated Hyperliquid exchange: a strategy runs as code and trades a virtual balance against Hyperliquid's live order book, with live funding; reached through the Senpi plugin or a Senpi agent, runs on Senpi credits and needs a Senpi sign-in.<br>
-  `closed` · `needs: account` · `funds: none` · `simulate: forward` · `live: no` · `pay: free-tier` · `maintainer's own`<br>
-  works in ChatGPT, Claude, Claude Code, Codex, Cursor, Grok, Hermes Agent, Muse · approved in [ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6abeaaaa2e6c8191bc8ec610c0e7a629)
 
 ## MCP servers
 
@@ -300,7 +286,7 @@ APIs and files. MCP servers are listed above.
   `closed` · `needs: account` · `funds: none` · `live: no` · `pay: paid`
 - <a id="entry-hypertracker"></a>[HyperTracker](https://hypertracker.io) - API for Hyperliquid wallet positions, PnL, cohorts, liquidations and BBO, L2 and L4 order book streams with the wallet behind each order, plus webhooks and an LLM skill; needs an API key.<br>
   `closed` · `needs: api-key` · `funds: none` · `live: no` · `pay: free-tier`
-- <a id="entry-senpi-open-data"></a>[Senpi open data](https://senpi.ai/resources/learn/hyperliquid-market-data-json) - JSON files with no key: every Hyperliquid asset, one data file per asset, and where top traders are positioned; the page gives each file's address.<br>
+- <a id="entry-senpi-open-data"></a>[Senpi open data](https://senpi.ai/resources/learn/hyperliquid-market-data-json) - Two JSON endpoints with no key, free to use with a link back: every Hyperliquid perp Senpi covers, and a file per asset with market signals, top traders' positioning and Senpi's own signal score and written read; the page documents every field.<br>
   `closed` · `needs: nothing` · `funds: none` · `live: no` · `pay: free` · `maintainer's own`
 - <a id="entry-tardis-dev"></a>[Tardis.dev](https://docs.tardis.dev/historical-data-details/hyperliquid) - Tick-level historical Hyperliquid market data in the WebSocket API format with an API key; first-of-month CSV files download without a key.<br>
   `closed` · `needs: api-key` · `funds: none` · `simulate: backtest` · `live: no` · `pay: free-tier`
@@ -368,8 +354,6 @@ Libraries and command lines that an agent, or code it writes, uses to call Hyper
   `Apache-2.0` · `needs: nothing` · `funds: none` · `simulate: forward` · `live: no` · `pay: free`
 - <a id="entry-hyperliquid-cli"></a>[hyperliquid-cli](https://github.com/chrisling-dev/hyperliquid-cli) - Terminal client built on nktkas/hyperliquid with orders, live position and price views, multiple accounts, testnet and JSON output.<br>
   `MIT` · `needs: wallet-key` · `funds: you` · `simulate: testnet` · `live: auto` · `pay: free` · code read at [c32a108](https://github.com/chrisling-dev/hyperliquid-cli/tree/c32a108b37cab18a281f186ef39ee817baf6b5d2)
-- <a id="entry-hyperliquid-whale-tracker"></a>[hyperliquid-whale-tracker](https://github.com/Senpi-ai/hyperliquid-whale-tracker) - Python script that prints large Hyperliquid trades as they happen, on the main perp dex and HIP-3 dexes, and alerts when watched wallets open, close or flip, with Slack and Discord webhooks; no account and no key.<br>
-  `MIT` · `needs: nothing` · `funds: none` · `live: no` · `pay: free` · `maintainer's own`
 - <a id="entry-perp-cli"></a>[perp-cli](https://github.com/hypurrquant/perp-cli) - Command line, MCP server and agent skill for perps on Hyperliquid (including HIP-3 and HIP-4 markets) and other DEXs, with market data, funding comparisons, backtests and execution with dry runs.<br>
   `MIT` · `needs: wallet-key` · `funds: you` · `simulate: testnet, backtest` · `live: auto` · `pay: free` · code read at [c1a5e19](https://github.com/hypurrquant/perp-cli/tree/c1a5e1964a904fe2df2c3dc1a3684a93ff68994e)
 

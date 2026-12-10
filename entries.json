@@ -119,19 +119,8 @@
       "title": "Agents"
     },
     {
-      "id": "ai-research",
-      "title": "Research",
-      "group": "In your AI assistant"
-    },
-    {
-      "id": "ai-trade",
-      "title": "Trade",
-      "group": "In your AI assistant"
-    },
-    {
-      "id": "ai-simulate",
-      "title": "Simulate",
-      "group": "In your AI assistant"
+      "id": "ai-assistant",
+      "title": "In your AI assistant"
     },
     {
       "id": "mcp-data",
@@ -427,7 +416,7 @@
       "name": "Senpi",
       "url": "https://senpi.ai",
       "section": "agents",
-      "description": "Non-custodial AI quant for Hyperliquid that researches markets, codes your strategy, simulates it on HyperSim and runs it live around the clock, each strategy on its own wallet; needs a Senpi account, and trades carry no Senpi fee on a paid plan.",
+      "description": "Non-custodial AI quant for Hyperliquid that researches markets, codes your strategy, simulates it on HyperSim and runs it live around the clock, each strategy on its own wallet; needs a Senpi account, and trades carry no Senpi trade fee on a paid plan or while the account has credits.",
       "interface": [
         "app"
       ],
@@ -513,7 +502,7 @@
     {
       "name": "AlphaYou",
       "url": "https://alphayou.net",
-      "section": "ai-research",
+      "section": "ai-assistant",
       "description": "Research app that tracks Hyperliquid wallets: top traders by score or Sharpe, their positions, cohort position changes, funding and open interest, next to US Congress, insider and fund filings; read-only and needs no key.",
       "interface": [
         "mcp-remote"
@@ -545,7 +534,7 @@
     {
       "name": "Ask Gina",
       "url": "https://askgina.ai",
-      "section": "ai-research",
+      "section": "ai-assistant",
       "description": "ChatGPT and Codex app with Hyperliquid market data and charts and the positions in your own Gina wallet; it cannot place trades from the chat, and it needs a Gina account.",
       "interface": [
         "mcp-remote"
@@ -578,7 +567,7 @@
     {
       "name": "Corvan",
       "url": "https://corvan.trade/mcp-server",
-      "section": "ai-research",
+      "section": "ai-assistant",
       "description": "Perp data across Binance, Bybit, OKX and Hyperliquid in the chat: liquidation levels, funding and options; it cannot place orders, and it needs a Corvan sign-in.",
       "interface": [
         "mcp-remote"
@@ -610,7 +599,7 @@
     {
       "name": "Evidence Deflator",
       "url": "https://evidencedeflator.com",
-      "section": "ai-research",
+      "section": "ai-assistant",
       "description": "Tests whether a Hyperliquid wallet's record shows skill or luck, correcting for its having been picked from a leaderboard of thousands; open code, with a hosted API and MCP server that are free to call.",
       "interface": [
         "mcp-remote",
@@ -644,7 +633,7 @@
     {
       "name": "Hermes Agent Hyperliquid skill",
       "url": "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/blockchain/hyperliquid",
-      "section": "ai-research",
+      "section": "ai-assistant",
       "description": "Official read-only Hyperliquid skill for Hermes Agent over the public info API: markets, candles, funding, order book, wallet state, fills, orders and a post-trade review; no key and no signing.",
       "interface": [
         "skill"
@@ -677,7 +666,7 @@
     {
       "name": "Hive Intelligence",
       "url": "https://www.hiveintelligence.xyz",
-      "section": "ai-research",
+      "section": "ai-assistant",
       "description": "Crypto data MCP server, command line and SDK whose Hyperliquid tools read the whole public info API: perp and spot markets, order books, account state, vaults, staking and HIP-3 and HIP-4 markets; every call needs a Hive sign-in or API key and spends credits.",
       "interface": [
         "mcp-remote",
@@ -713,7 +702,7 @@
     {
       "name": "Hyperliquid Desk",
       "url": "https://github.com/KevinM0001/hermes-hyperliquid-plugin",
-      "section": "ai-research",
+      "section": "ai-assistant",
       "description": "Hermes Agent plugin with a read-only Hyperliquid dashboard and agent tools: order book, taker flow, wallets, alerts and candles from Hyperliquid's public API, plus stop clusters and the full book from its author's own node; by default the node panels connect through the author's relay, which sees your IP, and one setting turns that off.",
       "interface": [
         "app"
@@ -746,7 +735,7 @@
     {
       "name": "Hyperliquid PnL Auditor",
       "url": "https://chatgpt.com/plugins/plugin_asdk_app_6ac748e75c30819193c5567268f46b8b",
-      "section": "ai-research",
+      "section": "ai-assistant",
       "description": "ChatGPT app that audits a public Hyperliquid address: account value, positions, spot balances, vaults, portfolio history, fills and funding; it asks for no key and places no trades.",
       "interface": [
         "mcp-remote"
@@ -778,7 +767,7 @@
     {
       "name": "Liqwall",
       "url": "https://liqwall.com",
-      "section": "ai-research",
+      "section": "ai-assistant",
       "description": "Hyperliquid liquidation map for more than 60 markets, including HYPE, gold, oil and stocks, plus liquidations, funding and open interest, from an MCP server that needs no key; the Liqwall site, not the MCP server, offers to link a connected Hyperliquid account to its referral code.",
       "interface": [
         "mcp-remote"
@@ -811,7 +800,7 @@
     {
       "name": "LuxAlgo",
       "url": "https://www.luxalgo.com/mcp/",
-      "section": "ai-research",
+      "section": "ai-assistant",
       "description": "Live charts of Hyperliquid crypto and 24/7 stock perps in the chat, with LuxAlgo's indicator library, session statistics and prop-firm simulations; open code, no account needed to start, and it places no trades.",
       "interface": [
         "mcp-remote"
@@ -846,7 +835,7 @@
     {
       "name": "Market Search",
       "url": "https://github.com/efoltyn/market-search",
-      "section": "ai-research",
+      "section": "ai-assistant",
       "description": "Local MCP server and command line that searches about 30 market data sources; for Hyperliquid it reads perp candles, hourly funding, premium and open interest, including HIP-3 stock and index perps, and it downloads a checksum-checked release binary on first run.",
       "interface": [
         "mcp-local",
@@ -880,7 +869,7 @@
     {
       "name": "OpenAlgo Charts",
       "url": "https://github.com/godaliens/hermes-plugin-openalgo-charts",
-      "section": "ai-research",
+      "section": "ai-assistant",
       "description": "Hermes Desktop page that draws candle charts for Hyperliquid mainnet and testnet from the public API, alongside Binance and Aster; it places no trades.",
       "interface": [
         "app"
@@ -911,9 +900,43 @@
       "by_maintainer": false
     },
     {
+      "name": "Senpi agent connector",
+      "url": "https://senpi.ai/connectors",
+      "section": "ai-assistant",
+      "description": "Connects an AI assistant to your own Senpi agent, which researches Hyperliquid, writes and simulates strategies and trades them, asking you to approve each trade or strategy first unless you turn asking off for that tool in the Senpi app; each strategy trades from its own wallet. It needs a Senpi account; chats with the agent and simulations use Senpi credits, and trades carry no Senpi trade fee on a paid plan or while the account has credits.",
+      "interface": [
+        "mcp-remote"
+      ],
+      "license": "closed",
+      "needs": "account",
+      "funds": "delegated",
+      "simulate": [
+        "forward"
+      ],
+      "live": "approval",
+      "pay": [
+        "free-tier",
+        "trade-fee"
+      ],
+      "source": "https://senpi.ai/connectors",
+      "check": "read",
+      "reviewed_commit": null,
+      "works_in": [
+        "ChatGPT",
+        "Claude",
+        "Grok",
+        "Hermes Agent",
+        "Muse"
+      ],
+      "listed_in": [],
+      "also_in": [],
+      "verified": "2026-12-09",
+      "by_maintainer": true
+    },
+    {
       "name": "Senpi — AI Quant",
       "url": "https://github.com/Senpi-ai/senpi-plugin",
-      "section": "ai-research",
+      "section": "ai-assistant",
       "description": "Senpi's plugin for AI assistants: what is moving on Hyperliquid and why, ranked signals, smart-money positioning and trader research, plus strategy simulations on HyperSim; nothing in it trades real money, and it needs a Senpi sign-in.",
       "interface": [
         "skill",
@@ -960,7 +983,7 @@
     {
       "name": "Sperax Trading Desk",
       "url": "https://github.com/Sperax/chatgpt-plugin",
-      "section": "ai-research",
+      "section": "ai-assistant",
       "description": "Read-only ChatGPT app with funding, open interest and long-short data from OKX and Hyperliquid, position sizing and daily-candle backtests; no sign-in.",
       "interface": [
         "mcp-remote",
@@ -993,7 +1016,7 @@
     {
       "name": "StalkChain",
       "url": "https://github.com/StalkC/stalkchain-plugin",
-      "section": "ai-research",
+      "section": "ai-assistant",
       "description": "Hermes Agent plugin for StalkChain's on-chain data; for Hyperliquid it covers wallet holdings and activity, token details and chain TVL on HyperEVM, with no perp market tools in this plugin; needs a StalkChain account with credits.",
       "interface": [
         "mcp-remote",
@@ -1027,7 +1050,7 @@
     {
       "name": "Syndicate",
       "url": "https://syndicate.trade",
-      "section": "ai-research",
+      "section": "ai-assistant",
       "description": "Read-only ChatGPT app with Hyperliquid perp prices and public trader books, set against Polymarket odds; it needs no account and cannot trade.",
       "interface": [
         "mcp-remote"
@@ -1059,7 +1082,7 @@
     {
       "name": "TraderSpy",
       "url": "https://traderspy.app/mcp",
-      "section": "ai-research",
+      "section": "ai-assistant",
       "description": "Shows where top traders on Hyperliquid, Binance, Bybit and OKX are positioned, with a screener, AI signals and backtests of entry conditions; it has no order tools and needs a TraderSpy sign-in.",
       "interface": [
         "mcp-remote",
@@ -1094,82 +1117,6 @@
       "also_in": [],
       "verified": "2026-12-09",
       "by_maintainer": false
-    },
-    {
-      "name": "Senpi agent connector",
-      "url": "https://senpi.ai/connectors",
-      "section": "ai-trade",
-      "description": "Connects an AI assistant to your own Senpi agent, which researches Hyperliquid, writes and simulates strategies and trades them, asking you to approve each trade or strategy first; each strategy trades from its own wallet; it needs a Senpi account, and trades carry no Senpi fee on a paid plan.",
-      "interface": [
-        "mcp-remote"
-      ],
-      "license": "closed",
-      "needs": "account",
-      "funds": "delegated",
-      "simulate": [
-        "forward"
-      ],
-      "live": "approval",
-      "pay": [
-        "free-tier",
-        "trade-fee"
-      ],
-      "source": "https://senpi.ai/connectors",
-      "check": "read",
-      "reviewed_commit": null,
-      "works_in": [
-        "ChatGPT",
-        "Claude",
-        "Grok",
-        "Hermes Agent",
-        "Muse"
-      ],
-      "listed_in": [],
-      "also_in": [],
-      "verified": "2026-12-09",
-      "by_maintainer": true
-    },
-    {
-      "name": "HyperSim",
-      "url": "https://senpi.ai/resources/learn/how-hypersim-works",
-      "section": "ai-simulate",
-      "description": "Senpi's simulated Hyperliquid exchange: a strategy runs as code and trades a virtual balance against Hyperliquid's live order book, with live funding; reached through the Senpi plugin or a Senpi agent, runs on Senpi credits and needs a Senpi sign-in.",
-      "interface": [
-        "mcp-remote",
-        "app"
-      ],
-      "license": "closed",
-      "needs": "account",
-      "funds": "none",
-      "simulate": [
-        "forward"
-      ],
-      "live": "no",
-      "pay": [
-        "free-tier"
-      ],
-      "source": "https://senpi.ai/resources/learn/how-hypersim-works",
-      "check": "read",
-      "reviewed_commit": null,
-      "works_in": [
-        "ChatGPT",
-        "Claude",
-        "Claude Code",
-        "Codex",
-        "Cursor",
-        "Grok",
-        "Hermes Agent",
-        "Muse"
-      ],
-      "listed_in": [
-        {
-          "directory": "chatgpt",
-          "url": "https://chatgpt.com/plugins/plugin_asdk_app_6abeaaaa2e6c8191bc8ec610c0e7a629"
-        }
-      ],
-      "also_in": [],
-      "verified": "2026-12-08",
-      "by_maintainer": true
     },
     {
       "name": "AlgoVault crypto-quant-signal-mcp",
@@ -1228,7 +1175,7 @@
         }
       ],
       "also_in": [
-        "ai-research"
+        "ai-assistant"
       ],
       "verified": "2026-12-09",
       "by_maintainer": false
@@ -1296,7 +1243,7 @@
         }
       ],
       "also_in": [
-        "ai-research"
+        "ai-assistant"
       ],
       "verified": "2026-12-08",
       "by_maintainer": false
@@ -1394,7 +1341,7 @@
         }
       ],
       "also_in": [
-        "ai-research"
+        "ai-assistant"
       ],
       "verified": "2026-12-08",
       "by_maintainer": false
@@ -1837,7 +1784,7 @@
         }
       ],
       "also_in": [
-        "ai-research"
+        "ai-assistant"
       ],
       "verified": "2026-12-08",
       "by_maintainer": false
@@ -1875,7 +1822,7 @@
         }
       ],
       "also_in": [
-        "ai-research"
+        "ai-assistant"
       ],
       "verified": "2026-12-09",
       "by_maintainer": false
@@ -1909,7 +1856,7 @@
         }
       ],
       "also_in": [
-        "ai-research"
+        "ai-assistant"
       ],
       "verified": "2026-12-08",
       "by_maintainer": false
@@ -2131,7 +2078,7 @@
       "name": "Senpi open data",
       "url": "https://senpi.ai/resources/learn/hyperliquid-market-data-json",
       "section": "data",
-      "description": "JSON files with no key: every Hyperliquid asset, one data file per asset, and where top traders are positioned; the page gives each file's address.",
+      "description": "Two JSON endpoints with no key, free to use with a link back: every Hyperliquid perp Senpi covers, and a file per asset with market signals, top traders' positioning and Senpi's own signal score and written read; the page documents every field.",
       "interface": [
         "file"
       ],
@@ -2211,7 +2158,7 @@
         }
       ],
       "also_in": [
-        "ai-research"
+        "ai-assistant"
       ],
       "verified": "2026-12-09",
       "by_maintainer": false
@@ -2617,32 +2564,6 @@
       "by_maintainer": false
     },
     {
-      "name": "hyperliquid-whale-tracker",
-      "url": "https://github.com/Senpi-ai/hyperliquid-whale-tracker",
-      "section": "cli",
-      "description": "Python script that prints large Hyperliquid trades as they happen, on the main perp dex and HIP-3 dexes, and alerts when watched wallets open, close or flip, with Slack and Discord webhooks; no account and no key.",
-      "interface": [
-        "cli"
-      ],
-      "license": "MIT",
-      "needs": "nothing",
-      "funds": "none",
-      "simulate": [],
-      "live": "no",
-      "pay": [
-        "free"
-      ],
-      "source": "https://github.com/Senpi-ai/hyperliquid-whale-tracker#readme",
-      "check": "read",
-      "repo": "Senpi-ai/hyperliquid-whale-tracker",
-      "reviewed_commit": null,
-      "works_in": [],
-      "listed_in": [],
-      "also_in": [],
-      "verified": "2026-12-08",
-      "by_maintainer": true
-    },
-    {
       "name": "perp-cli",
       "url": "https://github.com/hypurrquant/perp-cli",
       "section": "cli",
@@ -3040,7 +2961,7 @@
         }
       ],
       "also_in": [
-        "ai-research"
+        "ai-assistant"
       ],
       "verified": "2026-12-08",
       "by_maintainer": false
