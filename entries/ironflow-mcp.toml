@@ -1,0 +1,15 @@
+name = "Ironflow MCP"
+url = "https://github.com/ironflowsh/mcp"
+section = "mcp-data"
+description = "Hosted MCP server for Hyperliquid market data from its own nodes, wallet analytics, read-only SQL and liquidation alerts; works keyless with lower limits, and a free key raises them."
+interface = ["mcp-remote", "mcp-local"]
+license = "MIT"
+needs = "nothing"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["free-tier"]
+source = "https://github.com/ironflowsh/mcp"
+repo = "ironflowsh/mcp"
+verified = 2026-12-08
+check = "read"

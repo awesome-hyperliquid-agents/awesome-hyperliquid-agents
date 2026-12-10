@@ -1,0 +1,16 @@
+name = "VOOI MCP"
+url = "https://github.com/vooi-app/mcp"
+section = "mcp-trading"
+description = "Hosted MCP server for the VOOI Perps API: read positions and funding, route perp orders and move margin across Hyperliquid and other perp DEXs. Needs a VOOI account and API token."
+interface = ["mcp-remote", "api"]
+license = "MIT"
+needs = "account"
+funds = "delegated"
+simulate = []
+live = "auto"
+pay = ["free", "trade-fee"]
+source = "https://github.com/vooi-app/mcp"
+repo = "vooi-app/mcp"
+reviewed_commit = "9a5fc1aba5411a0c6e29822628b5ea834889caa7"
+verified = 2026-12-08
+check = "read"

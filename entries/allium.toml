@@ -1,0 +1,19 @@
+name = "Allium"
+url = "https://docs.allium.so/ai/mcp/tools-reference/hyperliquid"
+section = "mcp-data"
+description = "Hosted MCP server, REST API and SQL tables for Hyperliquid: the info API through a proxy without per-IP rate limits, plus fills, orders, full order-book snapshots, positions, funding and PnL history; needs an Allium account or API key."
+interface = ["mcp-remote", "api"]
+license = "closed"
+needs = "api-key"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["free-tier"]
+source = "https://docs.allium.so/ai/mcp/tools-reference/hyperliquid"
+verified = 2026-12-09
+check = "read"
+works_in = ["Claude"]
+listed_in = [
+  { directory = "claude", url = "https://claude.com/marketplace/connectors/allium" },
+]
+also_in = ["ai-assistant"]

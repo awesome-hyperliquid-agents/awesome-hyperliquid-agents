@@ -1,0 +1,14 @@
+name = "Hyperliquid Docs MCP server"
+url = "https://hyperliquid.gitbook.io/hyperliquid-docs/~gitbook/mcp"
+section = "official"
+description = "Official MCP endpoint for searching and reading the Hyperliquid docs from an AI agent; add the URL to any MCP client, no key needed."
+interface = ["mcp-remote"]
+license = "closed"
+needs = "nothing"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["free"]
+source = "https://hyperliquid.gitbook.io/hyperliquid-docs/onboarding/testnet-faucet"
+verified = 2026-12-08
+check = "ran"

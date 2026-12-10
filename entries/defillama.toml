@@ -1,0 +1,14 @@
+name = "DefiLlama"
+url = "https://defillama.com/protocol/hyperliquid"
+section = "data"
+description = "Free API for Hyperliquid TVL, perp volume, open interest, fees and revenue, including builder code fees; the same data shows on its Hyperliquid page."
+interface = ["api", "app"]
+license = "closed"
+needs = "nothing"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["free-tier"]
+source = "https://defillama.com/protocol/hyperliquid"
+verified = 2026-12-08
+check = "read"

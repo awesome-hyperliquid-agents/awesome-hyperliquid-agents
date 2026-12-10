@@ -1,11 +1,11 @@
 <!-- One new entry per pull request. Fixes can be grouped. -->
 
-- [ ] I edited `entries.toml` only, then ran `python3 build.py`.
+- [ ] I added or edited files in `entries/` only, and `python3 build.py --check` passes. I did not commit `README.md` or `entries.json`.
 - [ ] The project's own page says it supports Hyperliquid (linked in `source`).
 - [ ] No referral links, no tracking tags, no claims about returns.
 - [ ] `pay` matches the project's own pricing page, and any builder fee or referral code in its code.
 
-My connection to the project (author, team member, user or none):
+My connection to the project (author, team member, user or none), answered by a person even if an agent wrote the entry:
 
 <!-- Only if the tool takes a key or can trade (needs = wallet-key, live is not no, or funds is delegated or custodial). See "Tools that take a key or can trade" in CONTRIBUTING.md. -->
 

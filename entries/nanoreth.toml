@@ -1,0 +1,15 @@
+name = "nanoreth"
+url = "https://github.com/hl-archive-node/nanoreth"
+section = "infra-nodes"
+description = "HyperEVM archive node based on reth that serves EVM JSON-RPC from a hl-node feed, referenced in the official Builder Tools."
+interface = ["cli"]
+license = "none"
+needs = "nothing"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["free"]
+source = "https://github.com/hl-archive-node/nanoreth"
+repo = "hl-archive-node/nanoreth"
+verified = 2026-12-08
+check = "read"

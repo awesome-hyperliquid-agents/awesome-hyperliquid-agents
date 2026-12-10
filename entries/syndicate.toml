@@ -1,0 +1,18 @@
+name = "Syndicate"
+url = "https://syndicate.trade"
+section = "ai-assistant"
+description = "Read-only ChatGPT app with Hyperliquid perp prices and public trader books, set against Polymarket odds; it needs no account and cannot trade."
+interface = ["mcp-remote"]
+license = "closed"
+needs = "nothing"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["free"]
+source = "https://chatgpt.com/plugins/plugin_asdk_app_6acf86ffaa188191b240ff51ca5c3e92"
+verified = 2026-12-09
+check = "read"
+works_in = ["ChatGPT"]
+listed_in = [
+  { directory = "chatgpt", url = "https://chatgpt.com/plugins/plugin_asdk_app_6acf86ffaa188191b240ff51ca5c3e92" },
+]

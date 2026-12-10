@@ -1,0 +1,16 @@
+name = "nktkas/hyperliquid"
+url = "https://github.com/nktkas/hyperliquid"
+section = "sdk-typescript"
+description = "Typed SDK for Node.js, Deno, Bun and React Native that works with viem or ethers signers; named in the official API docs."
+interface = ["sdk"]
+license = "MIT"
+needs = "wallet-key"
+funds = "you"
+simulate = ["testnet"]
+live = "auto"
+pay = ["free"]
+source = "https://github.com/nktkas/hyperliquid"
+repo = "nktkas/hyperliquid"
+reviewed_commit = "db80d598f6e4672edc090fe69994ecec97ebc980"
+verified = 2026-12-08
+check = "read"

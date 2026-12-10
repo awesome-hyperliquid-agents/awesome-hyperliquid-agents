@@ -1,0 +1,20 @@
+name = "Hyperliquid Desk"
+url = "https://github.com/KevinM0001/hermes-hyperliquid-plugin"
+section = "ai-assistant"
+description = "Hermes Agent plugin with a read-only Hyperliquid dashboard and agent tools: order book, taker flow, wallets, alerts and candles from Hyperliquid's public API, plus stop clusters and the full book from its author's own node; by default the node panels connect through the author's relay, which sees your IP, and one setting turns that off."
+interface = ["app"]
+license = "MIT"
+needs = "nothing"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["free"]
+source = "https://github.com/KevinM0001/hermes-hyperliquid-plugin#readme"
+repo = "KevinM0001/hermes-hyperliquid-plugin"
+reviewed_commit = "e3995df82d0c3a11a052f7f5ea5ebdd4ec2ab2a4"
+verified = 2026-12-09
+check = "read"
+works_in = ["Hermes Agent"]
+listed_in = [
+  { directory = "hermes", url = "https://hermesagent.com/marketplace/hyperliquid-desk" },
+]

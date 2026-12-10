@@ -1,0 +1,14 @@
+name = "SQD"
+url = "https://docs.sqd.dev/en/portal/hyperliquid/overview"
+section = "infra-indexing"
+description = "Portal API that streams HyperCore fills, replica commands and HyperEVM data over HTTP, filtered by user or asset, plus a hosted Portal MCP server with Hyperliquid tools."
+interface = ["api", "mcp-remote"]
+license = "closed"
+needs = "nothing"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["free"]
+source = "https://docs.sqd.dev/en/portal/hyperliquid/overview"
+verified = 2026-12-08
+check = "ran"

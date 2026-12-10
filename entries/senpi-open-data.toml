@@ -1,0 +1,15 @@
+name = "Senpi open data"
+url = "https://senpi.ai/resources/learn/hyperliquid-market-data-json"
+section = "data"
+description = "Two JSON endpoints with no key, free to use with a link back: every Hyperliquid perp Senpi covers, and a file per asset with market signals, top traders' positioning and Senpi's own signal score and written read; the page documents every field."
+interface = ["file"]
+license = "closed"
+needs = "nothing"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["free"]
+source = "https://senpi.ai/resources/learn/hyperliquid-market-data-json"
+verified = 2026-12-08
+check = "ran"
+by_maintainer = true

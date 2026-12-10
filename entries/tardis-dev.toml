@@ -1,0 +1,14 @@
+name = "Tardis.dev"
+url = "https://docs.tardis.dev/historical-data-details/hyperliquid"
+section = "data"
+description = "Tick-level historical Hyperliquid market data in the WebSocket API format with an API key; first-of-month CSV files download without a key."
+interface = ["api", "file"]
+license = "closed"
+needs = "api-key"
+funds = "none"
+simulate = ["backtest"]
+live = "no"
+pay = ["free-tier"]
+source = "https://docs.tardis.dev/historical-data-details/hyperliquid"
+verified = 2026-12-08
+check = "read"

@@ -1,0 +1,18 @@
+name = "TraderSpy"
+url = "https://traderspy.app/mcp"
+section = "ai-assistant"
+description = "Shows where top traders on Hyperliquid, Binance, Bybit and OKX are positioned, with a screener, AI signals and backtests of entry conditions; it has no order tools and needs a TraderSpy sign-in."
+interface = ["mcp-remote", "api"]
+license = "closed"
+needs = "account"
+funds = "none"
+simulate = ["backtest"]
+live = "no"
+pay = ["free-tier"]
+source = "https://traderspy.app/mcp"
+verified = 2026-12-09
+check = "read"
+works_in = ["ChatGPT", "Claude", "Cursor", "Gemini", "Grok"]
+listed_in = [
+  { directory = "chatgpt", url = "https://chatgpt.com/plugins/plugin_asdk_app_6a8175e3469081918210ab85e581d827" },
+]

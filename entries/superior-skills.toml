@@ -1,0 +1,16 @@
+name = "Superior Skills"
+url = "https://github.com/Superior-Trade/superior-skills"
+section = "skills"
+description = "Agent skills for Superior Trade's hosted API: author strategies, backtest, paper trade and deploy them on Hyperliquid from OpenClaw and other skill-capable agents. Needs a Superior Trade API key and a wallet managed by Superior Trade."
+interface = ["skill", "api"]
+license = "MIT"
+needs = "api-key"
+funds = "delegated"
+simulate = ["backtest", "forward"]
+live = "approval"
+pay = ["free-tier", "trade-fee"]
+source = "https://github.com/Superior-Trade/superior-skills"
+repo = "Superior-Trade/superior-skills"
+reviewed_commit = "9d41db54b231f77e35610a73230eaeffcb456215"
+verified = 2026-12-08
+check = "read"

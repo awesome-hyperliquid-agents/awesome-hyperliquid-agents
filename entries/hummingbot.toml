@@ -1,0 +1,16 @@
+name = "Hummingbot"
+url = "https://github.com/hummingbot/hummingbot"
+section = "frameworks"
+description = "Market-making and algo trading framework with Hyperliquid spot and perpetual connectors, including HIP-3 markets, vaults and paper trading."
+interface = ["cli"]
+license = "Apache-2.0"
+needs = "wallet-key"
+funds = "you"
+simulate = ["forward"]
+live = "auto"
+pay = ["free"]
+source = "https://hummingbot.org/exchanges/hyperliquid/"
+repo = "hummingbot/hummingbot"
+reviewed_commit = "3351adad0a09f6a57a202219d3e52fe794672421"
+verified = 2026-12-08
+check = "read"

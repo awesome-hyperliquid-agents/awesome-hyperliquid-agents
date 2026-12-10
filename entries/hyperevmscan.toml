@@ -1,0 +1,14 @@
+name = "HyperEVMScan"
+url = "https://hyperevmscan.io"
+section = "data"
+description = "Etherscan explorer for HyperEVM (chain ID 999); the Etherscan API, MCP server and CLI read its transactions, addresses and tokens with an Etherscan API key."
+interface = ["api", "mcp-remote", "cli", "app"]
+license = "closed"
+needs = "api-key"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["paid"]
+source = "https://hyperevmscan.io"
+verified = 2026-12-08
+check = "read"

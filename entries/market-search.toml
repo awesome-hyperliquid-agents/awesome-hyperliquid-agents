@@ -1,0 +1,19 @@
+name = "Market Search"
+url = "https://github.com/efoltyn/market-search"
+section = "ai-assistant"
+description = "Local MCP server and command line that searches about 30 market data sources; for Hyperliquid it reads perp candles, hourly funding, premium and open interest, including HIP-3 stock and index perps, and it downloads a checksum-checked release binary on first run."
+interface = ["mcp-local", "cli"]
+license = "AGPL-3.0"
+needs = "nothing"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["free"]
+source = "https://github.com/efoltyn/market-search#readme"
+repo = "efoltyn/market-search"
+verified = 2026-12-09
+check = "read"
+works_in = ["Hermes Agent"]
+listed_in = [
+  { directory = "hermes", url = "https://hermesagent.com/marketplace/market-search" },
+]

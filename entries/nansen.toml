@@ -1,0 +1,20 @@
+name = "Nansen"
+url = "https://docs.nansen.ai/api/hyperliquid"
+section = "mcp-data"
+description = "MCP server, REST API and CLI with Smart Money labels, wallet perp positions and trades, leaderboards and a perp screener for Hyperliquid; needs a Nansen account or API key."
+interface = ["mcp-remote", "api", "cli", "app"]
+license = "closed"
+needs = "api-key"
+funds = "you"
+simulate = []
+live = "auto"
+pay = ["free-tier", "trade-fee"]
+source = "https://docs.nansen.ai/api/hyperliquid"
+verified = 2026-12-08
+check = "read"
+works_in = ["ChatGPT", "Claude"]
+listed_in = [
+  { directory = "chatgpt", url = "https://chatgpt.com/plugins/plugin_asdk_app_6aa751cb02ec8191bc9e22d48ba9789f" },
+  { directory = "claude", url = "https://claude.com/marketplace/connectors/nansen" },
+]
+also_in = ["ai-assistant"]

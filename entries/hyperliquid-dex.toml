@@ -1,0 +1,14 @@
+name = "hyperliquid-dex"
+url = "https://github.com/hyperliquid-dex"
+section = "official"
+description = "Official GitHub organization with the Python SDK, node software and related tools."
+interface = ["docs"]
+license = "n/a"
+needs = "nothing"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["free"]
+source = "https://github.com/hyperliquid-dex"
+verified = 2026-12-08
+check = "read"

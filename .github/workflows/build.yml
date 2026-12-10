@@ -1,0 +1,32 @@
+name: Build
+
+# Contributors edit only their own file in entries/, so two pull requests never touch the same file.
+# README.md and entries.json are rebuilt here after each merge instead of in every pull request.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - name: Rebuild README.md and entries.json
+        run: python3 build.py
+      - name: Commit them if they changed
+        run: |
+          git diff --quiet -- README.md entries.json && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Rebuild README.md and entries.json" -- README.md entries.json
+          git push origin HEAD:main

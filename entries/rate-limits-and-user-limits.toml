@@ -1,0 +1,14 @@
+name = "Rate limits and user limits"
+url = "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/rate-limits-and-user-limits"
+section = "rules"
+description = "Per-IP request weights and per-address limits to plan a bot around."
+interface = ["docs"]
+license = "n/a"
+needs = "nothing"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["free"]
+source = "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/rate-limits-and-user-limits"
+verified = 2026-12-08
+check = "read"

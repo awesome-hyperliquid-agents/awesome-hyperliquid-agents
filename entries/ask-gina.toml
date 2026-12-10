@@ -1,0 +1,18 @@
+name = "Ask Gina"
+url = "https://askgina.ai"
+section = "ai-assistant"
+description = "ChatGPT and Codex app with Hyperliquid market data and charts and the positions in your own Gina wallet; it cannot place trades from the chat, and it needs a Gina account."
+interface = ["mcp-remote"]
+license = "closed"
+needs = "account"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["free-tier"]
+source = "https://chatgpt.com/plugins/plugin_asdk_app_6a86ce235d6c8191b3738c6b3a2763ac"
+verified = 2026-12-09
+check = "read"
+works_in = ["ChatGPT", "Codex"]
+listed_in = [
+  { directory = "chatgpt", url = "https://chatgpt.com/plugins/plugin_asdk_app_6a86ce235d6c8191b3738c6b3a2763ac" },
+]

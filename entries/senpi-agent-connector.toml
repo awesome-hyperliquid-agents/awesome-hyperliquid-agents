@@ -1,0 +1,16 @@
+name = "Senpi agent connector"
+url = "https://senpi.ai/connectors"
+section = "ai-assistant"
+description = "Connects an AI assistant to your own Senpi agent, which researches Hyperliquid, writes and simulates strategies and trades them, asking you to approve each trade or strategy first unless you turn asking off for that tool in the Senpi app; each strategy trades from its own wallet. It needs a Senpi account; chats with the agent and simulations use Senpi credits, and trades carry no Senpi trade fee on a paid plan or while the account has credits."
+interface = ["mcp-remote"]
+license = "closed"
+needs = "account"
+funds = "delegated"
+simulate = ["forward"]
+live = "approval"
+pay = ["free-tier", "trade-fee"]
+source = "https://senpi.ai/connectors"
+verified = 2026-12-09
+check = "read"
+works_in = ["ChatGPT", "Claude", "Grok", "Hermes Agent", "Muse"]
+by_maintainer = true

@@ -1,0 +1,14 @@
+name = "Alchemy"
+url = "https://www.alchemy.com/hyperevm"
+section = "infra-rpc"
+description = "HyperEVM RPC, APIs and account abstraction; needs an Alchemy account and API key."
+interface = ["api"]
+license = "closed"
+needs = "api-key"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["free-tier"]
+source = "https://www.alchemy.com/hyperevm"
+verified = 2026-12-08
+check = "read"

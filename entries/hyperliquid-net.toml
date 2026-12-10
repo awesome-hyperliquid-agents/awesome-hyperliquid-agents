@@ -1,0 +1,16 @@
+name = "HyperLiquid.Net"
+url = "https://github.com/JKorf/HyperLiquid.Net"
+section = "sdk-dotnet"
+description = ".NET client for the REST and WebSocket APIs with a client-side order book and rate limiting, published on NuGet; orders carry an optional library builder fee by default."
+interface = ["sdk", "skill"]
+license = "MIT"
+needs = "wallet-key"
+funds = "you"
+simulate = ["testnet"]
+live = "auto"
+pay = ["free", "trade-fee"]
+source = "https://github.com/JKorf/HyperLiquid.Net"
+repo = "JKorf/HyperLiquid.Net"
+reviewed_commit = "d975588e3fa475bf855fbd5086181a544eb0cb8b"
+verified = 2026-12-08
+check = "read"

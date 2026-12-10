@@ -1,0 +1,17 @@
+name = "senpi-skills"
+url = "https://github.com/Senpi-ai/senpi-skills"
+section = "skills"
+description = "Open-source agent skills and strategy templates for Hyperliquid perps; simulations and live trading run on Senpi's hosted runtime and need a Senpi account."
+interface = ["skill"]
+license = "MIT"
+needs = "account"
+funds = "delegated"
+simulate = ["forward"]
+live = "auto"
+pay = ["free-tier", "trade-fee"]
+source = "https://github.com/Senpi-ai/senpi-skills#readme"
+repo = "Senpi-ai/senpi-skills"
+reviewed_commit = "d8c0e6350d5ca3c68d5fe0220f26fe3af1c0f5c2"
+verified = 2026-12-08
+check = "read"
+by_maintainer = true

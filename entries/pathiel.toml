@@ -1,0 +1,16 @@
+name = "pathiel"
+url = "https://github.com/Julian-dev28/pathiel"
+section = "mcp-trading"
+description = "Local MCP server and Claude Code plugin that reads Hyperliquid markets and places bracket orders (entry, stop, target) sized from a risk profile. Research works with no key; trading needs your own API wallet."
+interface = ["mcp-local", "skill"]
+license = "MIT"
+needs = "wallet-key"
+funds = "you"
+simulate = ["testnet"]
+live = "auto"
+pay = ["free"]
+source = "https://github.com/Julian-dev28/pathiel"
+repo = "Julian-dev28/pathiel"
+reviewed_commit = "1bc0488cff6c0b6e590a2a5bac11082d7428babd"
+verified = 2026-12-08
+check = "read"

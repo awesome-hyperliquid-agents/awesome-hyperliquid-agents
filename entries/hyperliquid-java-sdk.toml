@@ -1,0 +1,16 @@
+name = "hyperliquid-java-sdk"
+url = "https://github.com/heiye115/hyperliquid-java-sdk"
+section = "sdk-java"
+description = "Java 21 SDK on Maven Central with EIP-712 signing, API wallet support and auto-reconnecting WebSocket subscriptions."
+interface = ["sdk"]
+license = "Apache-2.0"
+needs = "wallet-key"
+funds = "you"
+simulate = ["testnet"]
+live = "auto"
+pay = ["free"]
+source = "https://github.com/heiye115/hyperliquid-java-sdk"
+repo = "heiye115/hyperliquid-java-sdk"
+reviewed_commit = "a691f4afe14355f986ffe8a9adfa5ea128ccfc08"
+verified = 2026-12-08
+check = "read"

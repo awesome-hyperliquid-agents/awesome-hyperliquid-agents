@@ -1,0 +1,15 @@
+name = "Galleon crypto-defi-skills"
+url = "https://github.com/galleonlabs/crypto-defi-skills"
+section = "skills"
+description = "Installable read-only DeFi skill packs, including a Hyperliquid pack for wallet cost audits, spot, perps, HIP-3, account modes and unsigned trade plans; for Claude Code, Codex, Cursor, Gemini CLI, Hermes and OpenClaw."
+interface = ["skill", "cli"]
+license = "MIT"
+needs = "nothing"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["free"]
+source = "https://github.com/galleonlabs/crypto-defi-skills"
+repo = "galleonlabs/crypto-defi-skills"
+verified = 2026-12-08
+check = "read"

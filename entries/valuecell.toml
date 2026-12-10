@@ -1,0 +1,16 @@
+name = "ValueCell"
+url = "https://github.com/ValueCell-ai/valuecell"
+section = "agents"
+description = "Self-hosted multi-agent finance app with research, news and strategy agents; the strategy agent can trade Hyperliquid perps through your own API wallet. Desktop builds and a local web UI and API."
+interface = ["app", "api"]
+license = "Apache-2.0"
+needs = "wallet-key"
+funds = "you"
+simulate = []
+live = "auto"
+pay = ["free"]
+source = "https://github.com/ValueCell-ai/valuecell"
+repo = "ValueCell-ai/valuecell"
+reviewed_commit = "9793e9c0563fbf56fc096757d8bb80e209ac7aab"
+verified = 2026-12-08
+check = "read"

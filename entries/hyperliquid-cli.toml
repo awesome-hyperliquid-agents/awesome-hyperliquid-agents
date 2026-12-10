@@ -1,0 +1,16 @@
+name = "hyperliquid-cli"
+url = "https://github.com/chrisling-dev/hyperliquid-cli"
+section = "cli"
+description = "Terminal client built on nktkas/hyperliquid with orders, live position and price views, multiple accounts, testnet and JSON output."
+interface = ["cli"]
+license = "MIT"
+needs = "wallet-key"
+funds = "you"
+simulate = ["testnet"]
+live = "auto"
+pay = ["free"]
+source = "https://github.com/chrisling-dev/hyperliquid-cli"
+repo = "chrisling-dev/hyperliquid-cli"
+reviewed_commit = "c32a108b37cab18a281f186ef39ee817baf6b5d2"
+verified = 2026-12-08
+check = "read"

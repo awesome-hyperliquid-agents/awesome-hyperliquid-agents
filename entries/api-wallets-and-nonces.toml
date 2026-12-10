@@ -1,0 +1,14 @@
+name = "API wallets and nonces"
+url = "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/nonces-and-api-wallets"
+section = "rules"
+description = "How API (agent) wallets sign for a master account or sub-account, how nonces work, and why account queries need the account's own address."
+interface = ["docs"]
+license = "n/a"
+needs = "nothing"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["free"]
+source = "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/nonces-and-api-wallets"
+verified = 2026-12-08
+check = "read"

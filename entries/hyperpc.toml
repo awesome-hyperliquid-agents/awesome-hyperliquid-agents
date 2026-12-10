@@ -1,0 +1,14 @@
+name = "HypeRPC"
+url = "https://hyperpc.app"
+section = "infra-rpc"
+description = "Dedicated Hyperliquid RPC nodes, data APIs and order book WebSockets, now part of Hyperdash; needs an account."
+interface = ["api"]
+license = "closed"
+needs = "account"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["free-tier"]
+source = "https://hyperpc.app"
+verified = 2026-12-08
+check = "read"

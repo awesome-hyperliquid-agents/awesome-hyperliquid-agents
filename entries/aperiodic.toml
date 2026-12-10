@@ -1,0 +1,19 @@
+name = "Aperiodic"
+url = "https://aperiodic.io"
+section = "data"
+description = "Point-in-time perp data for Binance, OKX and Hyperliquid, including HIP-3 markets: order flow, order-book liquidity and slippage, by API, MCP server and Parquet files for backtests; a free preview needs no key."
+interface = ["mcp-remote", "api", "file", "cli", "sdk"]
+license = "closed"
+needs = "nothing"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["free-tier"]
+source = "https://aperiodic.io/llms.txt"
+verified = 2026-12-09
+check = "read"
+works_in = ["ChatGPT"]
+listed_in = [
+  { directory = "chatgpt", url = "https://chatgpt.com/plugins/plugin_asdk_app_6af18fffeccc8191a3e54cc816df3c63" },
+]
+also_in = ["ai-assistant"]

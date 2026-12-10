@@ -1,0 +1,14 @@
+name = "Tessera Analytics"
+url = "https://tesseralytics.dev"
+section = "mcp-data"
+description = "Hosted MCP server and REST API over a Hyperliquid data lake: 1-minute OHLCV with order flow, hourly funding and positioning, cross-sectional screens. Parquet downloads need a free API key; older history is paid."
+interface = ["mcp-remote", "api", "file"]
+license = "closed"
+needs = "nothing"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["free-tier"]
+source = "https://tesseralytics.dev"
+verified = 2026-12-08
+check = "ran"

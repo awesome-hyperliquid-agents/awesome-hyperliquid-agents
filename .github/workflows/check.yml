@@ -25,7 +25,7 @@ jobs:
           fi
       - name: Check the build script itself
         run: python3 build.py --selftest
-      - name: Check entries.toml and that README.md and entries.json are up to date
+      - name: Check list.toml and every file in entries/
         run: python3 build.py --check
       - name: Check the links this pull request adds
         if: github.event_name == 'pull_request'

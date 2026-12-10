@@ -1,0 +1,21 @@
+name = "Senpi — AI Quant"
+url = "https://github.com/Senpi-ai/senpi-plugin"
+section = "ai-assistant"
+description = "Senpi's plugin for AI assistants: what is moving on Hyperliquid and why, ranked signals, smart-money positioning and trader research, plus strategy simulations on HyperSim; nothing in it trades real money, and it needs a Senpi sign-in."
+interface = ["skill", "mcp-remote"]
+license = "Apache-2.0"
+needs = "account"
+funds = "none"
+simulate = ["forward"]
+live = "no"
+pay = ["free-tier"]
+source = "https://github.com/Senpi-ai/senpi-plugin#readme"
+repo = "Senpi-ai/senpi-plugin"
+verified = 2026-12-08
+check = "read"
+works_in = ["ChatGPT", "Claude", "Claude Code", "Codex", "Cursor", "Grok", "Hermes Agent", "Muse"]
+listed_in = [
+  { directory = "chatgpt", url = "https://chatgpt.com/plugins/plugin_asdk_app_6abeaaaa2e6c8191bc8ec610c0e7a629" },
+  { directory = "hermes", url = "https://hermesagent.com/marketplace/senpi" },
+]
+by_maintainer = true

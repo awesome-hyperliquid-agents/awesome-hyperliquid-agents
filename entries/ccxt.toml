@@ -1,0 +1,16 @@
+name = "CCXT"
+url = "https://github.com/ccxt/ccxt"
+section = "sdk-multi"
+description = "Unified exchange library for JavaScript, TypeScript, Python, C#, PHP, Go, Java and Rust, with a Hyperliquid integration named in the official API docs."
+interface = ["sdk"]
+license = "MIT"
+needs = "wallet-key"
+funds = "you"
+simulate = ["testnet"]
+live = "auto"
+pay = ["free", "trade-fee", "referral"]
+source = "https://docs.ccxt.com/#/exchanges/hyperliquid"
+repo = "ccxt/ccxt"
+reviewed_commit = "a3b351fc84702147e79d27444c484de9ea382e3e"
+verified = 2026-12-08
+check = "read"

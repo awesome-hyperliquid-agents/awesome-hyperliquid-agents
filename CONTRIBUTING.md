@@ -8,12 +8,11 @@ An entry belongs if an agent can call it (an MCP server, an agent skill or plugi
 
 ## Add or fix an entry
 
-`entries.toml` is the only file to edit. `README.md` and `entries.json` are generated from it.
+Each entry is one file in `entries/`, named after the entry: "Example MCP" is `entries/example-mcp.toml`. The sections are in `list.toml`. `README.md` and `entries.json` are rebuilt from these after every merge, so do not edit or commit them.
 
-1. Add one `[[entry]]` block to `entries.toml`. Order does not matter: the build sorts each section alphabetically.
+1. Add one file to `entries/`. Where it appears does not depend on the file: the build sorts each section alphabetically.
 
    ```toml
-   [[entry]]
    name = "Example MCP"
    url = "https://github.com/example/example-mcp"
    section = "mcp-data"
@@ -31,20 +30,20 @@ An entry belongs if an agent can call it (an MCP server, an agent skill or plugi
    check = "read"
    ```
 
-2. Run `python3 build.py`. It checks the data file and rewrites `README.md` and `entries.json`. It needs Python 3.11 or newer and nothing else.
+2. Run `python3 build.py --check`. It checks your file the way the pull request check will. It needs Python 3.11 or newer and nothing else.
 3. Open one pull request per new entry. Fixes to existing entries can be grouped.
-4. In the pull request, say how you are connected to the project (author, team member, user or none).
+4. In the pull request, say how you are connected to the project (author, team member, user or none). A person answers this, even when an agent wrote the entry.
 
 No time for that? Open a "Suggest an entry" issue and a maintainer will add it.
 
 ### Hand it to your agent
 
-> Add `<link>` to awesome-hyperliquid-agents. Read CONTRIBUTING.md in the repo and follow it: check the project against the inclusion rules, write one `[[entry]]` block in `entries.toml` with every field filled from the project's own docs, run `python3 build.py`, and open a pull request that says how I am connected to the project. Do not guess a tag: if the docs do not say, tell me.
+> Add `<link>` to awesome-hyperliquid-agents. Read CONTRIBUTING.md in the repo and follow it: check the project against the inclusion rules, add one file in `entries/` named after the project, with every field filled from the project's own docs, run `python3 build.py --check`, and open a pull request that says how I am connected to the project. Do not guess a tag: if the docs do not say, tell me.
 
 ## The fields
 
 - `name`, `url`: the project's name and its own site or repository. No referral paths and no tracking tags.
-- `section`: one of the ids in the `[[section]]` tables at the top of `entries.toml`.
+- `section`: one of the ids in the `[[section]]` tables in `list.toml`.
 - `description`: one line that starts with a capital letter and ends with a period. Say what it does and what it needs when that applies, such as a sign-in, an API key, a paid plan or your own API wallet. Keep it plain and factual. Do not use words such as "best", "leading", "#1", "fastest", "powerful" or "revolutionary". No star counts, prices, performance figures or claims about returns. The license goes in `license`, not here.
 - `interface`: how an agent reaches it. A list from `mcp-remote`, `mcp-local`, `skill`, `cli`, `sdk`, `api`, `file`, `app`, `docs`.
 - `license`, `needs`, `funds`, `simulate`, `live`, `pay`: the six tags. Their allowed words are listed in the README under "How to read an entry". For `pay`, read the project's own pricing page, and for open code check whether it adds a builder fee or a referral code by default.
@@ -110,12 +109,20 @@ It does not mean an audit, a view on results, or a promise that the next release
 - Entries are alphabetical in every section. There is no featured row and no ranking.
 - No placement is paid for or traded.
 - One entry per tool. This applies to Senpi too.
-- A pull request that adds or changes one of Senpi's own entries says so in its title.
+- A pull request that adds or changes one of Senpi's own entries says so in its title, and is approved as described under "Who decides".
 - If you disagree with a decision, open an issue. The decision and its reason are written there.
 
 ## Removal
 
-An entry is removed when its link breaks, its repository is archived, it stops being maintained, or its description is no longer true. On a credible report of stolen funds or keys, the entry is removed first and looked into after; restoring it takes two approvals. If you spot a problem, open a "Report a problem" issue or a pull request. A security problem, such as a listed tool that leaks keys, goes through the private route in [SECURITY.md](SECURITY.md) instead.
+An entry is removed when its link breaks, its repository is archived, it stops being maintained, or its description is no longer true. An ordinary removal is a pull request that stays open for 7 days before it merges, so the project can answer. On a credible report of stolen funds or keys, the entry is removed at once and looked into after; restoring it takes two approvals. If you spot a problem, open a "Report a problem" issue or a pull request. A security problem, such as a listed tool that leaks keys, goes through the private route in [SECURITY.md](SECURITY.md) instead.
+
+## Who decides
+
+Senpi started this list and maintains it today. The aim is a shared list, so owners from outside Senpi are invited with merge rights and an equal say on what is listed and removed, Senpi's own entries included. The goal is at least one within three months of the list going public.
+
+- Adding or removing an owner or maintainer, or changing the repository's settings, needs the owners to agree.
+- Senpi's own entries are approved by an owner from outside Senpi. Until one joins, they need two approvals from Senpi maintainers, neither of them the entry's author.
+- The weekly review rotates among the maintainers.
 
 ## Weekly review
 

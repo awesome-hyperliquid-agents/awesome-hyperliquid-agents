@@ -1,0 +1,16 @@
+name = "Jesse"
+url = "https://github.com/jesse-ai/jesse"
+section = "frameworks"
+description = "Python framework for researching, backtesting, paper and live trading strategies, with a local MCP server for AI assistants and Hyperliquid on its live trading list."
+interface = ["sdk", "app", "mcp-local"]
+license = "MIT"
+needs = "wallet-key"
+funds = "you"
+simulate = ["backtest", "forward"]
+live = "auto"
+pay = ["free-tier"]
+source = "https://docs.jesse.trade/docs/supported-exchanges"
+repo = "jesse-ai/jesse"
+reviewed_commit = "58ff14ff58ba691b0733601f26a9b0e1f4f0e7d8"
+verified = 2026-12-08
+check = "read"

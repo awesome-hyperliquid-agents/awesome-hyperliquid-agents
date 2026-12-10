@@ -1,0 +1,16 @@
+name = "Passivbot"
+url = "https://github.com/enarjord/passivbot"
+section = "frameworks"
+description = "Perpetual futures bot in Python and Rust that manages resting limit orders, with a backtester and optimizer; supports Hyperliquid."
+interface = ["cli"]
+license = "Unlicense"
+needs = "wallet-key"
+funds = "you"
+simulate = ["backtest"]
+live = "auto"
+pay = ["free", "trade-fee", "referral"]
+source = "https://github.com/enarjord/passivbot"
+repo = "enarjord/passivbot"
+reviewed_commit = "ac1335e7dad9163fd4ab6609cd92e7db8d81180f"
+verified = 2026-12-08
+check = "read"

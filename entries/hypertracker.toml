@@ -1,0 +1,14 @@
+name = "HyperTracker"
+url = "https://hypertracker.io"
+section = "data"
+description = "API for Hyperliquid wallet positions, PnL, cohorts, liquidations and BBO, L2 and L4 order book streams with the wallet behind each order, plus webhooks and an LLM skill; needs an API key."
+interface = ["api", "skill", "app"]
+license = "closed"
+needs = "api-key"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["free-tier"]
+source = "https://docs.hypertracker.io"
+verified = 2026-12-08
+check = "read"

@@ -1,0 +1,16 @@
+name = "hyperliquid-python-sdk"
+url = "https://github.com/hyperliquid-dex/hyperliquid-python-sdk"
+section = "sdk-python"
+description = "Official Python SDK for the info, exchange and WebSocket APIs, with examples for orders, API wallets, sub-accounts, vaults, multi-sig and HyperEVM."
+interface = ["sdk"]
+license = "MIT"
+needs = "wallet-key"
+funds = "you"
+simulate = ["testnet"]
+live = "auto"
+pay = ["free"]
+source = "https://github.com/hyperliquid-dex/hyperliquid-python-sdk"
+repo = "hyperliquid-dex/hyperliquid-python-sdk"
+reviewed_commit = "8d8e554faf30b53be91deb69679aba4ee8cdf626"
+verified = 2026-12-08
+check = "read"

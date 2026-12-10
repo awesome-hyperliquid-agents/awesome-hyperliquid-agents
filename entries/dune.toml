@@ -1,0 +1,14 @@
+name = "Dune"
+url = "https://dune.com/blockchains/hyperevm"
+section = "data"
+description = "HyperEVM tables you can query with SQL, and through the Dune API with an API key."
+interface = ["api", "app"]
+license = "closed"
+needs = "api-key"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["free-tier"]
+source = "https://docs.dune.com/data-catalog/evm/hyperevm/overview"
+verified = 2026-12-08
+check = "read"

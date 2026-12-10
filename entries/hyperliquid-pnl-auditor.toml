@@ -1,0 +1,18 @@
+name = "Hyperliquid PnL Auditor"
+url = "https://chatgpt.com/plugins/plugin_asdk_app_6ac748e75c30819193c5567268f46b8b"
+section = "ai-assistant"
+description = "ChatGPT app that audits a public Hyperliquid address: account value, positions, spot balances, vaults, portfolio history, fills and funding; it asks for no key and places no trades."
+interface = ["mcp-remote"]
+license = "closed"
+needs = "nothing"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["free"]
+source = "https://chatgpt.com/plugins/plugin_asdk_app_6ac748e75c30819193c5567268f46b8b"
+verified = 2026-12-09
+check = "read"
+works_in = ["ChatGPT"]
+listed_in = [
+  { directory = "chatgpt", url = "https://chatgpt.com/plugins/plugin_asdk_app_6ac748e75c30819193c5567268f46b8b" },
+]

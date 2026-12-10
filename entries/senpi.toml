@@ -1,0 +1,15 @@
+name = "Senpi"
+url = "https://senpi.ai"
+section = "agents"
+description = "Non-custodial AI quant for Hyperliquid that researches markets, codes your strategy, simulates it on HyperSim and runs it live around the clock, each strategy on its own wallet; needs a Senpi account, and trades carry no Senpi trade fee on a paid plan or while the account has credits."
+interface = ["app"]
+license = "closed"
+needs = "account"
+funds = "delegated"
+simulate = ["forward"]
+live = "auto"
+pay = ["free-tier", "trade-fee"]
+source = "https://senpi.ai"
+verified = 2026-12-08
+check = "read"
+by_maintainer = true

@@ -1,0 +1,15 @@
+name = "hftbacktest"
+url = "https://github.com/nkaz001/hftbacktest"
+section = "sim-backtest"
+description = "Tick-level backtester for HFT and market-making strategies that models queue position and latency, with a Hyperliquid data collector and converter."
+interface = ["sdk"]
+license = "MIT"
+needs = "nothing"
+funds = "none"
+simulate = ["backtest"]
+live = "no"
+pay = ["free"]
+source = "https://github.com/nkaz001/hftbacktest"
+repo = "nkaz001/hftbacktest"
+verified = 2026-12-08
+check = "read"

@@ -1,0 +1,15 @@
+name = "0xArchive Quant"
+url = "https://github.com/0xArchiveIO/0xarchive-quant"
+section = "sim-backtest"
+description = "Claude Code and Codex skill plus deterministic Rust engine for backtesting Hyperliquid and Lighter strategies and profiling a wallet's fills, with a trial ledger and sealed holdout. Needs an 0xArchive API key; long histories need a paid plan."
+interface = ["skill", "cli", "sdk"]
+license = "MIT"
+needs = "api-key"
+funds = "none"
+simulate = ["backtest"]
+live = "no"
+pay = ["free-tier"]
+source = "https://github.com/0xArchiveIO/0xarchive-quant"
+repo = "0xArchiveIO/0xarchive-quant"
+verified = 2026-12-08
+check = "read"

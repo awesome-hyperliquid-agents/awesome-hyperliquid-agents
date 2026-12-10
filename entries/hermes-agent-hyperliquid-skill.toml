@@ -1,0 +1,19 @@
+name = "Hermes Agent Hyperliquid skill"
+url = "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/blockchain/hyperliquid"
+section = "ai-assistant"
+description = "Official read-only Hyperliquid skill for Hermes Agent over the public info API: markets, candles, funding, order book, wallet state, fills, orders and a post-trade review; no key and no signing."
+interface = ["skill"]
+license = "MIT"
+needs = "nothing"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["free"]
+source = "https://github.com/NousResearch/hermes-agent/tree/main/optional-skills/blockchain/hyperliquid"
+repo = "NousResearch/hermes-agent"
+verified = 2026-12-09
+check = "read"
+works_in = ["Hermes Agent"]
+listed_in = [
+  { directory = "hermes-skills", url = "https://hermesagent.com/docs/user-guide/skills/optional/blockchain/blockchain-hyperliquid" },
+]

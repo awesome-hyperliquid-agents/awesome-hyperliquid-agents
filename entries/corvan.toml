@@ -1,0 +1,18 @@
+name = "Corvan"
+url = "https://corvan.trade/mcp-server"
+section = "ai-assistant"
+description = "Perp data across Binance, Bybit, OKX and Hyperliquid in the chat: liquidation levels, funding and options; it cannot place orders, and it needs a Corvan sign-in."
+interface = ["mcp-remote"]
+license = "closed"
+needs = "account"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["free-tier"]
+source = "https://corvan.trade/mcp-server"
+verified = 2026-12-09
+check = "read"
+works_in = ["ChatGPT"]
+listed_in = [
+  { directory = "chatgpt", url = "https://chatgpt.com/plugins/plugin_asdk_app_6b0b70a5bd088191ad995dc69c73d06a" },
+]

@@ -1,0 +1,19 @@
+name = "LuxAlgo"
+url = "https://www.luxalgo.com/mcp/"
+section = "ai-assistant"
+description = "Live charts of Hyperliquid crypto and 24/7 stock perps in the chat, with LuxAlgo's indicator library, session statistics and prop-firm simulations; open code, no account needed to start, and it places no trades."
+interface = ["mcp-remote"]
+license = "MIT"
+needs = "nothing"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["free-tier"]
+source = "https://www.luxalgo.com/mcp/"
+repo = "LuxAlgo/luxalgo-mcp-server"
+verified = 2026-12-09
+check = "read"
+works_in = ["ChatGPT", "Claude", "Cursor"]
+listed_in = [
+  { directory = "chatgpt", url = "https://chatgpt.com/plugins/plugin_asdk_app_6ac8c9fde3848191b1033fe8824a0e82" },
+]

@@ -1,0 +1,14 @@
+name = "Builder codes"
+url = "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/builder-codes"
+section = "rules"
+description = "How apps charge a fee on orders they send for you, the maximum fee you approve, and the caps for perps and spot."
+interface = ["docs"]
+license = "n/a"
+needs = "nothing"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["free"]
+source = "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/builder-codes"
+verified = 2026-12-08
+check = "read"

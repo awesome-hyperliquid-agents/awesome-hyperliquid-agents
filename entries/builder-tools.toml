@@ -1,0 +1,14 @@
+name = "Builder Tools"
+url = "https://hyperliquid.gitbook.io/hyperliquid-docs/builder-tools"
+section = "official"
+description = "The docs' own list of third-party HyperCore and HyperEVM tools for builders, such as analytics, APIs, explorers, indexers, RPC and oracles; listing is not an endorsement."
+interface = ["docs"]
+license = "n/a"
+needs = "nothing"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["free"]
+source = "https://hyperliquid.gitbook.io/hyperliquid-docs/builder-tools"
+verified = 2026-12-08
+check = "read"

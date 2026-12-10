@@ -1,0 +1,16 @@
+name = "perp-cli"
+url = "https://github.com/hypurrquant/perp-cli"
+section = "cli"
+description = "Command line, MCP server and agent skill for perps on Hyperliquid (including HIP-3 and HIP-4 markets) and other DEXs, with market data, funding comparisons, backtests and execution with dry runs."
+interface = ["cli", "mcp-local", "skill"]
+license = "MIT"
+needs = "wallet-key"
+funds = "you"
+simulate = ["testnet", "backtest"]
+live = "auto"
+pay = ["free"]
+source = "https://github.com/hypurrquant/perp-cli"
+repo = "hypurrquant/perp-cli"
+reviewed_commit = "c1a5e1964a904fe2df2c3dc1a3684a93ff68994e"
+verified = 2026-12-08
+check = "read"

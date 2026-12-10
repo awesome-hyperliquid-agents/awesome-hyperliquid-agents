@@ -1,0 +1,15 @@
+name = "Hyperliquid node"
+url = "https://github.com/hyperliquid-dex/node"
+section = "infra-nodes"
+description = "Official software for running a non-validating node or a validator, with flags to write fills, order statuses and raw book diffs and to serve EVM RPC."
+interface = ["cli", "docs"]
+license = "Apache-2.0"
+needs = "nothing"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["free"]
+source = "https://github.com/hyperliquid-dex/node"
+repo = "hyperliquid-dex/node"
+verified = 2026-12-08
+check = "read"

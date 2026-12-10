@@ -1,0 +1,16 @@
+name = "Chainstack hyperliquid-trading-bot"
+url = "https://github.com/chainstacklabs/hyperliquid-trading-bot"
+section = "frameworks"
+description = "Extensible Python grid bot configured in YAML and set up to run on testnet first, with standalone scripts for learning the API."
+interface = ["cli"]
+license = "Apache-2.0"
+needs = "wallet-key"
+funds = "you"
+simulate = ["testnet"]
+live = "auto"
+pay = ["free"]
+source = "https://github.com/chainstacklabs/hyperliquid-trading-bot"
+repo = "chainstacklabs/hyperliquid-trading-bot"
+reviewed_commit = "93e3fbfcea06f3b26a653791e09cf5dcfa6d4168"
+verified = 2026-12-08
+check = "read"

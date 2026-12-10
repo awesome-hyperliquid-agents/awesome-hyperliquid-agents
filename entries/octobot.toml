@@ -1,0 +1,16 @@
+name = "OctoBot"
+url = "https://github.com/Drakkar-Software/OctoBot"
+section = "frameworks"
+description = "Bot for grid, DCA, AI and TradingView strategies with backtesting and paper trading; trades Hyperliquid spot through its REST and WebSocket APIs."
+interface = ["app"]
+license = "GPL-3.0"
+needs = "wallet-key"
+funds = "you"
+simulate = ["backtest", "forward"]
+live = "auto"
+pay = ["free", "trade-fee", "referral"]
+source = "https://github.com/Drakkar-Software/OctoBot"
+repo = "Drakkar-Software/OctoBot"
+reviewed_commit = "fe09c9585519a41b420329ebe71bf867c64e8f32"
+verified = 2026-12-08
+check = "read"

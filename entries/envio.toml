@@ -1,0 +1,15 @@
+name = "Envio"
+url = "https://envio.dev/chains/hyperliquid"
+section = "infra-indexing"
+description = "HyperIndex turns HyperEVM contract events into a real-time API, and HyperSync and HyperRPC serve historical and live chain data with an API token."
+interface = ["api", "cli"]
+license = "closed"
+needs = "api-key"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["free-tier"]
+source = "https://envio.dev/chains/hyperliquid"
+repo = "enviodev/hyperindex"
+verified = 2026-12-08
+check = "read"

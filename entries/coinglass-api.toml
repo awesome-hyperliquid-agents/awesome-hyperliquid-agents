@@ -1,0 +1,14 @@
+name = "CoinGlass API"
+url = "https://docs.coinglass.com/reference/hyperliquid-whale-alert"
+section = "data"
+description = "REST API with Hyperliquid whale alerts, whale positions, wallet positions, position and PnL distribution and long/short ratios, plus a beta MCP server; needs a CoinGlass API key."
+interface = ["api", "mcp-remote", "app"]
+license = "closed"
+needs = "api-key"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["paid"]
+source = "https://docs.coinglass.com/reference/hyperliquid-whale-alert"
+verified = 2026-12-08
+check = "read"

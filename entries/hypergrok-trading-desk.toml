@@ -1,0 +1,16 @@
+name = "HyperGrok Trading Desk"
+url = "https://github.com/galleonlabs/hypergrok-trading-desk"
+section = "skills"
+description = "Agent roles and skills for Grok Bot, Claude Code, Cursor, Codex and Gemini CLI that research Hyperliquid on public data with no keys; trading needs your own trade-only API wallet and approval of each trade."
+interface = ["skill"]
+license = "MIT"
+needs = "wallet-key"
+funds = "delegated"
+simulate = ["backtest", "testnet"]
+live = "approval"
+pay = ["free"]
+source = "https://github.com/galleonlabs/hypergrok-trading-desk"
+repo = "galleonlabs/hypergrok-trading-desk"
+reviewed_commit = "32e206c95ca24fb13f3e7b95d83189e1bb1a13f2"
+verified = 2026-12-08
+check = "read"

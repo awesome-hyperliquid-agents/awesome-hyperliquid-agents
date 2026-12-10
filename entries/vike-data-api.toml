@@ -1,0 +1,19 @@
+name = "Vike Data API"
+url = "https://vike.io/data/"
+section = "data"
+description = "Hyperliquid data API, MCP server and command line: wallet positions and fills, liquidations, leaderboards, builders, candles and trader cohorts, plus HyperEVM wallet labels; starts without an account, and a key raises the limits."
+interface = ["mcp-remote", "api", "cli"]
+license = "closed"
+needs = "nothing"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["free-tier"]
+source = "https://vike.io/docs/ai/data/"
+verified = 2026-12-09
+check = "read"
+works_in = ["ChatGPT"]
+listed_in = [
+  { directory = "chatgpt", url = "https://chatgpt.com/plugins/plugin_asdk_app_6adef8f770cc81919f6e15407ebc77dd" },
+]
+also_in = ["ai-assistant"]
