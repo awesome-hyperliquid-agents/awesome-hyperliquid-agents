@@ -1,0 +1,20 @@
+name = "0xArchive"
+url = "https://0xarchive.io"
+section = "data"
+description = "Historical and live Hyperliquid and Lighter market data by REST, WebSocket replay, webhooks and Parquet export, plus a hosted MCP server and a CLI; needs an 0xArchive API key."
+interface = ["api", "file", "mcp-remote", "cli", "sdk", "skill"]
+license = "closed"
+needs = "api-key"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["free-tier"]
+source = "https://docs.0xarchive.io"
+verified = 2026-12-08
+check = "read"
+works_in = ["ChatGPT", "Hermes Agent"]
+listed_in = [
+  { directory = "chatgpt", url = "https://chatgpt.com/plugins/plugin_asdk_app_6ad6915a7c208191aeb3c0d49a954a96" },
+  { directory = "hermes", url = "https://hermesagent.com/marketplace/0xarchive" },
+]
+also_in = ["ai-assistant"]

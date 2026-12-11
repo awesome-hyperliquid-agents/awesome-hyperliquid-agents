@@ -1,0 +1,14 @@
+name = "Unit"
+url = "https://hyperunit.xyz"
+section = "infra-bridges"
+description = "Bridge that brings native BTC, ETH, SOL and other assets to Hyperliquid as spot assets, with a public API to generate deposit and withdrawal addresses, estimate fees and track operations."
+interface = ["api", "app"]
+license = "closed"
+needs = "nothing"
+funds = "custodial"
+simulate = []
+live = "no"
+pay = ["free"]
+source = "https://docs.hyperunit.xyz"
+verified = 2026-12-08
+check = "read"

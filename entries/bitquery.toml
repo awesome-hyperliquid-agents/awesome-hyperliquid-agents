@@ -1,0 +1,19 @@
+name = "Bitquery"
+url = "https://docs.bitquery.io/docs/perpetuals/hyperliquid"
+section = "data"
+description = "GraphQL and WebSocket API for Hyperliquid trades, orders, liquidations and prices; needs a Bitquery API key."
+interface = ["api"]
+license = "closed"
+needs = "api-key"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["free-tier"]
+source = "https://docs.bitquery.io/docs/perpetuals/hyperliquid"
+verified = 2026-12-08
+check = "read"
+works_in = ["Hermes Agent"]
+listed_in = [
+  { directory = "hermes", url = "https://hermesagent.com/marketplace/bitquery" },
+]
+also_in = ["ai-assistant"]

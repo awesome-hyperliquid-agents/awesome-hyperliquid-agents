@@ -1,0 +1,14 @@
+name = "Hyperdash"
+url = "https://hyperdash.com/products/data/api"
+section = "mcp-data"
+description = "Hosted MCP server, REST API and WebSocket streams for Hyperliquid trades, order books, liquidations, funding and wallet history; needs a Hyperdash account and API key or OAuth."
+interface = ["mcp-remote", "api", "skill", "app"]
+license = "closed"
+needs = "api-key"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["paid"]
+source = "https://docs.hyperdash.com/data-api/overview"
+verified = 2026-12-08
+check = "read"

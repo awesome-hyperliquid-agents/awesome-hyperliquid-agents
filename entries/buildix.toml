@@ -1,0 +1,14 @@
+name = "Buildix"
+url = "https://www.buildix.trade/integrations"
+section = "mcp-data"
+description = "Hosted MCP server with Hyperliquid order-flow analytics: CVD, book imbalance, flow toxicity, liquidation levels, whale positioning and funding. Free mode needs no key; an API key returns raw values on paid plans."
+interface = ["mcp-remote", "api"]
+license = "closed"
+needs = "nothing"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["free-tier"]
+source = "https://www.buildix.trade/integrations"
+verified = 2026-12-08
+check = "ran"

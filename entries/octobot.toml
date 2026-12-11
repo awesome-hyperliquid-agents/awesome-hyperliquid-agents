@@ -1,0 +1,41 @@
+name = "OctoBot"
+url = "https://github.com/Drakkar-Software/OctoBot"
+section = "frameworks"
+description = "Bot for grid, DCA, AI and TradingView strategies with backtesting and paper trading; trades Hyperliquid spot through its REST and WebSocket APIs."
+interface = ["app"]
+license = "GPL-3.0"
+needs = "wallet-key"
+funds = "you"
+simulate = ["backtest", "forward"]
+live = "auto"
+pay = ["free", "trade-fee", "referral"]
+source = "https://github.com/Drakkar-Software/OctoBot"
+repo = "Drakkar-Software/OctoBot"
+reviewed_commit = "fe09c9585519a41b420329ebe71bf867c64e8f32"
+key_paths = [
+  "octobot/community/",
+  "octobot/community/supabase_backend/community_supabase_client.py",
+  "octobot/constants.py",
+  "packages/commons/octobot_commons/__init__.py",
+  "packages/commons/octobot_commons/configuration/config_file_manager.py",
+  "packages/commons/octobot_commons/configuration/fields_utils.py",
+  "packages/flow/octobot_flow/environment.py",
+  "packages/node/octobot_node/scheduler/automations/octobot_flow_client.py",
+  "packages/protocol/octobot_protocol/models/account_authentication.py",
+  "packages/services/octobot_services/constants.py",
+  "packages/sync/octobot_sync/mirror/collections.py",
+  "packages/tentacles/Meta/DSL_operators/exchange_operators/exchange_personal_data_operators/portfolio_operators.py",
+  "packages/tentacles/Services/Interfaces/node_api_interface/node_api.py",
+  "packages/tentacles/Services/Interfaces/web_interface/flask_util/context_processor.py",
+  "packages/tentacles/Services/Services_bases/node_api_service/node_api.py",
+  "packages/tentacles/Trading/Exchange/hyperliquid/hyperliquid_exchange.py",
+  "packages/tentacles/Trading/Mode/trading_view_signals_trading_mode/tradingview_signal_to_dsl_translator.py",
+  "packages/trading/octobot_trading/constants.py",
+  "packages/trading/octobot_trading/exchanges/",
+  "packages/trading/octobot_trading/exchanges/connectors/ccxt/ccxt_client_util.py",
+  "packages/trading/octobot_trading/exchanges/connectors/ccxt/ccxt_connector.py",
+  "packages/trading/octobot_trading/exchanges/exchange_manager.py",
+  "packages/trading/octobot_trading/exchanges/traders/trader.py",
+]
+verified = 2026-12-08
+check = "read"

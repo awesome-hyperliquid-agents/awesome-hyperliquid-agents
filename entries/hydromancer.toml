@@ -1,0 +1,14 @@
+name = "Hydromancer"
+url = "https://hydromancer.xyz"
+section = "data"
+description = "REST and WebSocket data API with L2 and L4 order book feeds, historical data and an explorer, listed in the official Builder Tools; needs an API key."
+interface = ["api", "file", "app"]
+license = "closed"
+needs = "api-key"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["paid"]
+source = "https://hydromancer.xyz/docs"
+verified = 2026-12-08
+check = "read"

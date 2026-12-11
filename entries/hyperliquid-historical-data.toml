@@ -1,0 +1,14 @@
+name = "Hyperliquid historical data"
+url = "https://hyperliquid.gitbook.io/hyperliquid-docs/historical-data"
+section = "data"
+description = "Official requester-pays S3 buckets with L2 book snapshots, asset contexts, node fills and explorer blocks; downloading needs an AWS account."
+interface = ["file"]
+license = "closed"
+needs = "account"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["paid"]
+source = "https://hyperliquid.gitbook.io/hyperliquid-docs/historical-data"
+verified = 2026-12-08
+check = "read"

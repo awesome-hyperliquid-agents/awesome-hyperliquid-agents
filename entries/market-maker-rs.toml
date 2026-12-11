@@ -1,0 +1,15 @@
+name = "market-maker-rs"
+url = "https://github.com/joaquinbejar/market-maker-rs"
+section = "sim-backtest"
+description = "Rust market-making library (Avellaneda-Stoikov, GLFT, risk controls) with an event-driven backtester, queue-position fill models and Hyperliquid stream decoders for replaying a rebuilt book."
+interface = ["sdk"]
+license = "MIT"
+needs = "nothing"
+funds = "none"
+simulate = ["backtest"]
+live = "no"
+pay = ["free"]
+source = "https://github.com/joaquinbejar/market-maker-rs"
+repo = "joaquinbejar/market-maker-rs"
+verified = 2026-12-08
+check = "read"

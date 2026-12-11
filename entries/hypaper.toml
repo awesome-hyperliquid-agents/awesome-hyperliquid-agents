@@ -1,0 +1,15 @@
+name = "HyPaper"
+url = "https://github.com/GigabrainGG/HyPaper"
+section = "sim-forward"
+description = "Self-hosted paper trading backend that mirrors Hyperliquid's info, exchange and WebSocket APIs, so a bot can test against it by changing its base URL, with no signing."
+interface = ["api"]
+license = "MIT"
+needs = "nothing"
+funds = "none"
+simulate = ["forward"]
+live = "no"
+pay = ["free"]
+source = "https://github.com/GigabrainGG/HyPaper"
+repo = "GigabrainGG/HyPaper"
+verified = 2026-12-08
+check = "read"

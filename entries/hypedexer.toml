@@ -1,0 +1,14 @@
+name = "HypeDexer"
+url = "https://hypedexer.com"
+section = "data"
+description = "Data and node services from validator Enigma: indexed fills history, archive RPC, live streams, node peering and an MCP server with tools over the archive; needs a free API key."
+interface = ["api", "mcp-local", "app"]
+license = "closed"
+needs = "api-key"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["free-tier"]
+source = "https://docs.hypedexer.com"
+verified = 2026-12-08
+check = "read"

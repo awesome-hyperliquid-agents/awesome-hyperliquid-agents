@@ -1,0 +1,19 @@
+name = "OpenAlgo Charts"
+url = "https://github.com/godaliens/hermes-plugin-openalgo-charts"
+section = "ai-assistant"
+description = "Hermes Desktop page that draws candle charts for Hyperliquid mainnet and testnet from the public API, alongside Binance and Aster; it places no trades."
+interface = ["app"]
+license = "none"
+needs = "nothing"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["free"]
+source = "https://github.com/godaliens/hermes-plugin-openalgo-charts/blob/main/plugin.yaml"
+repo = "godaliens/hermes-plugin-openalgo-charts"
+verified = 2026-12-09
+check = "read"
+works_in = ["Hermes Agent"]
+listed_in = [
+  { directory = "hermes", url = "https://hermesagent.com/marketplace/openalgo-charts" },
+]

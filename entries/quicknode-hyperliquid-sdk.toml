@@ -1,0 +1,33 @@
+name = "QuickNode hyperliquid-sdk"
+url = "https://github.com/quiknode-labs/hyperliquid-sdk"
+section = "sdk-multi"
+description = "Community SDKs from QuickNode for Python, TypeScript, Rust and Go with one-call orders and HIP-3 and HIP-4 support; reads work on the public API, while order placement uses a QuickNode endpoint."
+interface = ["sdk"]
+license = "MIT"
+needs = "wallet-key"
+funds = "you"
+simulate = []
+live = "auto"
+pay = ["free", "trade-fee"]
+source = "https://github.com/quiknode-labs/hyperliquid-sdk"
+repo = "quiknode-labs/hyperliquid-sdk"
+reviewed_commit = "f6713ffeec6ac159a2006cef88a7b2be43694ee7"
+key_paths = [
+  "go/hyperliquid/errors.go",
+  "go/hyperliquid/sdk.go",
+  "go/hyperliquid/sdk_extended.go",
+  "go/hyperliquid/signing.go",
+  "python/hyperliquid_sdk/client.py",
+  "python/hyperliquid_sdk/errors.py",
+  "python/hyperliquid_sdk/grpc_stream.py",
+  "python/hyperliquid_sdk/order.py",
+  "python/hyperliquid_sdk/websocket.py",
+  "rust/build.rs",
+  "rust/src/client.rs",
+  "rust/src/signing.rs",
+  "rust/src/types.rs",
+  "typescript/src/client.ts",
+  "typescript/src/grpc-stream.ts",
+]
+verified = 2026-12-08
+check = "read"

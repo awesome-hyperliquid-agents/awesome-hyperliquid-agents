@@ -1,0 +1,33 @@
+name = "Superior Trade Terminal"
+url = "https://github.com/Superior-Trade/trading-terminal"
+section = "agents"
+description = "Self-hosted AI trading terminal for Hyperliquid: sketch a path on the chart and get a setup with entry, stop and target plus a generated Freqtrade strategy that runs on Superior Trade's service; needs a Superior Trade API key. Its agent skills are listed separately as Superior Skills."
+interface = ["app", "skill", "api"]
+license = "Apache-2.0"
+needs = "api-key"
+funds = "delegated"
+simulate = ["backtest", "testnet"]
+live = "approval"
+pay = ["free-tier", "trade-fee"]
+source = "https://github.com/Superior-Trade/trading-terminal"
+repo = "Superior-Trade/trading-terminal"
+reviewed_commit = "f0a2081c51f509e761e4176323ff2bf20c3f9961"
+key_paths = [
+  "SECURITY.md",
+  "app/api/chat/route.ts",
+  "app/api/compile/route.ts",
+  "app/api/cron/one-shot-sweep/route.ts",
+  "app/api/detect/route.ts",
+  "app/api/liquidation-heatmap/route.ts",
+  "app/api/onboarding/venue/route.ts",
+  "lib/account.ts",
+  "lib/agent-tools.ts",
+  "lib/analytics.ts",
+  "lib/arbitrum.ts",
+  "lib/superior-api.ts",
+  "lib/use-venue-onboarding.ts",
+  "scripts/check-charting-library.mjs",
+  "scripts/setup-charting-library.mjs",
+]
+verified = 2026-12-08
+check = "read"

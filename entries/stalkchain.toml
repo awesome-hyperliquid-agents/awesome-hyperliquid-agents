@@ -1,0 +1,19 @@
+name = "StalkChain"
+url = "https://github.com/StalkC/stalkchain-plugin"
+section = "ai-assistant"
+description = "Hermes Agent plugin for StalkChain's on-chain data; for Hyperliquid it covers wallet holdings and activity, token details and chain TVL on HyperEVM, with no perp market tools in this plugin; needs a StalkChain account with credits."
+interface = ["mcp-remote", "skill"]
+license = "MIT"
+needs = "account"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["paid"]
+source = "https://github.com/StalkC/stalkchain-plugin#readme"
+repo = "StalkC/stalkchain-plugin"
+verified = 2026-12-09
+check = "read"
+works_in = ["Hermes Agent"]
+listed_in = [
+  { directory = "hermes", url = "https://hermesagent.com/marketplace/stalkchain" },
+]

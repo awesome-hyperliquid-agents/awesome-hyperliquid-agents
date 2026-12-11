@@ -1,0 +1,14 @@
+name = "Goldsky"
+url = "https://docs.goldsky.com/chains/hyperevm"
+section = "infra-indexing"
+description = "Subgraphs, Turbo pipelines and Edge RPC for HyperEVM mainnet and testnet; needs a Goldsky account and API key."
+interface = ["api", "cli"]
+license = "closed"
+needs = "api-key"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["free-tier"]
+source = "https://docs.goldsky.com/chains/hyperevm"
+verified = 2026-12-08
+check = "read"

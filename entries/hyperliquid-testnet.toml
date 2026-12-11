@@ -1,0 +1,14 @@
+name = "Hyperliquid testnet"
+url = "https://app.hyperliquid-testnet.xyz"
+section = "sim-testnet"
+description = "Testnet trading app and API; the testnet faucet sends 1,000 mock USDC to addresses that have deposited on mainnet."
+interface = ["app", "api"]
+license = "closed"
+needs = "account"
+funds = "you"
+simulate = ["testnet"]
+live = "no"
+pay = ["free"]
+source = "https://hyperliquid.gitbook.io/hyperliquid-docs/onboarding/testnet-faucet"
+verified = 2026-12-08
+check = "read"

@@ -1,0 +1,15 @@
+name = "HyperData Terminal"
+url = "https://github.com/Co-Messi/HyperData-Terminal"
+section = "cli"
+description = "Terminal app and CLI for Hyperliquid whale positions, liquidation heatmaps, funding and order flow from public feeds, with a local REST/WebSocket API, a read-only MCP mode and a paper engine that runs your strategy on live prices."
+interface = ["cli", "api", "mcp-local"]
+license = "Apache-2.0"
+needs = "nothing"
+funds = "none"
+simulate = ["forward"]
+live = "no"
+pay = ["free"]
+source = "https://github.com/Co-Messi/HyperData-Terminal"
+repo = "Co-Messi/HyperData-Terminal"
+verified = 2026-12-08
+check = "read"

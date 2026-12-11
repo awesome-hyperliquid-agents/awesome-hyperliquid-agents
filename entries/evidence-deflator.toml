@@ -1,0 +1,19 @@
+name = "Evidence Deflator"
+url = "https://evidencedeflator.com"
+section = "ai-assistant"
+description = "Tests whether a Hyperliquid wallet's record shows skill or luck, correcting for its having been picked from a leaderboard of thousands; open code, with a hosted API and MCP server that are free to call."
+interface = ["mcp-remote", "api"]
+license = "MIT"
+needs = "nothing"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["free"]
+source = "https://github.com/Beltran12138/evidence-deflator#readme"
+repo = "Beltran12138/evidence-deflator"
+verified = 2026-12-09
+check = "read"
+works_in = ["ChatGPT"]
+listed_in = [
+  { directory = "chatgpt", url = "https://chatgpt.com/plugins/plugin_asdk_app_6acfbf9acf4c8191b0ad33925e2eb189" },
+]

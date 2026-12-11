@@ -1,0 +1,36 @@
+name = "NOFX"
+url = "https://github.com/NoFxAiOS/nofx"
+section = "agents"
+description = "Self-hosted AI trading system for Hyperliquid, Binance, OKX and Bitget that drafts trade plans for you to approve, or runs a strategy continuously in Autopilot mode; model calls are paid from a wallet you fund."
+interface = ["app"]
+license = "AGPL-3.0"
+needs = "wallet-key"
+funds = "you"
+simulate = []
+live = "auto"
+pay = ["free", "trade-fee"]
+source = "https://github.com/NoFxAiOS/nofx"
+repo = "NoFxAiOS/nofx"
+reviewed_commit = "65e9037b452707c216d9746ea2c942fd1843badc"
+key_paths = [
+  "api/handler_hyperliquid_wallet.go",
+  "api/handler_wallet.go",
+  "api/server.go",
+  "config/config.go",
+  "crypto/crypto.go",
+  "docker-compose.prod.yml",
+  "install.sh",
+  "internal/permit2/gasless.go",
+  "internal/permit2/permit2.go",
+  "mcp/payment/claw402.go",
+  "mcp/payment/x402.go",
+  "provider/nofxos/claw402.go",
+  "provider/nofxos/client.go",
+  "store/exchange.go",
+  "telemetry/experience.go",
+  "trader/auto_trader_decision.go",
+  "trader/hyperliquid/authorization.go",
+  "trader/hyperliquid/trader_orders.go",
+]
+verified = 2026-12-08
+check = "read"

@@ -1,0 +1,15 @@
+name = "hyperliquid-preflight"
+url = "https://github.com/PTone111/hyperliquid-preflight"
+section = "mcp-guardrails"
+description = "Hosted pre-trade check for Hyperliquid perps, including HIP-3 stock perps: returns a risk level with reasons (leverage, market session, book depth, funding, slippage, liquidation distance). Read-only, pay per call over x402, with one free tool."
+interface = ["mcp-remote", "api", "skill"]
+license = "MIT"
+needs = "nothing"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["paid"]
+source = "https://github.com/PTone111/hyperliquid-preflight"
+repo = "PTone111/hyperliquid-preflight"
+verified = 2026-12-08
+check = "ran"

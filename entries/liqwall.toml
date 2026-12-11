@@ -1,0 +1,18 @@
+name = "Liqwall"
+url = "https://liqwall.com"
+section = "ai-assistant"
+description = "Hyperliquid liquidation map for more than 60 markets, including HYPE, gold, oil and stocks, plus liquidations, funding and open interest, from an MCP server that needs no key; the Liqwall site, not the MCP server, offers to link a connected Hyperliquid account to its referral code."
+interface = ["mcp-remote"]
+license = "closed"
+needs = "nothing"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["free", "referral"]
+source = "https://chatgpt.com/plugins/plugin_asdk_app_6adee89565ac8191b8e227822e38d51d"
+verified = 2026-12-09
+check = "read"
+works_in = ["ChatGPT"]
+listed_in = [
+  { directory = "chatgpt", url = "https://chatgpt.com/plugins/plugin_asdk_app_6adee89565ac8191b8e227822e38d51d" },
+]

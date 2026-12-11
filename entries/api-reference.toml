@@ -1,0 +1,14 @@
+name = "API reference"
+url = "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api"
+section = "official"
+description = "Info, exchange and WebSocket endpoints for mainnet and testnet, with signing, asset IDs, tick and lot size, API wallets and rate limits."
+interface = ["docs"]
+license = "n/a"
+needs = "nothing"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["free"]
+source = "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api"
+verified = 2026-12-08
+check = "read"

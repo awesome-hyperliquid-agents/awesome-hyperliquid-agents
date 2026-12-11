@@ -1,0 +1,19 @@
+name = "Hive Intelligence"
+url = "https://www.hiveintelligence.xyz"
+section = "ai-assistant"
+description = "Crypto data MCP server, command line and SDK whose Hyperliquid tools read the whole public info API: perp and spot markets, order books, account state, vaults, staking and HIP-3 and HIP-4 markets; every call needs a Hive sign-in or API key and spends credits."
+interface = ["mcp-remote", "cli", "sdk", "skill"]
+license = "MIT"
+needs = "account"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["free-tier"]
+source = "https://github.com/hive-intel/hive-sdk#readme"
+repo = "hive-intel/hive-sdk"
+verified = 2026-12-09
+check = "read"
+works_in = ["Hermes Agent"]
+listed_in = [
+  { directory = "hermes", url = "https://hermesagent.com/marketplace/hive-intelligence" },
+]

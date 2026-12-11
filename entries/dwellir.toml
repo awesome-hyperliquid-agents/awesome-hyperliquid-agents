@@ -1,0 +1,19 @@
+name = "Dwellir"
+url = "https://www.dwellir.com/networks/hyperliquid"
+section = "infra-rpc"
+description = "HyperEVM JSON-RPC, the HyperCore Info API, an order book WebSocket and gRPC streams; needs a Dwellir API key."
+interface = ["api"]
+license = "closed"
+needs = "api-key"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["free-tier"]
+source = "https://www.dwellir.com/networks/hyperliquid"
+verified = 2026-12-08
+check = "read"
+works_in = ["ChatGPT"]
+listed_in = [
+  { directory = "chatgpt", url = "https://chatgpt.com/plugins/plugin_asdk_app_6abfbd9a20c481919866ead0f4722d34" },
+]
+also_in = ["ai-assistant"]

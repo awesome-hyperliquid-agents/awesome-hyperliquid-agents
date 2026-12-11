@@ -1,0 +1,23 @@
+name = "hyper-evm-lib"
+url = "https://github.com/hyperliquid-dev/hyper-evm-lib"
+section = "sdk-solidity"
+description = "Library and Foundry test framework for HyperEVM contracts: CoreWriter actions, precompile reads and HyperEVM to HyperCore transfers, maintained by Obsidian Audits."
+interface = ["sdk"]
+license = "MIT"
+needs = "wallet-key"
+funds = "you"
+simulate = []
+live = "auto"
+pay = ["free"]
+source = "https://github.com/hyperliquid-dev/hyper-evm-lib"
+repo = "hyperliquid-dev/hyper-evm-lib"
+reviewed_commit = "e3cc676b9cb4b3b28f4ca02b9ce1ebdbee74f320"
+key_paths = [
+  "foundry.toml",
+  "script/PrecompileScript.sol",
+  "src/CoreWriterLib.sol",
+  "src/PrecompileLib.sol",
+  "src/common/HLConstants.sol",
+]
+verified = 2026-12-08
+check = "read"

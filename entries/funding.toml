@@ -1,0 +1,14 @@
+name = "Funding"
+url = "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/funding"
+section = "rules"
+description = "How the hourly funding rate combines a fixed interest component with a premium, and which side pays."
+interface = ["docs"]
+license = "n/a"
+needs = "nothing"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["free"]
+source = "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/funding"
+verified = 2026-12-08
+check = "read"

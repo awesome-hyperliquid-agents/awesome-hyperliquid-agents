@@ -1,0 +1,14 @@
+name = "QuickNode"
+url = "https://www.quicknode.com/chains/hyperliquid"
+section = "infra-rpc"
+description = "HyperEVM RPC and HyperCore data over JSON-RPC, WebSockets, gRPC and Streams; needs a QuickNode account."
+interface = ["api"]
+license = "closed"
+needs = "account"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["free-tier"]
+source = "https://www.quicknode.com/chains/hyperliquid"
+verified = 2026-12-08
+check = "read"

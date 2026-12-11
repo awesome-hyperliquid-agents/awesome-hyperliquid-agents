@@ -1,0 +1,14 @@
+name = "Chainstack"
+url = "https://chainstack.com/build-better-with-hyperliquid/"
+section = "infra-rpc"
+description = "HyperEVM and HyperCore RPC, archive data, dedicated nodes and a testnet HYPE faucet; needs a Chainstack account."
+interface = ["api"]
+license = "closed"
+needs = "account"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["free-tier"]
+source = "https://chainstack.com/build-better-with-hyperliquid/"
+verified = 2026-12-08
+check = "read"

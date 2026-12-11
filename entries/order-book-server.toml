@@ -1,0 +1,15 @@
+name = "order_book_server"
+url = "https://github.com/hyperliquid-dex/order_book_server"
+section = "infra-nodes"
+description = "Local WebSocket server that serves l2Book, trades and a full l4Book from your own non-validating node, published under hyperliquid-dex as a standalone project."
+interface = ["api"]
+license = "none"
+needs = "nothing"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["free"]
+source = "https://github.com/hyperliquid-dex/order_book_server"
+repo = "hyperliquid-dex/order_book_server"
+verified = 2026-12-08
+check = "read"

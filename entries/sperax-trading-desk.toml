@@ -1,0 +1,18 @@
+name = "Sperax Trading Desk"
+url = "https://github.com/Sperax/chatgpt-plugin"
+section = "ai-assistant"
+description = "Read-only ChatGPT app with funding, open interest and long-short data from OKX and Hyperliquid, position sizing and daily-candle backtests; no sign-in."
+interface = ["mcp-remote", "skill"]
+license = "closed"
+needs = "nothing"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["free"]
+source = "https://chatgpt.com/plugins/plugin_asdk_app_6aea0b5be6608191a02eeebc810e235c"
+verified = 2026-12-09
+check = "read"
+works_in = ["ChatGPT"]
+listed_in = [
+  { directory = "chatgpt", url = "https://chatgpt.com/plugins/plugin_asdk_app_6aea0b5be6608191a02eeebc810e235c" },
+]

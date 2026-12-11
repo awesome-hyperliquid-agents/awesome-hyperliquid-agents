@@ -1,0 +1,149 @@
+# The list's settings and sections. Each entry is one file in entries/.
+# README.md and entries.json are rebuilt from both after every merge (python3 build.py).
+# See CONTRIBUTING.md for the fields and the rules.
+
+[list]
+name = "awesome-hyperliquid-agents"
+about = "A curated list of what an AI agent can use to research, simulate and trade on Hyperliquid."
+maintainer = "Senpi (https://senpi.ai)"
+license = "CC0-1.0"
+reviewed = 2026-12-08
+
+# Sections, in the order they appear. Entries are sorted alphabetically inside each one.
+
+[[section]]
+id = "official"
+title = "Official sources"
+
+[[section]]
+id = "agents"
+title = "Agents"
+intro = "Ready-made agents that research or trade Hyperliquid, hosted or self-hosted. Connectors and plugins that work inside ChatGPT, Claude, Grok and other assistants are under In your AI assistant."
+
+[[section]]
+id = "ai-assistant"
+title = "In your AI assistant"
+intro = "Apps, connectors, plugins and skills you add to an AI assistant such as ChatGPT, Claude, Grok, Hermes Agent or OpenClaw. Each says which assistants it works in. \"Approved in\" links each listing that passed that directory's own review; a connector you add by its address works but is not marked approved."
+
+[[section]]
+id = "mcp-data"
+title = "Market data"
+group = "MCP servers"
+group_intro = "Servers an agent calls through the Model Context Protocol, from any MCP client. Those listed in an assistant's own directory are under In your AI assistant."
+intro = "Servers for reading markets, wallets and history."
+
+[[section]]
+id = "mcp-trading"
+title = "Trading"
+group = "MCP servers"
+intro = "Servers that can place orders."
+
+[[section]]
+id = "mcp-guardrails"
+title = "Guardrails"
+group = "MCP servers"
+intro = "Risk limits, approvals and pre-trade checks for agents."
+
+[[section]]
+id = "skills"
+title = "Agent skills and plugins"
+
+[[section]]
+id = "sim-forward"
+title = "Forward simulation"
+group = "Simulation and testing"
+group_intro = "Ways to test a strategy without real money. A forward simulation trades virtual money at live prices, a backtest replays past data, and testnet is Hyperliquid's test exchange. They answer different questions."
+intro = "Virtual money at live prices. A forward simulation shows how a strategy behaves from now on. Running several variants of one strategy at once, each changing one thing against an unchanged control, shows which change made the difference."
+
+[[section]]
+id = "sim-backtest"
+title = "Backtest"
+group = "Simulation and testing"
+intro = "Replays past data. A backtest shows how a strategy would have behaved, and is not a forecast."
+
+[[section]]
+id = "sim-testnet"
+title = "Testnet"
+group = "Simulation and testing"
+intro = "Hyperliquid's own test network, with test funds."
+
+[[section]]
+id = "data"
+title = "Data an agent can read"
+intro = "APIs and files. MCP servers are listed above."
+
+[[section]]
+id = "sdk-multi"
+title = "Multi-language"
+group = "SDKs and command lines"
+group_intro = "Libraries and command lines that an agent, or code it writes, uses to call Hyperliquid directly."
+
+[[section]]
+id = "sdk-python"
+title = "Python"
+group = "SDKs and command lines"
+
+[[section]]
+id = "sdk-typescript"
+title = "TypeScript"
+group = "SDKs and command lines"
+
+[[section]]
+id = "sdk-rust"
+title = "Rust"
+group = "SDKs and command lines"
+
+[[section]]
+id = "sdk-go"
+title = "Go"
+group = "SDKs and command lines"
+
+[[section]]
+id = "sdk-dotnet"
+title = "C# and .NET"
+group = "SDKs and command lines"
+
+[[section]]
+id = "sdk-java"
+title = "Java"
+group = "SDKs and command lines"
+
+[[section]]
+id = "sdk-solidity"
+title = "Solidity"
+group = "SDKs and command lines"
+
+[[section]]
+id = "cli"
+title = "Command line"
+group = "SDKs and command lines"
+
+[[section]]
+id = "frameworks"
+title = "Bot frameworks an agent can write for"
+intro = "Code-first frameworks with stated Hyperliquid support."
+
+[[section]]
+id = "infra-nodes"
+title = "Nodes"
+group = "Infrastructure"
+group_intro = "Nodes, RPC endpoints, indexers and bridges, for teams running their own stack."
+
+[[section]]
+id = "infra-rpc"
+title = "RPC and data endpoints"
+group = "Infrastructure"
+
+[[section]]
+id = "infra-indexing"
+title = "Indexing"
+group = "Infrastructure"
+
+[[section]]
+id = "infra-bridges"
+title = "Bridges"
+group = "Infrastructure"
+
+[[section]]
+id = "rules"
+title = "Protocol rules an agent must know"

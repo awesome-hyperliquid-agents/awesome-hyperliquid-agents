@@ -1,0 +1,14 @@
+name = "Hyperliquid docs"
+url = "https://hyperliquid.gitbook.io/hyperliquid-docs"
+section = "official"
+description = "Official documentation for HyperCore, HyperEVM, trading rules, HIPs and nodes, with a Markdown copy of every page and an llms.txt index for agents."
+interface = ["docs"]
+license = "n/a"
+needs = "nothing"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["free"]
+source = "https://hyperliquid.gitbook.io/hyperliquid-docs"
+verified = 2026-12-08
+check = "read"

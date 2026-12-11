@@ -1,0 +1,14 @@
+name = "Hyperliquid app"
+url = "https://app.hyperliquid.xyz"
+section = "official"
+description = "Official web app for trading Hyperliquid's perpetual and spot markets; its API page is where you create the API wallets that SDKs, bots and agents sign with."
+interface = ["app"]
+license = "closed"
+needs = "account"
+funds = "you"
+simulate = []
+live = "approval"
+pay = ["free"]
+source = "https://app.hyperliquid.xyz"
+verified = 2026-12-08
+check = "read"

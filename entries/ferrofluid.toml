@@ -1,0 +1,26 @@
+name = "ferrofluid"
+url = "https://github.com/ControlCplusControlV/ferrofluid"
+section = "sdk-rust"
+description = "Thin-wrapper Rust SDK with typed info, exchange and WebSocket providers, a built-in rate limiter and builder-fee support."
+interface = ["sdk"]
+license = "MIT"
+needs = "wallet-key"
+funds = "you"
+simulate = ["testnet"]
+live = "auto"
+pay = ["free"]
+source = "https://github.com/ControlCplusControlV/ferrofluid"
+repo = "ControlCplusControlV/ferrofluid"
+reviewed_commit = "a3a3f74cba3c5e88d3960e72f5d81ff69bc18d07"
+key_paths = [
+  ".github/workflows/rust.yml",
+  "src/constants.rs",
+  "src/providers/agent.rs",
+  "src/providers/exchange.rs",
+  "src/providers/info.rs",
+  "src/providers/websocket.rs",
+  "src/signers/privy.rs",
+  "src/signers/signer.rs",
+]
+verified = 2026-12-08
+check = "read"

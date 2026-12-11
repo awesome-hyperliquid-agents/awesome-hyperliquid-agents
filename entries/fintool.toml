@@ -1,0 +1,29 @@
+name = "fintool"
+url = "https://github.com/second-state/fintool"
+section = "cli"
+description = "Rust command-line tools for agents with a dedicated hyperliquid binary for perps and spot orders, deposits and withdrawals, plus market data and a historical backtest command; all output JSON. Installs as an OpenClaw skill. Needs your own wallet key."
+interface = ["cli", "skill"]
+license = "MIT"
+needs = "wallet-key"
+funds = "you"
+simulate = ["backtest", "testnet"]
+live = "auto"
+pay = ["free"]
+source = "https://github.com/second-state/fintool"
+repo = "second-state/fintool"
+reviewed_commit = "177a9b8e3a09e507cdb2c8458f2be4b9574abaaf"
+key_paths = [
+  "skills/SKILL.md",
+  "skills/bootstrap.sh",
+  "skills/install.md",
+  "src/bridge.rs",
+  "src/commands/deposit.rs",
+  "src/commands/quote.rs",
+  "src/commands/withdraw.rs",
+  "src/config.rs",
+  "src/hip3.rs",
+  "src/signing.rs",
+  "src/unit.rs",
+]
+verified = 2026-12-08
+check = "read"

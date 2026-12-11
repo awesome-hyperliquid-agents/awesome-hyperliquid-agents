@@ -1,0 +1,21 @@
+name = "Coinversa Pulse"
+url = "https://coinversa.ai/developers"
+section = "mcp-data"
+description = "Hosted and local MCP server with indexed Hyperliquid trade history, wallet PnL and cohorts, builder-fee analytics, liquidation risk and order book tools. Needs a Coinversa API key or sign-in; some tools are on paid plans."
+interface = ["mcp-remote", "mcp-local", "api"]
+license = "MIT"
+needs = "api-key"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["free-tier"]
+source = "https://coinversa.ai/developers"
+repo = "Coinversaa/mcp-server"
+verified = 2026-12-08
+check = "read"
+works_in = ["ChatGPT", "Claude"]
+listed_in = [
+  { directory = "chatgpt", url = "https://chatgpt.com/plugins/plugin_asdk_app_6abb47a3f574819184090119e269e240" },
+  { directory = "claude", url = "https://claude.com/marketplace/connectors/coinversa-pulse" },
+]
+also_in = ["ai-assistant"]

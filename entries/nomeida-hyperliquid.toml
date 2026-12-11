@@ -1,0 +1,31 @@
+name = "nomeida/hyperliquid"
+url = "https://github.com/nomeida/hyperliquid"
+section = "sdk-typescript"
+description = "SDK for the REST and WebSocket APIs in browsers and Node.js, with rate limiting and price and size formatting; named in the official API docs."
+interface = ["sdk"]
+license = "MIT"
+needs = "wallet-key"
+funds = "you"
+simulate = ["testnet"]
+live = "auto"
+pay = ["free", "referral"]
+source = "https://github.com/nomeida/hyperliquid"
+repo = "nomeida/hyperliquid"
+reviewed_commit = "eb21422ab6ae9b466bcf862f58f380e632be939f"
+key_paths = [
+  ".github/workflows/npm-publish.yml",
+  "src/index.ts",
+  "src/rest/custom.ts",
+  "src/rest/exchange.ts",
+  "src/types/constants.ts",
+  "src/types/index.ts",
+  "src/utils/helpers.ts",
+  "src/utils/signing.ts",
+  "src/websocket/connection.ts",
+  "src/websocket/payload-manager.ts",
+  "src/websocket/subscriptions.ts",
+  "tsup.config.ts",
+  "update_instructions.txt",
+]
+verified = 2026-12-08
+check = "read"

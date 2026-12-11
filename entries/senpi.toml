@@ -1,0 +1,17 @@
+name = "Senpi"
+url = "https://senpi.ai"
+section = "agents"
+description = "Non-custodial AI quant for Hyperliquid that researches markets, codes your strategy, simulates it on HyperSim and runs it live around the clock, each strategy on its own wallet. Its connector lets ChatGPT, Claude, Grok, Hermes Agent or Muse drive your Senpi agent, which asks you to approve each trade unless you turn asking off. Needs a Senpi account; trades carry no Senpi trade fee on a paid plan or while the account has credits."
+interface = ["app", "mcp-remote"]
+license = "closed"
+needs = "account"
+funds = "delegated"
+simulate = ["forward"]
+live = "auto"
+pay = ["free-tier", "trade-fee"]
+source = "https://senpi.ai"
+verified = 2026-12-11
+check = "read"
+works_in = ["ChatGPT", "Claude", "Grok", "Hermes Agent", "Muse"]
+also_in = ["ai-assistant"]
+by_maintainer = true
