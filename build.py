@@ -382,7 +382,7 @@ def fetch(url, token=None):
 
 
 def check_links(data, base=None):
-    """Print a Markdown report. Exit code 1 when something is broken."""
+    """Print a Markdown report. Exit code 1 when something is broken or changed since a code read."""
     entries = ordered(data)
     if base:  # only entries whose link is new compared with the base branch
         git = lambda *a: subprocess.run(["git", *a], capture_output=True, text=True).stdout
@@ -421,7 +421,7 @@ def check_links(data, base=None):
                         ("Could not be checked by a script", unclear)):
         if rows:
             print(f"### {title}\n\n" + "\n".join(f"- {r}" for r in rows) + "\n")
-    return 1 if broken else 0
+    return 1 if broken or changed else 0
 
 
 def since_read(e, branch, token):
