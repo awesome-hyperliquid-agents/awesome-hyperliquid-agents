@@ -2,9 +2,12 @@ name: Build
 
 # Contributors edit only their own file in entries/, so two pull requests never touch the same file.
 # README.md and entries.json are rebuilt here after each merge instead of in every pull request.
+# It pushes with a deploy key, which branch protection lets through. Until that key exists it uses the
+# normal token. A push made with a deploy key starts workflows, so a push of only these two files does not.
 on:
   push:
     branches: [main]
+    paths-ignore: [README.md, entries.json]
   workflow_dispatch:
 
 permissions:
@@ -21,6 +24,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           ref: main
+          ssh-key: ${{ secrets.BUILD_DEPLOY_KEY }}
       - name: Rebuild README.md and entries.json
         run: python3 build.py
       - name: Commit them if they changed

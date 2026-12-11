@@ -12,5 +12,12 @@ pay = ["free"]
 source = "https://github.com/hyperliquid-dev/hyper-evm-lib"
 repo = "hyperliquid-dev/hyper-evm-lib"
 reviewed_commit = "e3cc676b9cb4b3b28f4ca02b9ce1ebdbee74f320"
+key_paths = [
+  "foundry.toml",
+  "script/PrecompileScript.sol",
+  "src/CoreWriterLib.sol",
+  "src/PrecompileLib.sol",
+  "src/common/HLConstants.sol",
+]
 verified = 2026-12-08
 check = "read"

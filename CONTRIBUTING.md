@@ -55,6 +55,7 @@ No time for that? Open a "Suggest an entry" issue and a maintainer will add it.
 - `check`: `ran` if you connected to it or ran it, `read` if you read its docs or code.
 - `by_maintainer`: `true` only on Senpi's own entries.
 - `reviewed_commit`: for open-code tools that take a key or can trade, the full 40-character commit whose key handling a maintainer read. Maintainers fill it in; leave it out of a new submission.
+- `key_paths`: the files and folders that read covered, where the key goes, what it signs, which hosts it reaches and what runs at install, relative to the repository root. Maintainers fill it in with `reviewed_commit`.
 
 Descriptions are read by agents as well as people, so a description carries no link, no code, no host name and no instruction to its reader. Links go in `url` and `source`. The build refuses anything else.
 
@@ -86,7 +87,7 @@ An entry takes a key or can trade when `needs` is `wallet-key`, `live` is not `n
 
 After listing:
 
-7. **The weekly check flags change.** For these entries it reports a new repository owner, a rename, or commits since `reviewed_commit`. The change is re-read. An entry not re-read within 90 days of changing comes off until it is.
+7. **The weekly check flags change.** For these entries it reports a new repository owner, a rename, or commits since `reviewed_commit` that touch its `key_paths` (any commit, for an entry without them). The change is re-read. An entry not re-read within 90 days of changing comes off until it is.
 8. **Any one maintainer can remove an entry on a credible report.** Restoring it takes two approvals.
 
 There is no promised turnaround time for these reviews. Comparable lists decide in batches over weeks, and a written reason on every decision matters more than speed.
@@ -127,7 +128,7 @@ Senpi started this list and maintains it today. The aim is a shared list, so own
 
 ## Weekly review
 
-A script checks every link once a week, and checks GitHub entries for archived status and recent activity. For entries with a `reviewed_commit` it also reports a new owner or name and any commits since the read. It opens an issue with what it found. A maintainer fixes or removes entries by pull request, and the "Last reviewed" date in the README moves when that pull request merges.
+A script checks every link once a week, and checks GitHub entries for archived status and recent activity. For entries with a `reviewed_commit` it also reports a new owner or name and any commits since the read that touch the files the read covered. It opens an issue with what it found. A maintainer fixes or removes entries by pull request, and the "Last reviewed" date in the README moves when that pull request merges.
 
 ## License
 

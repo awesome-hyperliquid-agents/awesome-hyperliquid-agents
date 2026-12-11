@@ -12,5 +12,16 @@ pay = ["free-tier", "trade-fee"]
 source = "https://github.com/Superior-Trade/superior-skills"
 repo = "Superior-Trade/superior-skills"
 reviewed_commit = "9d41db54b231f77e35610a73230eaeffcb456215"
+key_paths = [
+  "references/unified-runtime.md",
+  "scripts/api-contract/unified.json",
+  "scripts/e2e-agent-test.sh",
+  "skills/deposit-qr/SKILL.md",
+  "skills/deposit-qr/scripts/create-deposit-qr.mjs",
+  "skills/external-deposit/SKILL.md",
+  "skills/external-deposit/scripts/create-relay-bridge-qr.mjs",
+  "skills/hyperliquid/references/wallets-and-accounts.md",
+  "skills/superior-trade/SKILL.md",
+]
 verified = 2026-12-08
 check = "read"

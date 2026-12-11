@@ -12,5 +12,18 @@ pay = ["free"]
 source = "https://github.com/galleonlabs/hypergrok-trading-desk"
 repo = "galleonlabs/hypergrok-trading-desk"
 reviewed_commit = "32e206c95ca24fb13f3e7b95d83189e1bb1a13f2"
+key_paths = [
+  "SECURITY.md",
+  "agents/execution-trader.md",
+  "hooks/exchange-write-gate.json",
+  "hooks/exchange_write_gate.py",
+  "scripts/account_read.py",
+  "scripts/check_public_template.py",
+  "scripts/cli_contract.py",
+  "scripts/opening_bell.py",
+  "scripts/stop_cost.py",
+  "skills/hyperliquid-orders/SKILL.md",
+  "skills/hyperliquid-setup/SKILL.md",
+]
 verified = 2026-12-08
 check = "read"

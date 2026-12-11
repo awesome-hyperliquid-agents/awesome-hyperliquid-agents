@@ -11,7 +11,34 @@ live = "auto"
 pay = ["free-tier", "trade-fee"]
 source = "https://github.com/Senpi-ai/senpi-skills#readme"
 repo = "Senpi-ai/senpi-skills"
-reviewed_commit = "d8c0e6350d5ca3c68d5fe0220f26fe3af1c0f5c2"
-verified = 2026-12-08
+reviewed_commit = "f146977c7a86bb231a3892a1924527ab65b563c0"
+key_paths = [
+  "quant-desk/scripts/hl_api.py",
+  "quant-desk/scripts/mcp_client.py",
+  "senpi-account-status/scripts/mcp_client.py",
+  "senpi-deposit-withdraw-transfer/SKILL.md",
+  "senpi-improve-trades/scripts/mcp_client.py",
+  "senpi-market-pulse/scripts/mcp_client.py",
+  "senpi-portfolio/scripts/mcp_client.py",
+  "senpi-portfolio/scripts/portfolio.py",
+  "senpi-signals/scripts/mcp_client.py",
+  "senpi-signals/scripts/sweep.py",
+  "senpi-smart-money/scripts/mcp_client.py",
+  "senpi-strategy-discover/scripts/mcp_client.py",
+  "senpi-strategy-ops/scripts/_cli.py",
+  "senpi-strategy-ops/scripts/_fetch.py",
+  "senpi-strategy-ops/scripts/deploy.py",
+  "senpi-strategy-ops/scripts/mcp_client.py",
+  "senpi-strategy-ops/scripts/run.sh",
+  "senpi-trade/SKILL.md",
+  "senpi-trader-research/scripts/mcp_client.py",
+  "senpi-trading-runtime/references/scan-contract.md",
+  "strategies/puffin-duo/main/scanners/sweep.py",
+  "strategies/puffin/main/scanners/sweep.py",
+  "strategies/signals-hunter/main/scanners/sweep.py",
+  "strategies/squid/main/scanners/blacklist.py",
+  "strategies/squid/main/scanners/scan.py",
+]
+verified = 2026-12-11
 check = "read"
 by_maintainer = true

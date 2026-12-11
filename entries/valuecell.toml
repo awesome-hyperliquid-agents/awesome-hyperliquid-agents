@@ -12,5 +12,27 @@ pay = ["free"]
 source = "https://github.com/ValueCell-ai/valuecell"
 repo = "ValueCell-ai/valuecell"
 reviewed_commit = "9793e9c0563fbf56fc096757d8bb80e209ac7aab"
+key_paths = [
+  "frontend/src-tauri/src/backend.rs",
+  "frontend/src-tauri/tauri.conf.json",
+  "frontend/src/lib/tracker.ts",
+  "python/configs/agent_cards/grid_agent.json",
+  "python/configs/agent_cards/prompt_strategy_agent.json",
+  "python/uv.lock",
+  "python/valuecell/adapters/models/factory.py",
+  "python/valuecell/agents/common/trading/execution/ccxt_trading.py",
+  "python/valuecell/agents/common/trading/execution/factory.py",
+  "python/valuecell/agents/common/trading/models.py",
+  "python/valuecell/core/coordinate/orchestrator.py",
+  "python/valuecell/core/event/buffer.py",
+  "python/valuecell/core/event/factory.py",
+  "python/valuecell/core/event/service.py",
+  "python/valuecell/core/plan/service.py",
+  "python/valuecell/server/api/app.py",
+  "python/valuecell/server/api/routers/conversation.py",
+  "python/valuecell/server/api/routers/strategy_agent.py",
+  "python/valuecell/server/config/settings.py",
+  "start.sh",
+]
 verified = 2026-12-08
 check = "read"

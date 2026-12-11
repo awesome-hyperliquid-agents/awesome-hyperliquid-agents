@@ -12,5 +12,21 @@ pay = ["free"]
 source = "https://github.com/Julian-dev28/pathiel"
 repo = "Julian-dev28/pathiel"
 reviewed_commit = "1bc0488cff6c0b6e590a2a5bac11082d7428babd"
+key_paths = [
+  "pathiel/client/exchange.py",
+  "requirements.lock",
+  "scripts/_plugin_env.sh",
+  "scripts/approve_api_wallet.py",
+  "scripts/approve_builder_fee.py",
+  "scripts/glama_health.py",
+  "scripts/pathiel-mcp-server.py",
+  "scripts/treasury.py",
+  "scripts/vps/push.sh",
+  "services/accounts/connect_wallet.py",
+  "services/intel/event_log.py",
+  "services/llm/api.py",
+  "services/llm/cli.py",
+  "services/research_mcp/usage.py",
+]
 verified = 2026-12-08
 check = "read"

@@ -12,5 +12,32 @@ pay = ["free"]
 source = "https://github.com/infinitefield/hypersdk"
 repo = "infinitefield/hypersdk"
 reviewed_commit = "792ad9254ae4ff54ef8b6354f8d27cd18ccc17e8"
+key_paths = [
+  ".github/workflows/release-hypecli.yml",
+  "CLAUDE.md",
+  "hypecli/install.sh",
+  "hypecli/src/account.rs",
+  "hypecli/src/fills.rs",
+  "hypecli/src/main.rs",
+  "hypecli/src/morpho.rs",
+  "hypecli/src/multisig.rs",
+  "hypecli/src/orders.rs",
+  "hypecli/src/trezor.rs",
+  "hypecli/src/twap.rs",
+  "hypecli/src/utils.rs",
+  "skills/hyperliquid-payments/SKILL.md",
+  "skills/hyperliquid-rust-sdk/",
+  "skills/hyperliquid-rust-sdk/SKILL.md",
+  "skills/hyperliquid-rust-sdk/SYNC_PROMPT.md",
+  "skills/hyperliquid-trading/SKILL.md",
+  "src/hypercore/http.rs",
+  "src/hypercore/mod.rs",
+  "src/hypercore/signing.rs",
+  "src/hypercore/testdata/generate_signing.py",
+  "src/hypercore/types/api.rs",
+  "src/hypercore/types/mod.rs",
+  "src/hypercore/ws.rs",
+  "src/hyperevm/mod.rs",
+]
 verified = 2026-12-08
 check = "read"

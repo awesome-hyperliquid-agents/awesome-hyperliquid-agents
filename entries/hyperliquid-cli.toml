@@ -12,5 +12,16 @@ pay = ["free"]
 source = "https://github.com/chrisling-dev/hyperliquid-cli"
 repo = "chrisling-dev/hyperliquid-cli"
 reviewed_commit = "c32a108b37cab18a281f186ef39ee817baf6b5d2"
+key_paths = [
+  "skills/hyperliquid/SKILL.md",
+  "src/cli/context.ts",
+  "src/commands/account/add.ts",
+  "src/commands/referral/set.ts",
+  "src/commands/upgrade.ts",
+  "src/lib/api-wallet.ts",
+  "src/lib/config.ts",
+  "src/lib/db/index.ts",
+  "src/lib/paths.ts",
+]
 verified = 2026-12-08
 check = "read"

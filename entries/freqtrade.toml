@@ -12,5 +12,16 @@ pay = ["free", "trade-fee", "referral"]
 source = "https://www.freqtrade.io/en/stable/exchanges/#hyperliquid"
 repo = "freqtrade/freqtrade"
 reviewed_commit = "6aba2974846362a729021d053a48f0366fbfd50f"
+key_paths = [
+  "freqtrade/commands/deploy_ui.py",
+  "freqtrade/configuration/config_secrets.py",
+  "freqtrade/constants.py",
+  "freqtrade/exchange/hyperliquid.py",
+  "freqtrade/rpc/discord.py",
+  "freqtrade/rpc/rpc.py",
+  "freqtrade/rpc/telegram.py",
+  "freqtrade/rpc/webhook.py",
+  "setup.sh",
+]
 verified = 2026-12-08
 check = "read"

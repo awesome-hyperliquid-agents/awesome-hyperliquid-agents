@@ -12,5 +12,14 @@ pay = ["free"]
 source = "https://github.com/heiye115/hyperliquid-java-sdk"
 repo = "heiye115/hyperliquid-java-sdk"
 reviewed_commit = "a691f4afe14355f986ffe8a9adfa5ea128ccfc08"
+key_paths = [
+  "src/main/java/io/github/hyperliquid/sdk/HyperliquidClient.java",
+  "src/main/java/io/github/hyperliquid/sdk/apis/Exchange.java",
+  "src/main/java/io/github/hyperliquid/sdk/model/wallet/ApiWallet.java",
+  "src/main/java/io/github/hyperliquid/sdk/utils/Constants.java",
+  "src/main/java/io/github/hyperliquid/sdk/utils/HypeHttpClient.java",
+  "src/main/java/io/github/hyperliquid/sdk/utils/Signing.java",
+  "src/main/java/io/github/hyperliquid/sdk/websocket/WebsocketManager.java",
+]
 verified = 2026-12-08
 check = "read"

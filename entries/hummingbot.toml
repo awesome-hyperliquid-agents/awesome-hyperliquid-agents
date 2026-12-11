@@ -12,5 +12,19 @@ pay = ["free"]
 source = "https://hummingbot.org/exchanges/hyperliquid/"
 repo = "hummingbot/hummingbot"
 reviewed_commit = "3351adad0a09f6a57a202219d3e52fe794672421"
+key_paths = [
+  "docker-compose.yml",
+  "hummingbot/client/config/client_config_map.py",
+  "hummingbot/client/config/config_crypt.py",
+  "hummingbot/client/config/config_helpers.py",
+  "hummingbot/client/config/security.py",
+  "hummingbot/connector/connector_metrics_collector.py",
+  "hummingbot/connector/derivative/hyperliquid_perpetual/hyperliquid_perpetual_auth.py",
+  "hummingbot/connector/derivative/hyperliquid_perpetual/hyperliquid_perpetual_constants.py",
+  "hummingbot/connector/derivative/hyperliquid_perpetual/hyperliquid_perpetual_derivative.py",
+  "hummingbot/connector/derivative/hyperliquid_perpetual/hyperliquid_perpetual_utils.py",
+  "hummingbot/connector/exchange/hyperliquid/hyperliquid_auth.py",
+  "hummingbot/connector/exchange/hyperliquid/hyperliquid_constants.py",
+]
 verified = 2026-12-08
 check = "read"

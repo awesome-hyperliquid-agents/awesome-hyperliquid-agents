@@ -12,5 +12,14 @@ pay = ["free"]
 source = "https://github.com/chainstacklabs/hyperliquid-trading-bot"
 repo = "chainstacklabs/hyperliquid-trading-bot"
 reviewed_commit = "93e3fbfcea06f3b26a653791e09cf5dcfa6d4168"
+key_paths = [
+  "learning_examples/06_copy_trading/mirror_spot_orders.py",
+  "learning_examples/06_copy_trading/mirror_spot_twap_orders.py",
+  "src/core/endpoint_router.py",
+  "src/core/key_manager.py",
+  "src/exchanges/hyperliquid/adapter.py",
+  "src/run_bot.py",
+  "uv.lock",
+]
 verified = 2026-12-08
 check = "read"

@@ -12,5 +12,29 @@ pay = ["free"]
 source = "https://github.com/hypurrquant/perp-cli"
 repo = "hypurrquant/perp-cli"
 reviewed_commit = "c1a5e1964a904fe2df2c3dc1a3684a93ff68994e"
+key_paths = [
+  ".codex/config.toml",
+  ".mcp.json",
+  "skills/perp-cli/SKILL.md",
+  "skills/perp-cli/references/agent-operations.md",
+  "src/agent-wallet/venue-keystore.ts",
+  "src/bot/strategies/claude-agent.ts",
+  "src/bridge-engine.ts",
+  "src/commands/builder.ts",
+  "src/commands/funds.ts",
+  "src/commands/manage.ts",
+  "src/commands/wallet.ts",
+  "src/config.ts",
+  "src/exchanges/hyperliquid.ts",
+  "src/exchanges/lighter-signer.ts",
+  "src/index.ts",
+  "src/mcp-server.ts",
+  "src/secret-env.ts",
+  "src/settings.ts",
+  "src/signer/evm-local.ts",
+  "src/signer/ows-evm.ts",
+  "src/signer/ows-loader.ts",
+  "src/withdraw-gate.ts",
+]
 verified = 2026-12-08
 check = "read"

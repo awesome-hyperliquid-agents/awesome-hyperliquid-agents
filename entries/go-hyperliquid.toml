@@ -12,5 +12,18 @@ pay = ["free"]
 source = "https://github.com/sonirico/go-hyperliquid"
 repo = "sonirico/go-hyperliquid"
 reviewed_commit = "3ab2cdecf7918bdb3ccf0044b82cfd42b8887891"
+key_paths = [
+  ".claude/skills/",
+  "AGENTS.md",
+  "actions.go",
+  "client.go",
+  "exchange.go",
+  "exchange_orders.go",
+  "exchange_others.go",
+  "opt.go",
+  "signing.go",
+  "testutils.go",
+  "ws.go",
+]
 verified = 2026-12-08
 check = "read"

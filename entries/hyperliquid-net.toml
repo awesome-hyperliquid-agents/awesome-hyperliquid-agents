@@ -12,5 +12,16 @@ pay = ["free", "trade-fee"]
 source = "https://github.com/JKorf/HyperLiquid.Net"
 repo = "JKorf/HyperLiquid.Net"
 reviewed_commit = "d975588e3fa475bf855fbd5086181a544eb0cb8b"
+key_paths = [
+  "HyperLiquid.Net/Clients/BaseApi/Rest/HyperLiquidRestClientApiAccount.cs",
+  "HyperLiquid.Net/Clients/SpotApi/Rest/HyperLiquidRestClientSpotApiAccount.cs",
+  "HyperLiquid.Net/ExtensionMethods/ServiceCollectionExtensions.cs",
+  "HyperLiquid.Net/HyperLiquidAuthenticationProvider.cs",
+  "HyperLiquid.Net/HyperLiquidCredential.cs",
+  "HyperLiquid.Net/HyperLiquidCredentials.cs",
+  "HyperLiquid.Net/HyperLiquidExchange.cs",
+  "HyperLiquid.Net/Objects/HyperLiquidApiAddresses.cs",
+  "HyperLiquid.Net/Utils/HyperLiquidUtils.cs",
+]
 verified = 2026-12-08
 check = "read"

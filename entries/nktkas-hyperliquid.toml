@@ -12,5 +12,28 @@ pay = ["free"]
 source = "https://github.com/nktkas/hyperliquid"
 repo = "nktkas/hyperliquid"
 reviewed_commit = "db80d598f6e4672edc090fe69994ecec97ebc980"
+key_paths = [
+  ".github/scripts/build_npm.ts",
+  ".github/workflows/publish_npm.yml",
+  "deno.json",
+  "src/api/exchange/_methods/_base/_config.ts",
+  "src/api/exchange/_methods/_base/_shell.ts",
+  "src/api/exchange/_methods/_base/execute.ts",
+  "src/api/exchange/_methods/batchModify.ts",
+  "src/api/exchange/_methods/cancelByCloid.ts",
+  "src/api/exchange/_methods/order.ts",
+  "src/api/exchange/_methods/withdraw3.ts",
+  "src/api/exchange/client.ts",
+  "src/api/explorer/_methods/_base/_config.ts",
+  "src/api/explorer/client.ts",
+  "src/api/info/_methods/_base/_config.ts",
+  "src/api/info/client.ts",
+  "src/api/subscription/_methods/_base/_config.ts",
+  "src/api/subscription/client.ts",
+  "src/signing/_abstractWallet.ts",
+  "src/signing/_l1.ts",
+  "src/transport/http/mod.ts",
+  "src/transport/websocket/mod.ts",
+]
 verified = 2026-12-08
 check = "read"

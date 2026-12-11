@@ -12,5 +12,18 @@ pay = ["free"]
 source = "https://github.com/second-state/fintool"
 repo = "second-state/fintool"
 reviewed_commit = "177a9b8e3a09e507cdb2c8458f2be4b9574abaaf"
+key_paths = [
+  "skills/SKILL.md",
+  "skills/bootstrap.sh",
+  "skills/install.md",
+  "src/bridge.rs",
+  "src/commands/deposit.rs",
+  "src/commands/quote.rs",
+  "src/commands/withdraw.rs",
+  "src/config.rs",
+  "src/hip3.rs",
+  "src/signing.rs",
+  "src/unit.rs",
+]
 verified = 2026-12-08
 check = "read"

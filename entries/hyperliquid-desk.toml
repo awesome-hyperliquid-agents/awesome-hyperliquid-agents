@@ -12,6 +12,16 @@ pay = ["free"]
 source = "https://github.com/KevinM0001/hermes-hyperliquid-plugin#readme"
 repo = "KevinM0001/hermes-hyperliquid-plugin"
 reviewed_commit = "e3995df82d0c3a11a052f7f5ea5ebdd4ec2ab2a4"
+key_paths = [
+  "__init__.py",
+  "dashboard/plugin_api.py",
+  "hl_desk/config.py",
+  "hl_desk/info_client.py",
+  "hl_desk/node/client.py",
+  "hl_desk/node/manager.py",
+  "hl_desk/node/transport.py",
+  "plugin.yaml",
+]
 verified = 2026-12-09
 check = "read"
 works_in = ["Hermes Agent"]

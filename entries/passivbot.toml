@@ -12,5 +12,13 @@ pay = ["free", "trade-fee", "referral"]
 source = "https://github.com/enarjord/passivbot"
 repo = "enarjord/passivbot"
 reviewed_commit = "ac1335e7dad9163fd4ab6609cd92e7db8d81180f"
+key_paths = [
+  "container/entrypoint.sh",
+  "container/render_api_keys.py",
+  "passivbot-rust/build.rs",
+  "src/exchanges/hyperliquid.py",
+  "src/exchanges/lighter_credentials.py",
+  "src/procedures.py",
+]
 verified = 2026-12-08
 check = "read"

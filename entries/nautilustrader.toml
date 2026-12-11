@@ -12,5 +12,14 @@ pay = ["free"]
 source = "https://nautilustrader.io/docs/latest/integrations/hyperliquid/"
 repo = "nautechsystems/nautilus_trader"
 reviewed_commit = "9e0595419fdf9287423d304f73a85bdd5369bb3a"
+key_paths = [
+  "crates/adapters/hyperliquid/bin/",
+  "crates/adapters/hyperliquid/src/common/",
+  "crates/adapters/hyperliquid/src/signing/",
+  "crates/common/build.rs",
+  "crates/core/build.rs",
+  "crates/plugin/build.rs",
+  "python/nautilus_trader/adapters/hyperliquid/",
+]
 verified = 2026-12-08
 check = "read"

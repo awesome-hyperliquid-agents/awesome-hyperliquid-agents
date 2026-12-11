@@ -12,5 +12,8 @@ pay = ["free", "trade-fee"]
 source = "https://github.com/vooi-app/mcp"
 repo = "vooi-app/mcp"
 reviewed_commit = "9a5fc1aba5411a0c6e29822628b5ea834889caa7"
+key_paths = [
+  "README.md",
+]
 verified = 2026-12-08
 check = "read"

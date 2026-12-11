@@ -18,7 +18,7 @@ import tomllib
 import urllib.error
 import urllib.request
 from pathlib import Path
-from urllib.parse import parse_qsl, urlsplit
+from urllib.parse import parse_qsl, quote, urlsplit
 
 ROOT = Path(__file__).parent
 RAW_JSON = "https://raw.githubusercontent.com/awesome-hyperliquid-agents/awesome-hyperliquid-agents/main/entries.json"
@@ -94,7 +94,7 @@ DIRECTORIES = {
 ASSISTANT_SECTION = "In your AI assistant"  # sections in this group must say which assistants an entry works in
 REQUIRED = ("name", "url", "section", "description", "interface", "license",
             "needs", "funds", "simulate", "live", "pay", "source", "verified", "check")
-OPTIONAL = ("repo", "by_maintainer", "reviewed_commit", "works_in", "listed_in", "also_in")
+OPTIONAL = ("repo", "by_maintainer", "reviewed_commit", "key_paths", "works_in", "listed_in", "also_in")
 BANNED = re.compile(r"(?<![\w-])(best|leading|#1|fastest|powerful|revolutionary|cutting-edge|seamless)(?![\w-])", re.I)
 TRACKING = re.compile(r"^(utm_.*|ref|referral|referrer|aff|affiliate|invite|invite_code)$", re.I)
 REFERRAL_PATH = re.compile(r"/(join|ref|referral|invite)/[^/]+/?$", re.I)  # e.g. app.hyperliquid.xyz/join/CODE
@@ -191,6 +191,12 @@ def validate(data):
             bad("repo must look like owner/name")
         if "reviewed_commit" in e and not COMMIT.match(str(e["reviewed_commit"])):
             bad("reviewed_commit must be a full 40-character commit id")
+        if "key_paths" in e:
+            kp = e["key_paths"]
+            if "reviewed_commit" not in e:
+                bad("key_paths goes with reviewed_commit")
+            if not isinstance(kp, list) or not kp or not all(isinstance(k, str) and k and not k.startswith("/") and "*" not in k for k in kp):
+                bad("key_paths must list files or folders in the repo, relative to its root, with no wildcards")
         if e["interface"] != ["docs"] and takes_key(e):
             if lic == "closed" and e["needs"] == "wallet-key":
                 bad("a closed tool that asks for a private key is not listed (rule 1)")
@@ -337,6 +343,7 @@ def render_json(data):
         if "repo" in e:
             row["repo"] = e["repo"]
         row["reviewed_commit"] = e.get("reviewed_commit")
+        row["key_paths"] = e.get("key_paths", [])
         row["works_in"] = e.get("works_in", [])
         row["listed_in"] = e.get("listed_in", [])
         row["also_in"] = e.get("also_in", [])
@@ -418,17 +425,39 @@ def check_links(data, base=None):
 
 
 def since_read(e, branch, token):
-    """None if nothing changed since reviewed_commit, else (overdue, note)."""
-    status, raw = fetch(f"https://api.github.com/repos/{e['repo']}/compare/{e['reviewed_commit']}...{branch}", token)
+    """None if nothing changed on the key path since reviewed_commit, else (overdue, note).
+
+    With key_paths, only commits that touch those files or folders count. Without them, or when GitHub
+    cannot list the commits for a path, every commit since the read counts.
+    """
+    api, sha = f"https://api.github.com/repos/{e['repo']}", e["reviewed_commit"]
+    status, raw = fetch(f"{api}/compare/{sha}...{branch}", token)
     if status != 200:
-        return True, f"{e['name']}: recorded commit {e['reviewed_commit'][:7]} not found on {branch} (GitHub answered {status})"
+        return True, f"{e['name']}: recorded commit {sha[:7]} not found on {branch} (GitHub answered {status})"
     diff = json.loads(raw)
     if not diff.get("ahead_by"):
         return None
-    first = diff["commits"][0]["commit"]["committer"]["date"][:10]
+    listed = {c["sha"]: c["commit"]["committer"]["date"] for c in diff["commits"]}
+    count, first, where = diff["ahead_by"], min(listed.values())[:10], "since the read"
+    if e.get("key_paths"):
+        # Commits GitHub lists for each path since the read. When the comparison lists every new commit,
+        # keep only those; when it was cut short (over 250), keep those dated after the read.
+        whole = diff["ahead_by"] <= len(listed)
+        since, touched = diff["base_commit"]["commit"]["committer"]["date"], {}
+        for path in e["key_paths"]:
+            status, raw = fetch(f"{api}/commits?sha={quote(branch)}&path={quote(path.rstrip('/'))}&since={since}&per_page=100", token)
+            if status != 200:
+                touched = None
+                break
+            touched.update({c["sha"]: c["commit"]["committer"]["date"] for c in json.loads(raw)
+                            if c["sha"] != sha and (c["sha"] in listed or not whole)})
+        if touched is not None:
+            if not touched:
+                return None
+            count, first, where = len(touched), min(touched.values())[:10], "on the key path since the read"
     overdue = first < (datetime.date.today() - 90 * DAY).isoformat()
     what = "not re-read within 90 days, so it comes off until it is" if overdue else "re-read the key path"
-    return overdue, f"{e['name']}: {diff['ahead_by']} commits since the read at {e['reviewed_commit'][:7]}, first on {first}; {what}"
+    return overdue, f"{e['name']}: {count} commits {where} at {sha[:7]}, first on {first}; {what}"
 
 
 def selftest():
@@ -474,6 +503,29 @@ def selftest():
     assert validate({**good, "entry": [key]}), "open-code key tool without reviewed_commit must be refused"
     assert not validate({**good, "entry": [dict(key, repo="a/b", reviewed_commit="a" * 40)]}), "with repo and commit it passes"
     assert validate({**good, "entry": [dict(key, repo="a/b", reviewed_commit="abc123")]}), "short commit must be refused"
+    ok_read = dict(key, repo="a/b", reviewed_commit="a" * 40)
+    assert not validate({**good, "entry": [dict(ok_read, key_paths=["src/sign.py", "src/net/"])]}), "key_paths with a read passes"
+    assert validate({**good, "entry": [dict(key, key_paths=["src/sign.py"])]}), "key_paths without reviewed_commit must be refused"
+    assert validate({**good, "entry": [dict(ok_read, key_paths=["src/*.py"])]}), "a wildcard in key_paths must be refused"
+    assert validate({**good, "entry": [dict(ok_read, key_paths=[])]}), "empty key_paths must be refused"
+    # since_read with a stand-in for GitHub: one commit after the read, touching only README.md.
+    commit = lambda s, d: {"sha": s, "commit": {"committer": {"date": d}}}
+    answers = {"compare": {"ahead_by": 1, "commits": [commit("b" * 40, "2026-12-10T00:00:00Z")],
+                           "base_commit": commit("a" * 40, "2026-12-09T00:00:00Z")},
+               "src/sign.py": [], "README.md": [commit("b" * 40, "2026-12-10T00:00:00Z")]}
+    real_fetch = globals()["fetch"]
+    def fake_fetch(url, token=None):
+        if "/compare/" in url:
+            return 200, json.dumps(answers["compare"]).encode()
+        return 200, json.dumps(answers[dict(parse_qsl(urlsplit(url).query))["path"]]).encode()
+    globals()["fetch"] = fake_fetch
+    try:
+        read = dict(ok_read, name="t", key_paths=["src/sign.py"])
+        assert since_read(read, "main", None) is None, "a commit off the key path must not be flagged"
+        assert since_read(dict(read, key_paths=["README.md"]), "main", None)[1].startswith("t: 1 commits on the key path"), "a key-path commit must be flagged"
+        assert "1 commits since the read" in since_read(dict(ok_read, name="t"), "main", None)[1], "without key_paths every commit counts"
+    finally:
+        globals()["fetch"] = real_fetch
     assert validate({**good, "entry": [dict(key, license="closed")]}), "closed tool that takes a private key must be refused"
     assert "code read at [aaaaaaa]" in tags(dict(key, repo="a/b", reviewed_commit="a" * 40))
     assert validate({**good, "entry": good["entry"] + [dict(good["entry"][0])]}), "duplicate must be refused"
