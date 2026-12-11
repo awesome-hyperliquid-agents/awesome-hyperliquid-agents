@@ -1,6 +1,6 @@
 # Contributing
 
-This list is maintained by Senpi ([senpi.ai](https://senpi.ai)) and is open to everyone, including the teams behind the projects listed here. Senpi's own entries follow the same rules and go through the same review as any other entry.
+This list is maintained by [@betashop](https://github.com/betashop) and [@AlexjComeau](https://github.com/AlexjComeau) from the [senpi.ai](https://senpi.ai) team and is open to everyone, including the teams behind the projects listed here. Senpi's own entries follow the same rules and go through the same review as any other entry. We will be adding more non-Senpi affiliated co-owners/curators in the very near term.
 
 ## What belongs here
 
