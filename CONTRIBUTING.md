@@ -109,6 +109,7 @@ It does not mean an audit, a view on results, or a promise that the next release
 - Entries are alphabetical in every section. There is no featured row and no ranking.
 - No placement is paid for or traded.
 - One entry per tool. This applies to Senpi too.
+- A place you test against, such as Hyperliquid's testnet or a simulated exchange, is its own entry, even when other listed tools are how you reach it.
 - A pull request that adds or changes one of Senpi's own entries says so in its title, and is approved as described under "Who decides".
 - If you disagree with a decision, open an issue. The decision and its reason are written there.
 

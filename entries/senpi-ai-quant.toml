@@ -1,7 +1,7 @@
 name = "Senpi — AI Quant"
 url = "https://github.com/Senpi-ai/senpi-plugin"
 section = "ai-assistant"
-description = "Senpi's plugin for AI assistants: what is moving on Hyperliquid and why, ranked signals, smart-money positioning and trader research, plus strategy simulations on HyperSim; nothing in it trades real money, and it needs a Senpi sign-in."
+description = "Senpi's plugin for AI assistants: what is moving on Hyperliquid and why, ranked signals, smart-money positioning and trader research, plus a skill that writes a strategy as code with variants that each change one thing and runs them as simulations on HyperSim; nothing in it trades real money, and it needs a Senpi sign-in."
 interface = ["skill", "mcp-remote"]
 license = "Apache-2.0"
 needs = "account"

@@ -53,7 +53,7 @@ id = "sim-forward"
 title = "Forward simulation"
 group = "Simulation and testing"
 group_intro = "Ways to test a strategy without real money. A forward simulation trades virtual money at live prices, a backtest replays past data, and testnet is Hyperliquid's test exchange. They answer different questions."
-intro = "Virtual money at live prices. A forward simulation shows how a strategy behaves from now on."
+intro = "Virtual money at live prices. A forward simulation shows how a strategy behaves from now on. Running several variants of one strategy at once, each changing one thing against an unchanged control, shows which change made the difference."
 
 [[section]]
 id = "sim-backtest"

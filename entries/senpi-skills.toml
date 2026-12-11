@@ -1,7 +1,7 @@
 name = "senpi-skills"
 url = "https://github.com/Senpi-ai/senpi-skills"
 section = "skills"
-description = "Open-source agent skills and strategy templates for Hyperliquid perps; simulations and live trading run on Senpi's hosted runtime and need a Senpi account."
+description = "Open-source agent skills and strategy templates for Hyperliquid perps, each a Python module that returns signals to Senpi's runtime; an agent can adapt one and simulate it and its variants on HyperSim before it trades, which needs a Senpi account."
 interface = ["skill"]
 license = "MIT"
 needs = "account"

@@ -1,0 +1,15 @@
+name = "HyperSim"
+url = "https://senpi.ai/hypersim"
+section = "sim-forward"
+description = "Senpi's simulated Hyperliquid exchange for strategies written as code: a Python strategy, new or adapted from Senpi's open-source templates, runs with its variants side by side on a virtual balance against Hyperliquid's live order book and funding; reached through the Senpi plugin or a Senpi agent, needs a Senpi sign-in and runs on Senpi credits."
+interface = ["mcp-remote", "app"]
+license = "closed"
+needs = "account"
+funds = "none"
+simulate = ["forward"]
+live = "no"
+pay = ["free-tier"]
+source = "https://senpi.ai/resources/learn/how-hypersim-works"
+verified = 2026-12-11
+check = "read"
+by_maintainer = true

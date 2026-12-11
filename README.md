@@ -7,7 +7,7 @@ A curated list of what an AI agent can use to research, simulate and trade on Hy
 
 **For agents:** the same list is available as JSON, with every tag explained in the file: [entries.json](https://raw.githubusercontent.com/awesome-hyperliquid-agents/awesome-hyperliquid-agents/main/entries.json).
 
-Last reviewed: 2026-12-08. 105 entries. The list is reviewed weekly.
+Last reviewed: 2026-12-08. 106 entries. The list is reviewed weekly.
 
 ## Contents
 
@@ -145,7 +145,7 @@ Apps, connectors, plugins and skills you add to an AI assistant such as ChatGPT,
 - <a id="entry-senpi-agent-connector"></a>[Senpi agent connector](https://senpi.ai/connectors) - Connects an AI assistant to your own Senpi agent, which researches Hyperliquid, writes and simulates strategies and trades them, asking you to approve each trade or strategy first unless you turn asking off for that tool in the Senpi app; each strategy trades from its own wallet. It needs a Senpi account; chats with the agent and simulations use Senpi credits, and trades carry no Senpi trade fee on a paid plan or while the account has credits.<br>
   `closed` · `needs: account` · `funds: delegated` · `simulate: forward` · `live: approval` · `pay: free-tier, trade-fee` · `maintainer's own`<br>
   works in ChatGPT, Claude, Grok, Hermes Agent, Muse
-- <a id="entry-senpi-ai-quant"></a>[Senpi — AI Quant](https://github.com/Senpi-ai/senpi-plugin) - Senpi's plugin for AI assistants: what is moving on Hyperliquid and why, ranked signals, smart-money positioning and trader research, plus strategy simulations on HyperSim; nothing in it trades real money, and it needs a Senpi sign-in.<br>
+- <a id="entry-senpi-ai-quant"></a>[Senpi — AI Quant](https://github.com/Senpi-ai/senpi-plugin) - Senpi's plugin for AI assistants: what is moving on Hyperliquid and why, ranked signals, smart-money positioning and trader research, plus a skill that writes a strategy as code with variants that each change one thing and runs them as simulations on HyperSim; nothing in it trades real money, and it needs a Senpi sign-in.<br>
   `Apache-2.0` · `needs: account` · `funds: none` · `simulate: forward` · `live: no` · `pay: free-tier` · `maintainer's own`<br>
   works in ChatGPT, Claude, Claude Code, Codex, Cursor, Grok, Hermes Agent, Muse · approved in [ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6abeaaaa2e6c8191bc8ec610c0e7a629), [Hermes Agent](https://hermesagent.com/marketplace/senpi)
 - <a id="entry-sperax-trading-desk"></a>[Sperax Trading Desk](https://github.com/Sperax/chatgpt-plugin) - Read-only ChatGPT app with funding, open interest and long-short data from OKX and Hyperliquid, position sizing and daily-candle backtests; no sign-in.<br>
@@ -217,7 +217,7 @@ Risk limits, approvals and pre-trade checks for agents.
   `MIT` · `needs: nothing` · `funds: none` · `live: no` · `pay: free`
 - <a id="entry-hypergrok-trading-desk"></a>[HyperGrok Trading Desk](https://github.com/galleonlabs/hypergrok-trading-desk) - Agent roles and skills for Grok Bot, Claude Code, Cursor, Codex and Gemini CLI that research Hyperliquid on public data with no keys; trading needs your own trade-only API wallet and approval of each trade.<br>
   `MIT` · `needs: wallet-key` · `funds: delegated` · `simulate: backtest, testnet` · `live: approval` · `pay: free` · code read at [32e206c](https://github.com/galleonlabs/hypergrok-trading-desk/tree/32e206c95ca24fb13f3e7b95d83189e1bb1a13f2)
-- <a id="entry-senpi-skills"></a>[senpi-skills](https://github.com/Senpi-ai/senpi-skills) - Open-source agent skills and strategy templates for Hyperliquid perps; simulations and live trading run on Senpi's hosted runtime and need a Senpi account.<br>
+- <a id="entry-senpi-skills"></a>[senpi-skills](https://github.com/Senpi-ai/senpi-skills) - Open-source agent skills and strategy templates for Hyperliquid perps, each a Python module that returns signals to Senpi's runtime; an agent can adapt one and simulate it and its variants on HyperSim before it trades, which needs a Senpi account.<br>
   `MIT` · `needs: account` · `funds: delegated` · `simulate: forward` · `live: auto` · `pay: free-tier, trade-fee` · `maintainer's own` · code read at [d8c0e63](https://github.com/Senpi-ai/senpi-skills/tree/d8c0e6350d5ca3c68d5fe0220f26fe3af1c0f5c2)
 - <a id="entry-superior-skills"></a>[Superior Skills](https://github.com/Superior-Trade/superior-skills) - Agent skills for Superior Trade's hosted API: author strategies, backtest, paper trade and deploy them on Hyperliquid from OpenClaw and other skill-capable agents. Needs a Superior Trade API key and a wallet managed by Superior Trade.<br>
   `MIT` · `needs: api-key` · `funds: delegated` · `simulate: backtest, forward` · `live: approval` · `pay: free-tier, trade-fee` · code read at [9d41db5](https://github.com/Superior-Trade/superior-skills/tree/9d41db54b231f77e35610a73230eaeffcb456215)
@@ -230,10 +230,12 @@ Ways to test a strategy without real money. A forward simulation trades virtual 
 
 ### Forward simulation
 
-Virtual money at live prices. A forward simulation shows how a strategy behaves from now on.
+Virtual money at live prices. A forward simulation shows how a strategy behaves from now on. Running several variants of one strategy at once, each changing one thing against an unchanged control, shows which change made the difference.
 
 - <a id="entry-hypaper"></a>[HyPaper](https://github.com/GigabrainGG/HyPaper) - Self-hosted paper trading backend that mirrors Hyperliquid's info, exchange and WebSocket APIs, so a bot can test against it by changing its base URL, with no signing.<br>
   `MIT` · `needs: nothing` · `funds: none` · `simulate: forward` · `live: no` · `pay: free`
+- <a id="entry-hypersim"></a>[HyperSim](https://senpi.ai/hypersim) - Senpi's simulated Hyperliquid exchange for strategies written as code: a Python strategy, new or adapted from Senpi's open-source templates, runs with its variants side by side on a virtual balance against Hyperliquid's live order book and funding; reached through the Senpi plugin or a Senpi agent, needs a Senpi sign-in and runs on Senpi credits.<br>
+  `closed` · `needs: account` · `funds: none` · `simulate: forward` · `live: no` · `pay: free-tier` · `maintainer's own`
 - <a id="entry-slick-sim"></a>[slick-sim](https://github.com/SlickQuant/slick-sim) - C++ exchange simulator that mirrors live Hyperliquid (and Coinbase, CME, ICE) market data into a local matching engine and serves the venue's own order-entry API on local ports, so a bot can paper trade unchanged.<br>
   `MIT` · `needs: nothing` · `funds: none` · `simulate: forward` · `live: no` · `pay: free`
 
