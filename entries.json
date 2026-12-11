@@ -416,9 +416,10 @@
       "name": "Senpi",
       "url": "https://senpi.ai",
       "section": "agents",
-      "description": "Non-custodial AI quant for Hyperliquid that researches markets, codes your strategy, simulates it on HyperSim and runs it live around the clock, each strategy on its own wallet; needs a Senpi account, and trades carry no Senpi trade fee on a paid plan or while the account has credits.",
+      "description": "Non-custodial AI quant for Hyperliquid that researches markets, codes your strategy, simulates it on HyperSim and runs it live around the clock, each strategy on its own wallet. Its connector lets ChatGPT, Claude, Grok, Hermes Agent or Muse drive your Senpi agent, which asks you to approve each trade unless you turn asking off. Needs a Senpi account; trades carry no Senpi trade fee on a paid plan or while the account has credits.",
       "interface": [
-        "app"
+        "app",
+        "mcp-remote"
       ],
       "license": "closed",
       "needs": "account",
@@ -434,10 +435,18 @@
       "source": "https://senpi.ai",
       "check": "read",
       "reviewed_commit": null,
-      "works_in": [],
+      "works_in": [
+        "ChatGPT",
+        "Claude",
+        "Grok",
+        "Hermes Agent",
+        "Muse"
+      ],
       "listed_in": [],
-      "also_in": [],
-      "verified": "2026-12-08",
+      "also_in": [
+        "ai-assistant"
+      ],
+      "verified": "2026-12-11",
       "by_maintainer": true
     },
     {
@@ -898,40 +907,6 @@
       "also_in": [],
       "verified": "2026-12-09",
       "by_maintainer": false
-    },
-    {
-      "name": "Senpi agent connector",
-      "url": "https://senpi.ai/connectors",
-      "section": "ai-assistant",
-      "description": "Connects an AI assistant to your own Senpi agent, which researches Hyperliquid, writes and simulates strategies and trades them, asking you to approve each trade or strategy first unless you turn asking off for that tool in the Senpi app; each strategy trades from its own wallet. It needs a Senpi account; chats with the agent and simulations use Senpi credits, and trades carry no Senpi trade fee on a paid plan or while the account has credits.",
-      "interface": [
-        "mcp-remote"
-      ],
-      "license": "closed",
-      "needs": "account",
-      "funds": "delegated",
-      "simulate": [
-        "forward"
-      ],
-      "live": "approval",
-      "pay": [
-        "free-tier",
-        "trade-fee"
-      ],
-      "source": "https://senpi.ai/connectors",
-      "check": "read",
-      "reviewed_commit": null,
-      "works_in": [
-        "ChatGPT",
-        "Claude",
-        "Grok",
-        "Hermes Agent",
-        "Muse"
-      ],
-      "listed_in": [],
-      "also_in": [],
-      "verified": "2026-12-09",
-      "by_maintainer": true
     },
     {
       "name": "Senpi — AI Quant",

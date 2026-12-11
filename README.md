@@ -7,7 +7,7 @@ A curated list of what an AI agent can use to research, simulate and trade on Hy
 
 **For agents:** the same list is available as JSON, with every tag explained in the file: [entries.json](https://raw.githubusercontent.com/awesome-hyperliquid-agents/awesome-hyperliquid-agents/main/entries.json).
 
-Last reviewed: 2026-12-08. 106 entries. The list is reviewed weekly.
+Last reviewed: 2026-12-08. 105 entries. The list is reviewed weekly.
 
 ## Contents
 
@@ -93,8 +93,9 @@ Ready-made agents that research or trade Hyperliquid, hosted or self-hosted. Con
 
 - <a id="entry-nofx"></a>[NOFX](https://github.com/NoFxAiOS/nofx) - Self-hosted AI trading system for Hyperliquid, Binance, OKX and Bitget that drafts trade plans for you to approve, or runs a strategy continuously in Autopilot mode; model calls are paid from a wallet you fund.<br>
   `AGPL-3.0` · `needs: wallet-key` · `funds: you` · `live: auto` · `pay: free, trade-fee` · code read at [65e9037](https://github.com/NoFxAiOS/nofx/tree/65e9037b452707c216d9746ea2c942fd1843badc)
-- <a id="entry-senpi"></a>[Senpi](https://senpi.ai) - Non-custodial AI quant for Hyperliquid that researches markets, codes your strategy, simulates it on HyperSim and runs it live around the clock, each strategy on its own wallet; needs a Senpi account, and trades carry no Senpi trade fee on a paid plan or while the account has credits.<br>
-  `closed` · `needs: account` · `funds: delegated` · `simulate: forward` · `live: auto` · `pay: free-tier, trade-fee` · `maintainer's own`
+- <a id="entry-senpi"></a>[Senpi](https://senpi.ai) - Non-custodial AI quant for Hyperliquid that researches markets, codes your strategy, simulates it on HyperSim and runs it live around the clock, each strategy on its own wallet. Its connector lets ChatGPT, Claude, Grok, Hermes Agent or Muse drive your Senpi agent, which asks you to approve each trade unless you turn asking off. Needs a Senpi account; trades carry no Senpi trade fee on a paid plan or while the account has credits.<br>
+  `closed` · `needs: account` · `funds: delegated` · `simulate: forward` · `live: auto` · `pay: free-tier, trade-fee` · `maintainer's own`<br>
+  works in ChatGPT, Claude, Grok, Hermes Agent, Muse
 - <a id="entry-superior-trade-terminal"></a>[Superior Trade Terminal](https://github.com/Superior-Trade/trading-terminal) - Self-hosted AI trading terminal for Hyperliquid: sketch a path on the chart and get a setup with entry, stop and target plus a generated Freqtrade strategy that runs on Superior Trade's service; needs a Superior Trade API key. Its agent skills are listed separately as Superior Skills.<br>
   `Apache-2.0` · `needs: api-key` · `funds: delegated` · `simulate: backtest, testnet` · `live: approval` · `pay: free-tier, trade-fee` · code read at [f0a2081](https://github.com/Superior-Trade/trading-terminal/tree/f0a2081c51f509e761e4176323ff2bf20c3f9961)
 - <a id="entry-valuecell"></a>[ValueCell](https://github.com/ValueCell-ai/valuecell) - Self-hosted multi-agent finance app with research, news and strategy agents; the strategy agent can trade Hyperliquid perps through your own API wallet. Desktop builds and a local web UI and API.<br>
@@ -142,9 +143,6 @@ Apps, connectors, plugins and skills you add to an AI assistant such as ChatGPT,
 - <a id="entry-openalgo-charts"></a>[OpenAlgo Charts](https://github.com/godaliens/hermes-plugin-openalgo-charts) - Hermes Desktop page that draws candle charts for Hyperliquid mainnet and testnet from the public API, alongside Binance and Aster; it places no trades.<br>
   `none` · `needs: nothing` · `funds: none` · `live: no` · `pay: free`<br>
   works in Hermes Agent · approved in [Hermes Agent](https://hermesagent.com/marketplace/openalgo-charts)
-- <a id="entry-senpi-agent-connector"></a>[Senpi agent connector](https://senpi.ai/connectors) - Connects an AI assistant to your own Senpi agent, which researches Hyperliquid, writes and simulates strategies and trades them, asking you to approve each trade or strategy first unless you turn asking off for that tool in the Senpi app; each strategy trades from its own wallet. It needs a Senpi account; chats with the agent and simulations use Senpi credits, and trades carry no Senpi trade fee on a paid plan or while the account has credits.<br>
-  `closed` · `needs: account` · `funds: delegated` · `simulate: forward` · `live: approval` · `pay: free-tier, trade-fee` · `maintainer's own`<br>
-  works in ChatGPT, Claude, Grok, Hermes Agent, Muse
 - <a id="entry-senpi-ai-quant"></a>[Senpi — AI Quant](https://github.com/Senpi-ai/senpi-plugin) - Senpi's plugin for AI assistants: what is moving on Hyperliquid and why, ranked signals, smart-money positioning and trader research, plus a skill that writes a strategy as code with variants that each change one thing and runs them as simulations on HyperSim; nothing in it trades real money, and it needs a Senpi sign-in.<br>
   `Apache-2.0` · `needs: account` · `funds: none` · `simulate: forward` · `live: no` · `pay: free-tier` · `maintainer's own`<br>
   works in ChatGPT, Claude, Claude Code, Codex, Cursor, Grok, Hermes Agent, Muse · approved in [ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6abeaaaa2e6c8191bc8ec610c0e7a629), [Hermes Agent](https://hermesagent.com/marketplace/senpi)
@@ -161,7 +159,7 @@ Apps, connectors, plugins and skills you add to an AI assistant such as ChatGPT,
   `closed` · `needs: account` · `funds: none` · `simulate: backtest` · `live: no` · `pay: free-tier`<br>
   works in ChatGPT, Claude, Cursor, Gemini, Grok · approved in [ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6a8175e3469081918210ab85e581d827)
 
-Also useful here: [Allium](#entry-allium), listed under Market data; [Coinversa Pulse](#entry-coinversa-pulse), listed under Market data; [Nansen](#entry-nansen), listed under Market data; [0xArchive](#entry-0xarchive), listed under Data an agent can read; [Aperiodic](#entry-aperiodic), listed under Data an agent can read; [Bitquery](#entry-bitquery), listed under Data an agent can read; [Vike Data API](#entry-vike-data-api), listed under Data an agent can read; [Dwellir](#entry-dwellir), listed under RPC and data endpoints.
+Also useful here: [Senpi](#entry-senpi), listed under Agents; [Allium](#entry-allium), listed under Market data; [Coinversa Pulse](#entry-coinversa-pulse), listed under Market data; [Nansen](#entry-nansen), listed under Market data; [0xArchive](#entry-0xarchive), listed under Data an agent can read; [Aperiodic](#entry-aperiodic), listed under Data an agent can read; [Bitquery](#entry-bitquery), listed under Data an agent can read; [Vike Data API](#entry-vike-data-api), listed under Data an agent can read; [Dwellir](#entry-dwellir), listed under RPC and data endpoints.
 
 ## MCP servers
 
