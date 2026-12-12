@@ -1,0 +1,14 @@
+name = "Fera Terra"
+url = "https://feraterra.app"
+section = "mcp-data"
+description = "Hosted MCP server and REST API for auditing public Hyperliquid wallet fills, ranking copyable traders under L2 book-walk slippage and reaction lag, and scanning perp funding-carry dislocations without any key or wallet connection; higher limits and unmasked top ranks use a paid plan or x402."
+interface = ["mcp-remote", "api"]
+license = "closed"
+needs = "nothing"
+funds = "none"
+simulate = ["forward", "backtest"]
+live = "no"
+pay = ["free-tier"]
+source = "https://feraterra.app/docs"
+verified = 2026-12-12
+check = "ran"
