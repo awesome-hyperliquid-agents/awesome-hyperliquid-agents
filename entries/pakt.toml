@@ -1,0 +1,14 @@
+name = "Pakt"
+url = "https://usepakt.ai"
+section = "mcp-guardrails"
+description = "Verifiable guardrails for AI agents trading Hyperliquid perps. Your agent proposes orders over MCP without holding the API wallet key. The wallet signs only after a TEE verifies a ZK proof that the order meets your limits on markets, trade size and post-trade account leverage. Requires a Pakt account and Hyperliquid agent approval."
+interface = ["mcp-remote", "api", "app"]
+license = "closed"
+needs = "account"
+funds = "delegated"
+simulate = []
+live = "auto"
+pay = ["free"]
+source = "https://usepakt.ai/learn/hyperliquid-ai-trading-agent"
+verified = 2026-12-14
+check = "read"
