@@ -1,0 +1,14 @@
+name = "PerpMeter"
+url = "https://perpmeter.com"
+section = "data"
+description = "Free JSON feeds of profitable Hyperliquid trader positioning on SOL and BTC, split by cohort; no key or account needed."
+interface = ["api", "file"]
+license = "closed"
+needs = "nothing"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["free"]
+source = "https://perpmeter.com"
+verified = 2026-12-15
+check = "ran"
