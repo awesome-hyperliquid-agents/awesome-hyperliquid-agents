@@ -1,0 +1,14 @@
+name = "Orus"
+url = "https://docs.getfarao.com"
+section = "mcp-trading"
+description = "Hosted MCP server for Farao accounts on Hyperliquid: read balances, positions, fills, market data, indicators and research, and place orders on crypto, stock, commodity, index and FX perps with per-trade approval or signed autonomous limits. Needs a Farao account."
+interface = ["mcp-remote"]
+license = "closed"
+needs = "account"
+funds = "delegated"
+simulate = []
+live = "auto"
+pay = ["free", "trade-fee"]
+source = "https://docs.getfarao.com"
+verified = 2026-12-16
+check = "read"
