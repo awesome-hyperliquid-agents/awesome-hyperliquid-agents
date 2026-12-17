@@ -1,0 +1,15 @@
+name = "Hyperliquid Perps Research MCP"
+url = "https://github.com/siopenany/just-mcps/tree/main/packages/hyperliquid-perps-research-mcp"
+section = "mcp-data"
+description = "Local MCP server that reads Hyperliquid perpetual-market metadata, candles and historical funding rates. Data tools need an OpenAny API key and are billed per call; utility tools work without a key."
+interface = ["mcp-local"]
+license = "Apache-2.0"
+needs = "api-key"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["paid"]
+source = "https://github.com/siopenany/just-mcps/tree/main/packages/hyperliquid-perps-research-mcp#readme"
+repo = "siopenany/just-mcps"
+verified = 2026-12-17
+check = "read"
