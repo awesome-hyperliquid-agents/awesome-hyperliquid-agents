@@ -1,0 +1,15 @@
+name = "PNL trader kit"
+url = "https://github.com/0motionguy/pnl-trader-kit"
+section = "mcp-data"
+description = "Hosted read-only MCP server for ranked Hyperliquid perps traders and each closed day's perps volume, open interest and active traders, alongside Solana memecoin trader and token data. Public tier without a key; more calls need a free PNL key."
+interface = ["mcp-remote", "api", "skill"]
+license = "closed"
+needs = "nothing"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["free-tier"]
+source = "https://github.com/0motionguy/pnl-trader-kit#readme"
+repo = "0motionguy/pnl-trader-kit"
+verified = 2026-12-17
+check = "ran"
