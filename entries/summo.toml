@@ -1,0 +1,15 @@
+name = "Summo"
+url = "https://summo.cash"
+section = "ai-assistant"
+description = "Self-custodial wallet app whose MCP server lets ChatGPT, Claude, Codex, Hermes Agent or OpenClaw read your account and request Hyperliquid perp trades, deposits, sends and swaps, which your phone approves by tap or automatically within a budget you set; it needs a Summo account."
+interface = ["mcp-remote", "app", "skill", "api"]
+license = "closed"
+needs = "account"
+funds = "you"
+simulate = []
+live = "auto"
+pay = ["free", "trade-fee", "referral"]
+source = "https://summo.cash"
+verified = 2026-12-15
+check = "ran"
+works_in = ["ChatGPT", "Claude", "Claude Code", "Codex", "Hermes Agent", "OpenClaw"]
