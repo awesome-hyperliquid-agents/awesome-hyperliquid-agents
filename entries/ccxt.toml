@@ -11,7 +11,7 @@ live = "auto"
 pay = ["free", "trade-fee", "referral"]
 source = "https://docs.ccxt.com/#/exchanges/hyperliquid"
 repo = "ccxt/ccxt"
-reviewed_commit = "a3b351fc84702147e79d27444c484de9ea382e3e"
+reviewed_commit = "7b05b5a7a4e2071a612d711d8ee785300cc98921"
 key_paths = [
   "postinstall.js",
   "python/ccxt/async_support/hyperliquid.py",
@@ -23,5 +23,5 @@ key_paths = [
   "ts/src/prediction/hyperliquid.ts",
   "ts/src/pro/hyperliquid.ts",
 ]
-verified = 2026-12-08
+verified = 2026-12-11
 check = "read"
