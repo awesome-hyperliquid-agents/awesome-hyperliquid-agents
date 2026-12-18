@@ -1,0 +1,14 @@
+name = "Flippy"
+url = "https://flipsuite.xyz"
+section = "agents"
+description = "Chat wallet and trading agent for Discord that trades Hyperliquid perps and spot from a server or a DM. It opens, adjusts and closes positions with leverage, take profits and stop losses, places limit orders, and shows each order for you to confirm first unless you turn that off. It trades from your Flipwallet, a Privy server wallet whose key you can export, or, for perps, from your own Hyperliquid account through an API wallet that cannot withdraw. Needs a Discord account; trading in chat uses monthly credits, with more on a paid plan, and orders carry a Flipsuite builder fee."
+interface = ["app"]
+license = "closed"
+needs = "account"
+funds = "custodial"
+simulate = []
+live = "approval"
+pay = ["free-tier", "trade-fee", "referral"]
+source = "https://flipsuite.xyz/guides/hyperliquid-discord-bot"
+verified = 2026-12-13
+check = "read"
