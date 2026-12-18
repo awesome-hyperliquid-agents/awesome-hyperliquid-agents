@@ -1,0 +1,15 @@
+name = "hip3-oracle-guard"
+url = "https://github.com/imokokok/hip3-oracle-guard"
+section = "data"
+description = "Read-only monitor of HIP-3 deployer oracles: every 30 minutes it grades each market's oracle price for deviation from the mark, weighted by open interest, and publishes the alerts and a permanent incident history as JSONL and RSS an agent can read before trading those markets. Includes a TypeScript guard library that also checks feed staleness; no key or account."
+interface = ["file", "sdk"]
+license = "MIT"
+needs = "nothing"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["free"]
+source = "https://github.com/imokokok/hip3-oracle-guard#readme"
+repo = "imokokok/hip3-oracle-guard"
+verified = 2026-12-15
+check = "read"
