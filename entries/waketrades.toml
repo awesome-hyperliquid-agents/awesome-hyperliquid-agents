@@ -1,0 +1,14 @@
+name = "WakeTrades"
+url = "https://waketrades.com"
+section = "mcp-trading"
+description = "Hosted MCP server and JSON API that copy the Hyperliquid traders you choose onto your own Hyperliquid or Lighter account. Needs a wallet sign-in and an API wallet you approve, which can trade but not withdraw."
+interface = ["mcp-remote", "api", "skill"]
+license = "closed"
+needs = "account"
+funds = "delegated"
+simulate = ["backtest"]
+live = "auto"
+pay = ["free-tier"]
+source = "https://waketrades.com/docs/api/mcp"
+verified = 2026-12-18
+check = "ran"
