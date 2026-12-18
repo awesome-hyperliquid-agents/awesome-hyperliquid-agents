@@ -1,0 +1,16 @@
+name = "Hummingbot API"
+url = "https://github.com/hummingbot/hummingbot-api"
+section = "mcp-trading"
+description = "Self-hosted REST API and local MCP server that runs Hummingbot bots, places orders, manages accounts and exchange credentials, and runs backtests across 50+ exchanges, including Hyperliquid spot and perpetuals; exchange keys are stored encrypted on your own machine."
+interface = ["api", "mcp-local"]
+license = "MIT"
+needs = "wallet-key"
+funds = "you"
+simulate = ["backtest"]
+live = "auto"
+pay = ["free"]
+source = "https://hummingbot.org/hummingbot-api/"
+repo = "hummingbot/hummingbot-api"
+reviewed_commit = "0894adb0058632babcbc48762778811b1028ffd6"
+verified = 2026-12-18
+check = "read"
