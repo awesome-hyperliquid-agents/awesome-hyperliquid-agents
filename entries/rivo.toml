@@ -1,0 +1,15 @@
+name = "Rivo"
+url = "https://github.com/rivo-markets/prediction-market-mcp"
+section = "mcp-data"
+description = "Prediction market data platform by MCP and REST API, including Hyperliquid HIP-4: every trade, wallet records, market odds, backtests and paper bots. A few preview tools work without a key; the rest need a paid Rivo account. This server does not place real trades."
+interface = ["mcp-remote", "api"]
+license = "closed"
+needs = "nothing"
+funds = "none"
+simulate = ["forward", "backtest"]
+live = "no"
+pay = ["free-tier"]
+source = "https://rivo.markets/prediction-market-mcp"
+repo = "rivo-markets/prediction-market-mcp"
+verified = 2026-12-18
+check = "read"
