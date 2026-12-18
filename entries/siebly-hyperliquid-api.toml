@@ -1,0 +1,16 @@
+name = "Siebly Hyperliquid API"
+url = "https://github.com/sieblyio/hyperliquid-api"
+section = "sdk-typescript"
+description = "TypeScript SDK for the Hyperliquid REST and WebSocket APIs in Node.js and browsers, with API wallet signing, asset lookup by name, HIP-3 markets and TWAP orders; signed actions need your own wallet or API wallet private key."
+interface = ["sdk"]
+license = "MIT"
+needs = "wallet-key"
+funds = "you"
+simulate = ["testnet"]
+live = "auto"
+pay = ["free", "trade-fee", "referral"]
+source = "https://github.com/sieblyio/hyperliquid-api#readme"
+repo = "sieblyio/hyperliquid-api"
+reviewed_commit = "ebe59e0dc506d35524062748af22a8c9d2a7467b"
+verified = 2026-12-18
+check = "read"
