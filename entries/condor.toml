@@ -1,0 +1,16 @@
+name = "Condor"
+url = "https://github.com/hummingbot/condor"
+section = "agents"
+description = "Self-hosted harness for AI trading agents, run from Telegram or a web dashboard, that trades and manages Hummingbot bots through Hummingbot API, with local MCP servers for AI clients; trades Hyperliquid spot and perpetuals, including HIP-3 markets, through a trade-only agent wallet, and its Hyperliquid connect flow asks the user to approve a 1 bps builder fee."
+interface = ["app", "mcp-local"]
+license = "MIT"
+needs = "wallet-key"
+funds = "you"
+simulate = ["backtest"]
+live = "auto"
+pay = ["free", "trade-fee"]
+source = "https://condor.hummingbot.org/introduction"
+repo = "hummingbot/condor"
+reviewed_commit = "2d8f563667eaa1dcadc7ed7848a29a10d095df54"
+verified = 2026-12-18
+check = "read"
