@@ -1,0 +1,16 @@
+name = "Hummingbot Skills"
+url = "https://github.com/hummingbot/skills"
+section = "skills"
+description = "Agent skills that deploy Hummingbot API, its MCP server and Condor, and drive Hummingbot through the API: connect exchanges, check balances, place and cancel orders, run bots, and scan for arbitrage, for Claude Code, Cursor and other skill-capable agents; the connector skill lists Hyperliquid perpetuals."
+interface = ["skill"]
+license = "Apache-2.0"
+needs = "wallet-key"
+funds = "you"
+simulate = []
+live = "auto"
+pay = ["free"]
+source = "https://github.com/hummingbot/skills/blob/main/skills/connectors-available/SKILL.md"
+repo = "hummingbot/skills"
+reviewed_commit = "01f776e7e2534e1862d163296d7f4fd4988a377b"
+verified = 2026-12-18
+check = "read"
