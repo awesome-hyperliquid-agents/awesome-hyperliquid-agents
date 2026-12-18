@@ -1,0 +1,14 @@
+name = "Bitpont Perpetual Markets"
+url = "https://www.bitpont.com/developers/api-reference/#operation-perpetual-markets"
+section = "data"
+description = "One keyless request returns first-page data from three venues. Hyperliquid main DEX rows include mark price, funding and open interest. GMX rows split long and short interest. Ostium rows include leverage limits and minimum notional."
+interface = ["api"]
+license = "closed"
+needs = "nothing"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["free-tier"]
+source = "https://www.bitpont.com/developers/markets/"
+verified = 2026-12-18
+check = "ran"
