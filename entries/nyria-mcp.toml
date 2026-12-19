@@ -1,0 +1,15 @@
+name = "Nyria MCP"
+url = "https://github.com/Nyria-LLC/nyria-mcp"
+section = "mcp-trading"
+description = "Hosted MCP server where an agent sends trade alerts to a Nyria strategy and a Nyria bot places each as a Hyperliquid perpetuals order; needs a Nyria account and your own API wallet."
+interface = ["mcp-remote"]
+license = "closed"
+needs = "account"
+funds = "delegated"
+simulate = ["forward", "testnet"]
+live = "auto"
+pay = ["free-tier"]
+source = "https://nyria.io/integrations/hyperliquid"
+repo = "Nyria-LLC/nyria-mcp"
+verified = 2026-12-18
+check = "read"
