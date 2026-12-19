@@ -1,0 +1,15 @@
+name = "QuantEdge Perp Funding & Basis Radar"
+url = "https://github.com/Tomsabay/crypto-perp-funding-arb-radar"
+section = "mcp-data"
+description = "Zero-dependency Python CLI, live SSR terminal, and remote Streamable-HTTP MCP / x402 API ranking 235+ Hyperliquid perpetuals and Deribit benchmarks by annualized funding APR, mark-vs-oracle basis, and open interest."
+interface = ["mcp-remote", "cli", "api"]
+license = "MIT"
+needs = "nothing"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["free-tier"]
+source = "https://github.com/Tomsabay/crypto-perp-funding-arb-radar"
+repo = "Tomsabay/crypto-perp-funding-arb-radar"
+verified = 2026-12-19
+check = "read"
