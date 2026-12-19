@@ -1,0 +1,12 @@
+name = "poly-edge"
+url = "https://github.com/bgdnkor/poly-edge"
+section = "mcp-data"
+description = "Zero-dependency Python CLI, stdio MCP server, and live web dashboard for scanning Hyperliquid perpetual funding-rate arbitrage (annualized APR, OI, volume) plus Polymarket CLOB execution depth."
+interface = ["mcp-local", "cli", "skill"]
+license = "MIT"
+needs = "nothing"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["free"]
+source = "https://github.com/bgdnkor/poly-edge"
