@@ -215,6 +215,8 @@ Risk limits, approvals and pre-trade checks for agents.
 
 **Start here** (free to try, no key, no account, never touches funds): [Galleon crypto-defi-skills](#entry-galleon-crypto-defi-skills).
 
+- <a id="entry-quantedge-tax-2026"></a>[QuantEdge 2026 Tax & PnL Exporter](https://bgdnkor.github.io/local-tools/tax-2026.html) - Browser-side & CLI exporter for Hyperliquid and Polymarket (`userFillsByTime` pagination past the 2k/10k cap + hourly `userFunding` -> Form 8949 & Koinly CSV), also available via [@Mageckindel_bot](https://t.me/Mageckindel_bot?start=tax).<br>
+  `MIT` · `needs: address` · `funds: none` · `live: no` · `pay: free`
 - <a id="entry-galleon-crypto-defi-skills"></a>[Galleon crypto-defi-skills](https://github.com/galleonlabs/crypto-defi-skills) - Installable read-only DeFi skill packs, including a Hyperliquid pack for wallet cost audits, spot, perps, HIP-3, account modes and unsigned trade plans; for Claude Code, Codex, Cursor, Gemini CLI, Hermes and OpenClaw.<br>
   `MIT` · `needs: nothing` · `funds: none` · `live: no` · `pay: free`
 - <a id="entry-hypergrok-trading-desk"></a>[HyperGrok Trading Desk](https://github.com/galleonlabs/hypergrok-trading-desk) - Agent roles and skills for Grok Bot, Claude Code, Cursor, Codex and Gemini CLI that research Hyperliquid on public data with no keys; trading needs your own trade-only API wallet and approval of each trade.<br>
