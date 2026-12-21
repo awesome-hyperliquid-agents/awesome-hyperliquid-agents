@@ -1,0 +1,15 @@
+name = "PolyHype Tax Checker"
+url = "https://github.com/jimmyhype/polyhype-tax-checker"
+section = "cli"
+description = "Offline Node.js CLI for Hyperliquid and Polymarket tax diagnostics, un-netted daily or monthly gross funding rollups, and Koinly tier savings estimates."
+interface = ["cli"]
+license = "MIT"
+needs = "nothing"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["free"]
+source = "https://github.com/jimmyhype/polyhype-tax-checker#readme"
+repo = "jimmyhype/polyhype-tax-checker"
+verified = 2026-12-21
+check = "ran"
