@@ -1,7 +1,7 @@
 name = "PolyHype Tax Checker"
 url = "https://github.com/jimmyhype/polyhype-tax-checker"
 section = "cli"
-description = "Offline Node.js CLI for Hyperliquid and Polymarket tax diagnostics, un-netted daily or monthly gross funding rollups, and Koinly tier savings estimates."
+description = "Node.js CLI for Hyperliquid and Polymarket tax diagnostics, un-netted daily or monthly gross funding rollups, and Koinly tier savings estimates; full multi-format export is a paid web app."
 interface = ["cli"]
 license = "MIT"
 needs = "nothing"
