@@ -49,7 +49,8 @@ FIELDS = {
             "none": "It never touches a trading account.",
             "you": "The key stays on your own machine.",
             "delegated": "It trades for you and can send funds only to wallets you own, never to anyone else.",
-            "custodial": "The service holds your funds, or can send them to an address that is not yours.",
+            "agent-pays": "An agent can pay addresses that are not yours, within limits you set, from a wallet the service never holds.",
+            "custodial": "The service holds your funds, or can send them on its own to an address that is not yours.",
         },
     },
     "simulate": {
@@ -122,7 +123,7 @@ def link_problem(url):
 
 def takes_key(e):
     """Takes a key or can trade: the entries that get the harder review."""
-    return e["needs"] == "wallet-key" or e["live"] != "no" or e["funds"] in ("delegated", "custodial")
+    return e["needs"] == "wallet-key" or e["live"] != "no" or e["funds"] in ("delegated", "agent-pays", "custodial")
 
 
 def validate(data):
@@ -502,6 +503,7 @@ def selftest():
     key = dict(good["entry"][0], license="MIT", needs="wallet-key", funds="you", live="auto")
     assert validate({**good, "entry": [key]}), "open-code key tool without reviewed_commit must be refused"
     assert not validate({**good, "entry": [dict(key, repo="a/b", reviewed_commit="a" * 40)]}), "with repo and commit it passes"
+    assert validate({**good, "entry": [dict(good["entry"][0], funds="agent-pays")]}), "agent-pays is a key-tier tool: open code without reviewed_commit must be refused"
     assert validate({**good, "entry": [dict(key, repo="a/b", reviewed_commit="abc123")]}), "short commit must be refused"
     ok_read = dict(key, repo="a/b", reviewed_commit="a" * 40)
     assert not validate({**good, "entry": [dict(ok_read, key_paths=["src/sign.py", "src/net/"])]}), "key_paths with a read passes"
