@@ -1,0 +1,15 @@
+name = "Optika"
+url = "https://github.com/alpha25-maker/optika-examples"
+section = "mcp-data"
+description = "Hosted MCP server and REST API with Hyperliquid positioning data: net position and liquidation clusters of the 1,000 largest wallets, hourly taker flow of those wallets against all others. Each metric lists its known gaps. Read-only, pay per call over x402; funding and open interest are free."
+interface = ["mcp-remote", "api"]
+license = "closed"
+needs = "nothing"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["paid"]
+source = "https://optika.markets/"
+repo = "alpha25-maker/optika-examples"
+verified = 2026-12-23
+check = "ran"
