@@ -1,0 +1,15 @@
+name = "Vesper by SypherScore MCP"
+url = "https://github.com/sdsaw3/vesper-sypherscore-mcp"
+section = "mcp-data"
+description = "Read-only MCP server returning live perpetual funding rates across Hyperliquid and 28 other exchanges, realized execution benchmarks, and Hyperliquid HIP-3 x Lighter delta-neutral pair discovery."
+interface = ["mcp-local", "api"]
+license = "MIT"
+needs = "nothing"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["free"]
+source = "https://github.com/sdsaw3/vesper-sypherscore-mcp#readme"
+repo = "sdsaw3/vesper-sypherscore-mcp"
+verified = 2026-12-23
+check = "ran"
