@@ -1,0 +1,15 @@
+name = "tradingview-hyperliquid-webhook"
+url = "https://github.com/pjrpjr/tradingview-hyperliquid-webhook"
+section = "frameworks"
+description = "Self-hosted Cloudflare Worker translating TradingView webhook JSON alerts into Hyperliquid core and HIP-3 orders through a limited API agent wallet, with dynamic asset ID resolution, IP allowlisting, and holiday oracle-freeze guards."
+interface = ["api"]
+license = "MIT"
+needs = "wallet-key"
+funds = "you"
+simulate = ["testnet"]
+live = "auto"
+pay = ["free"]
+source = "https://github.com/pjrpjr/tradingview-hyperliquid-webhook#readme"
+repo = "pjrpjr/tradingview-hyperliquid-webhook"
+verified = 2026-12-23
+check = "read"
