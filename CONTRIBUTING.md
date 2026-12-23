@@ -76,7 +76,7 @@ An entry is accepted when all of these are true:
 
 ## Tools that take a key or can trade
 
-An entry takes a key or can trade when `needs` is `wallet-key`, `live` is not `no`, or `funds` is `delegated` or `custodial`. These entries can cost someone money, so they get a slower and harder review. All of these must hold:
+An entry takes a key or can trade when `needs` is `wallet-key`, `live` is not `no`, or `funds` is `delegated`, `agent-pays` or `custodial`. These entries can cost someone money, so they get a slower and harder review. All of these must hold:
 
 1. **Open code, or it never receives a key.** A closed tool that asks for any private key is not listed.
 2. **Two approvals.** Two maintainers, neither of them the submitter, and one of them has read the code path the key takes.

@@ -7,7 +7,7 @@
 
 My connection to the project (author, team member, user or none), answered by a person even if an agent wrote the entry:
 
-<!-- Only if the tool takes a key or can trade (needs = wallet-key, live is not no, or funds is delegated or custodial). See "Tools that take a key or can trade" in CONTRIBUTING.md. -->
+<!-- Only if the tool takes a key or can trade (needs = wallet-key, live is not no, or funds is delegated, agent-pays or custodial). See "Tools that take a key or can trade" in CONTRIBUTING.md. -->
 
 ### Key and funds checklist
 
