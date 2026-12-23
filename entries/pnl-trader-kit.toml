@@ -1,0 +1,15 @@
+name = "PNL trader kit"
+url = "https://github.com/0motionguy/pnl-trader-kit"
+section = "mcp-data"
+description = "Hosted MCP server that names ranked Hyperliquid perps traders, with their open positions and who is long or short a market, alongside Solana memecoin trader and token data; reads need no key. It also prepares Hyperliquid orders and Solana swaps for your own wallet to sign, with a fee on each trade."
+interface = ["mcp-remote", "api", "skill"]
+license = "closed"
+needs = "nothing"
+funds = "you"
+simulate = []
+live = "auto"
+pay = ["free-tier", "trade-fee"]
+source = "https://pnl.social/agents"
+repo = "0motionguy/pnl-trader-kit"
+verified = 2026-12-23
+check = "ran"
