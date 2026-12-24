@@ -1,7 +1,7 @@
 name = "Summo"
 url = "https://summo.cash"
 section = "ai-assistant"
-description = "Self-custodial wallet app whose MCP server lets ChatGPT, Claude, Codex, Hermes Agent or OpenClaw read your account and request Hyperliquid perp trades, deposits, sends and swaps, which your phone approves by tap or automatically within a budget you set; it needs a Summo account."
+description = "Self-custodial wallet app whose MCP server lets ChatGPT, Claude, Codex, Hermes Agent or OpenClaw read your account and request Hyperliquid perp trades, deposits, sends and swaps, which your phone approves by tap or automatically within a budget you set; it needs a Summo account. Guardian recovery needs both Summo and the guardians you choose; neither can do it alone."
 interface = ["mcp-remote", "app", "skill", "api"]
 license = "closed"
 needs = "account"
