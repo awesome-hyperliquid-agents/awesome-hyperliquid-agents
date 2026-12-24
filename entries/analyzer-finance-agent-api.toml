@@ -1,0 +1,15 @@
+name = "Analyzer Finance Agent API"
+url = "https://github.com/HarryAnalyzer/analyzer-agent-api"
+section = "mcp-data"
+description = "Hosted read-only MCP server and API that compares perp funding, open interest and basis on Hyperliquid with seven other venues; it also backtests rule-based strategies, but only on Binance USDT-M futures candles, not on Hyperliquid data. Pay per call over x402, with free validation and sample tools."
+interface = ["mcp-remote", "mcp-local", "skill", "api", "sdk", "cli"]
+license = "MIT"
+needs = "nothing"
+funds = "none"
+simulate = ["backtest"]
+live = "no"
+pay = ["paid"]
+source = "https://github.com/HarryAnalyzer/analyzer-agent-api#readme"
+repo = "HarryAnalyzer/analyzer-agent-api"
+verified = 2026-12-24
+check = "ran"
