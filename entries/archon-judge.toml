@@ -1,0 +1,15 @@
+name = "archon-judge"
+url = "https://github.com/archonHL/archon"
+section = "sim-backtest"
+description = "Command line that judges a finished backtest: it reads a CSV of daily returns and the number of versions tried, compares the result with Bitcoin, the S&P 500 and cash, and says whether it is more than luck, as text or JSON. It holds the open rules that Archon, a trading bot for Hyperliquid, tests its strategies by; it runs no backtest itself and places no trades."
+interface = ["cli"]
+license = "Apache-2.0"
+needs = "nothing"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["free"]
+source = "https://github.com/archonHL/archon#readme"
+repo = "archonHL/archon"
+verified = 2026-12-25
+check = "ran"
