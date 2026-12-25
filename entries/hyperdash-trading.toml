@@ -1,0 +1,14 @@
+name = "Hyperdash Trading"
+url = "https://hyperdash.com/products/trade/api"
+section = "mcp-trading"
+description = "Hyperliquid trading API that lets AI agents or your own code open and close positions, set take profits and stop losses, and run TWAP, Swarm and Iceberg orders. Needs a Hyperdash account."
+interface = ["mcp-remote", "api"]
+license = "closed"
+needs = "account"
+funds = "delegated"
+simulate = ["forward"]
+live = "auto"
+pay = ["free", "trade-fee"]
+source = "https://docs.hyperdash.com/trading-api/overview"
+verified = 2026-12-24
+check = "read"
