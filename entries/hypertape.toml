@@ -1,0 +1,15 @@
+name = "HyperTape"
+url = "https://github.com/ivanEremeev00/hypertape"
+section = "mcp-data"
+description = "Read-only Hyperliquid MCP server and CLI for perp markets, funding extremes, whale positions, fills, and wallet copyability scoring to separate HFT bots from copyable swing traders. No API key or wallet required."
+interface = ["mcp-remote", "mcp-local", "cli"]
+license = "MIT"
+needs = "nothing"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["free"]
+source = "https://github.com/ivanEremeev00/hypertape#readme"
+repo = "ivanEremeev00/hypertape"
+verified = 2026-12-26
+check = "ran"
