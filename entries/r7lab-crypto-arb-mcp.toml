@@ -1,0 +1,15 @@
+name = "R7lab crypto-arb-mcp"
+url = "https://github.com/R7lab/crypto-arb-mcp"
+section = "mcp-data"
+description = "Open-source MCP server returning cross-venue perpetual funding rates, mark-index basis and cash-and-carry APR spreads across Hyperliquid, Binance, Bybit, OKX and Bitget, plus spot technical indicators, KRW Kimchi spreads and prediction-market spreads. Read-only using public market endpoints with no API key."
+interface = ["mcp-local"]
+license = "MIT"
+needs = "nothing"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["free"]
+source = "https://github.com/R7lab/crypto-arb-mcp#readme"
+repo = "R7lab/crypto-arb-mcp"
+verified = 2026-12-28
+check = "read"
