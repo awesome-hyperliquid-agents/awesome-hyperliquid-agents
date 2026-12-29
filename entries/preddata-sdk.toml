@@ -1,0 +1,15 @@
+name = "preddata-sdk"
+url = "https://github.com/sardaukardsb/preddata-sdk"
+section = "sdk-python"
+description = "Python SDK for replaying Hyperliquid books from Parquet. Most hosted downloads need a paid key."
+interface = ["sdk"]
+license = "MIT"
+needs = "nothing"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["free-tier"]
+source = "https://sardaukar.ai/docs/orderbook-replay/"
+repo = "sardaukardsb/preddata-sdk"
+verified = 2026-12-29
+check = "read"
