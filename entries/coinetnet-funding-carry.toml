@@ -1,0 +1,15 @@
+name = "CoinEtnet Funding & Carry API"
+url = "https://coinetnet.lushha21.workers.dev/arbitrage"
+section = "data"
+description = "Zero-key Cloudflare Workers JSON API and MIT Node.js CLI exposing live 233-market Hyperliquid perpetual funding-rate extremes, carry scanner, and SHA-256 committed 8-hour track record, plus /llms.txt discovery."
+interface = ["api","cli"]
+license = "MIT"
+needs = "nothing"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["free"]
+source = "https://github.com/buibuibui9527/cloudflare-workers-pseo-kv-starter#readme"
+repo = "buibuibui9527/cloudflare-workers-pseo-kv-starter"
+verified = 2026-12-29
+check = "read"
