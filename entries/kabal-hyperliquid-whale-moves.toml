@@ -1,0 +1,15 @@
+name = "Kabal Hyperliquid whale moves"
+url = "https://github.com/edceds/hyperliquid-whale-moves"
+section = "data"
+description = "Open dataset with one CSV per UTC day of large Hyperliquid perp moves (opens, adds, closes, flips, liquidations) with size, leverage, entry and PnL; updated daily, CC BY 4.0."
+interface = ["file"]
+license = "CC-BY-4.0"
+needs = "nothing"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["free"]
+source = "https://github.com/edceds/hyperliquid-whale-moves#readme"
+repo = "edceds/hyperliquid-whale-moves"
+verified = 2026-12-30
+check = "read"
