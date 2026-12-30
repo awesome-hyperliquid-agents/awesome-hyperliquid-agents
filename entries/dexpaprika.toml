@@ -1,0 +1,14 @@
+name = "DexPaprika"
+url = "https://dexpaprika.com/api/hyperevm"
+section = "data"
+description = "REST and streaming API for HyperEVM DEX pools, token prices, volume and candles; works without a key up to a limit."
+interface = ["api", "mcp-remote"]
+license = "closed"
+needs = "nothing"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["free-tier"]
+source = "https://docs.dexpaprika.com/coverage"
+verified = 2026-12-30
+check = "ran"
