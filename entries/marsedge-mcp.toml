@@ -1,0 +1,15 @@
+name = "MarsEdge MCP"
+url = "https://marsedge.vip/en/spread/mcp/"
+section = "mcp-data"
+description = "Hosted Streamable HTTP MCP server, OpenAPI REST endpoints and agent skill comparing live Hyperliquid and HIP-3 perpetual order books and hourly funding against centralized exchanges and other perp DEXs, with 30-day spread percentiles and funding-trap warnings; read-only and needs no key."
+interface = ["mcp-remote", "api", "skill"]
+license = "MIT"
+needs = "nothing"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["free"]
+source = "https://marsedge.vip/en/spread/binance-hyperliquid-arbitrage/"
+repo = "akgod/marsedge-mcp"
+verified = 2026-12-30
+check = "ran"
