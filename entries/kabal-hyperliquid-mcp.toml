@@ -1,0 +1,15 @@
+name = "Kabal Hyperliquid MCP"
+url = "https://github.com/edceds/kabal-hyperliquid-mcp"
+section = "mcp-data"
+description = "Hosted MCP server for recorded Hyperliquid whale moves, liquidations, wallet positions and cohort long/short boards; needs no key or account."
+interface = ["mcp-remote"]
+license = "MIT"
+needs = "nothing"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["free"]
+source = "https://github.com/edceds/kabal-hyperliquid-mcp#readme"
+repo = "edceds/kabal-hyperliquid-mcp"
+verified = 2026-12-30
+check = "ran"
