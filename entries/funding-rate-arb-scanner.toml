@@ -1,0 +1,15 @@
+name = "funding-rate-arb-scanner"
+url = "https://github.com/Auren1c/funding-rate-arb-scanner"
+section = "cli"
+description = "Zero-dependency Python CLI scanner comparing perpetual funding rates across Hyperliquid, dYdX v4, Binance, Bybit, and Gate normalized to 1-hour rates net of taker fees."
+interface = ["cli"]
+license = "MIT"
+needs = "nothing"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["free"]
+source = "https://github.com/Auren1c/funding-rate-arb-scanner#readme"
+repo = "Auren1c/funding-rate-arb-scanner"
+verified = 2026-12-30
+check = "read"
