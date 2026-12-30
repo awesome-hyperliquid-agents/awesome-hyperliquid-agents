@@ -1,0 +1,15 @@
+name = "Mira"
+url = "https://docs.mirafinance.xyz/connecting-an-ai-app"
+section = "ai-assistant"
+description = "Read-only connector to Mira, an on-chain intelligence platform for Hyperliquid: ask about your portfolio, strategies, positions and trades; needs a Mira sign-in."
+interface = ["mcp-remote"]
+license = "closed"
+needs = "account"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["trade-fee"]
+source = "https://docs.mirafinance.xyz/reference/security"
+verified = 2026-12-30
+check = "read"
+works_in = ["ChatGPT", "Claude"]
