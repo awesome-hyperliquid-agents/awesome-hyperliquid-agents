@@ -1,0 +1,14 @@
+name = "TikTape"
+url = "https://tiktape.xyz"
+section = "mcp-data"
+description = "Hosted MCP server and REST API for Hyperliquid history past the 5,000-candle limit: OHLCV candles for perps, spot and HIP-3, hourly funding rates and open interest; needs a TikTape API key."
+interface = ["mcp-remote", "api"]
+license = "closed"
+needs = "api-key"
+funds = "none"
+simulate = []
+live = "no"
+pay = ["free-tier"]
+source = "https://tiktape.xyz/docs"
+verified = 2027-01-01
+check = "ran"
