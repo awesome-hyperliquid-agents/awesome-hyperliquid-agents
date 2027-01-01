@@ -1,7 +1,7 @@
 name = "TikTape"
 url = "https://tiktape.xyz"
 section = "mcp-data"
-description = "Hosted MCP server and REST API for Hyperliquid history past the 5,000-candle limit: OHLCV candles for perps, spot and HIP-3, hourly funding rates, open interest and liquidations; needs a TikTape API key."
+description = "Hosted MCP server and REST API for Hyperliquid history past the 5,000-candle limit: OHLCV candles for perps, spot and HIP-3, hourly funding rates, open interest, liquidations and wallet history; needs a TikTape API key."
 interface = ["mcp-remote", "api"]
 license = "closed"
 needs = "api-key"
